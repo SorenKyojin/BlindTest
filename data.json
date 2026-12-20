@@ -1,0 +1,9 @@
+[
+  {"id":"mus-001","name":"Never Gonna Give You Up","category":"musiques","type":"musique","year":1987,"author":"Rick Astley","actors":[],"doubleurs":[],"url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","start":0},
+  {"id":"mus-002","name":"Bohemian Rhapsody","category":"musiques","type":"musique","year":1975,"author":"Queen","url":"https://www.youtube.com/watch?v=fJ9rUzIMcZQ","start":30},
+  {"id":"mus-003","name":"Gangnam Style","category":"musiques","type":"musique","year":2012,"author":"PSY","url":"https://www.youtube.com/watch?v=9bZkp7q19f0","start":20},
+  {"id":"mus-004","name":"Despacito","category":"musiques","type":"musique","year":2017,"author":"Luis Fonsi","url":"https://www.youtube.com/watch?v=kJQP7kiw5Fk","start":25},
+  {"id":"meme-001","name":"Sandstorm","category":"memes","type":"en","year":1999,"author":"Darude","aliases":["Darude Sandstorm"],"url":"https://www.youtube.com/watch?v=y6120QOlsfU","start":30},
+  {"id":"meme-002","name":"Nyan Cat","category":"memes","type":"en","year":2011,"author":"Internet","url":"https://www.youtube.com/watch?v=QH2-TGUlwu4","start":0},
+  {"id":"meme-003","name":"Epic Sax Guy","category":"memes","type":"en","year":2010,"author":"Sergey Stepanov","aliases":["Epic Sax"],"url":"https://www.youtube.com/watch?v=kxopViU98Xo","start":0}
+]

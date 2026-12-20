@@ -1,0 +1,272 @@
+'use strict';
+const DATA_FILES = ['data.json']; // ajoute d'autres fichiers ici (ex. 'data/animes.json')
+const $ = s => document.querySelector(s);
+const YMIN = 1860, YMAX = new Date().getFullYear();
+const STD = [['theme','Thème principal'],['ost','Bande son (OST)'],['extrait','Extrait']];
+const CATS = [
+  {id:'musiques',label:'Musiques',icon:'🎵'},
+  {id:'films',label:'Films',icon:'🎬',subs:STD},
+  {id:'series',label:'Séries',icon:'📺',subs:STD},
+  {id:'animes',label:'Animes',icon:'🌸',subs:[['opening','Opening'],['ending','Ending'],['ost','Bande son (OST)'],['extrait','Extrait']]},
+  {id:'jeux',label:'Jeux vidéo',icon:'🎮',subs:[['theme','Thème principal'],['ost','Bande son'],['cinematique','Extrait de cinématique']]},
+  {id:'memes',label:'Mèmes',icon:'😂',subs:[['fr','Mèmes français'],['en','Mèmes internationaux (anglais)'],['politique','Mèmes politiques (français)']]},
+  {id:'parodies',label:'Parodies',icon:'🎭',subs:[['web','YouTube et réseaux sociaux'],['tv','Télévision']]}
+];
+const GP = [
+  ['face','Reconnaissance faciale','👤','Un visage, un personnage'],
+  ['retine','Reconnaissance rétinale','👁️','Un œil (ou deux), un personnage'],
+  ['voix-perso','Reconnaissance vocale · personnage','🗣️','Une voix, un personnage'],
+  ['voix-doubleur','Reconnaissance vocale · doubleur','🎙️','Une voix, un doubleur'],
+  ['premieres','Premières secondes','⏱️','Les premières secondes d’un anime, d’une série ou d’un film'],
+  ['progressive','Révélation progressive','🔤','Les lettres apparaissent, les points baissent (multijoueur)']
+];
+const ALL = CATS.flatMap(c => c.subs ? c.subs.map(s => c.id+'.'+s[0]) : [c.id]);
+const DEF = {
+  categories: ALL, players: 0, names: Array.from({length:8},(_,i)=>'Joueur '+(i+1)),
+  gameplays: [], firstTypes: ['anime','serie','film'], firstDur: 30, vaLang: 'both', animeLang: 'both',
+  guessTime: 30, revealTime: 8, rounds: 10, years: [YMIN, YMAX], blacklist: ['Harry Potter','J.K. Rowling']
+};
+const S = {};
+for (const k in DEF) { try { const v = localStorage.getItem('bt_'+k); S[k] = v === null ? structuredClone(DEF[k]) : JSON.parse(v); } catch { S[k] = structuredClone(DEF[k]); } }
+const set = (k,v) => { S[k] = v; try { localStorage.setItem('bt_'+k, JSON.stringify(v)); } catch {} };
+const tog = (a,v) => a.includes(v) ? a.filter(x => x!==v) : [...a,v];
+const n = s => String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' et ').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle = a => { a = [...a]; for (let i=a.length-1;i>0;i--) { const j = Math.random()*(i+1)|0; [a[i],a[j]] = [a[j],a[i]]; } return a; };
+const ytId = u => (String(u||'').match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/)||[])[1];
+const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('on'), 2400); };
+const show = id => ['home','game','end'].forEach(x => $('#'+x).classList.toggle('hidden', x !== id));
+
+let DATA = [], loadErr = '';
+async function loadData() {
+  try {
+    let all = [];
+    for (const f of DATA_FILES) { const r = await fetch(f); if (!r.ok) throw new Error(f); all = all.concat(await r.json()); }
+    DATA = all;
+  } catch (e) { loadErr = 'Impossible de lire les fichiers JSON ('+e.message+'). Ouvre le site via un petit serveur local : lance « python -m http.server » dans ce dossier, puis va sur http://localhost:8000'; }
+}
+
+/* ---------- filtrage ---------- */
+function pool() {
+  const bl = S.blacklist.map(n).filter(Boolean), cats = new Set(S.categories);
+  return DATA.filter(it => {
+    if (!ytId(it.url) && !it.image) return false;
+    if (it.year && (it.year < S.years[0] || it.year > S.years[1])) return false;
+    if (it.gameplay) {
+      if (!S.gameplays.includes(it.gameplay)) return false;
+      if (it.gameplay === 'voix-doubleur' && S.vaLang !== 'both' && it.lang && it.lang !== S.vaLang) return false;
+      if (it.gameplay === 'premieres' && !S.firstTypes.includes(it.media)) return false;
+    } else {
+      if (!cats.has(it.category+'.'+it.type) && !cats.has(it.category)) return false;
+      if (it.category === 'animes' && it.type === 'extrait' && S.animeLang !== 'both' && it.lang && it.lang !== S.animeLang) return false;
+    }
+    const hay = ' ' + [it.name, it.oeuvre, it.author, ...(it.actors||[]), ...(it.doubleurs||[])].filter(Boolean).map(n).join(' | ') + ' ';
+    return !bl.some(t => hay.includes(' '+t+' '));
+  });
+}
+
+/* ---------- accueil ---------- */
+const chip = (on, act, v, label, cls='') => `<button class="chip ${on?'on':''} ${cls}" data-act="${act}" data-v="${esc(v)}">${label}</button>`;
+const rng = (k,label,min,max,unit) => `<label class="block"><div class="flex justify-between text-sm mb-2"><span>${label}</span><b data-out="${k}">${S[k]} ${unit}</b></div><input type="range" class="rng" min="${min}" max="${max}" value="${S[k]}" data-k="${k}" data-u="${unit}"></label>`;
+
+function renderHome() {
+  const y = scrollY;
+  const cats = CATS.map(c => {
+    const keys = c.subs ? c.subs.map(s => c.id+'.'+s[0]) : [c.id];
+    const cnt = keys.filter(k => S.categories.includes(k)).length;
+    const extra = c.id==='animes' && S.categories.includes('animes.extrait')
+      ? `<div class="flex gap-2 mt-2 items-center text-sm text-slate-400">Extraits :${[['both','VF et VOSTFR'],['vf','VF'],['vostfr','VOSTFR']].map(l => chip(S.animeLang===l[0],'alang',l[0],l[1])).join('')}</div>` : '';
+    return `<div class="card"><button class="chip ${cnt===keys.length?'on':cnt?'half':''} mb-3" data-act="cat" data-v="${c.id}">${c.icon} ${c.label}</button>
+      <div class="flex flex-wrap gap-2">${c.subs ? c.subs.map(s => chip(S.categories.includes(c.id+'.'+s[0]),'sub',c.id+'.'+s[0],s[1])).join('') : '<span class="text-sm text-slate-500">Titres musicaux</span>'}</div>${extra}</div>`;
+  }).join('');
+  const players = `<div class="flex flex-wrap gap-2">${Array.from({length:9},(_,i)=>chip(S.players===i,'players',i,i===0?'Sans joueur':i)).join('')}</div>` +
+    (S.players ? `<div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-4">${Array.from({length:S.players},(_,i)=>`<input class="inp" data-name="${i}" maxlength="16" value="${esc(S.names[i])}">`).join('')}</div>` : '<p class="text-sm text-slate-500 mt-3">Un seul joueur, il suffit de taper la réponse.</p>');
+  const gps = GP.map(g => `<div>${chip(S.gameplays.includes(g[0]),'gp',g[0],g[2]+' '+g[1])}<p class="text-xs text-slate-500 mt-1 ml-2">${g[3]}</p></div>`).join('');
+  const gpx = (S.gameplays.includes('voix-doubleur') ? `<div class="flex gap-2 mt-4 items-center text-sm text-slate-400">Doubleurs :${[['both','Toutes'],['vf','VF'],['jp','Version japonaise']].map(l => chip(S.vaLang===l[0],'va',l[0],l[1])).join('')}</div>` : '') +
+    (S.gameplays.includes('premieres') ? `<div class="mt-4 text-sm text-slate-400 flex flex-wrap gap-2 items-center">Premières secondes :${[['anime','Anime'],['serie','Série'],['film','Film']].map(l => chip(S.firstTypes.includes(l[0]),'ft',l[0],l[1])).join('')}</div><div class="mt-3 max-w-sm">${rng('firstDur','Durée de l’extrait',5,60,'s')}</div>` : '') +
+    (S.gameplays.includes('progressive') && !S.players ? '<p class="text-sm text-amber-300 mt-3">Choisis au moins 2 joueurs pour activer la révélation progressive.</p>' : '');
+  let ticks = ''; for (let t = 1880; t <= YMAX; t += 20) ticks += `<span class="tick" style="left:${(t-YMIN)/(YMAX-YMIN)*100}%">${t}</span>`;
+  const dl = [...new Set(DATA.flatMap(i => [i.name, i.oeuvre, i.author, ...(i.actors||[]), ...(i.doubleurs||[])]).filter(Boolean))].map(v => `<option value="${esc(v)}">`).join('');
+  $('#home').innerHTML = `
+  <header class="mb-10"><h1 class="text-5xl md:text-6xl font-extrabold tracking-tight">Blindtest</h1><p class="text-slate-400 mt-2">Règle ta partie, lance la musique, devine avant les autres.</p></header>
+  ${loadErr ? `<div class="card border-red-500/50 text-red-300 mb-6">${esc(loadErr)}</div>` : ''}
+  <div class="space-y-6">
+   <section><h2 class="text-xl font-semibold mb-3">Catégories</h2><div class="grid md:grid-cols-2 gap-4">${cats}</div></section>
+   <section class="card"><h2>Joueurs</h2>${players}</section>
+   <section class="card"><h2>Gameplays supplémentaires</h2><div class="grid md:grid-cols-2 gap-x-4 gap-y-3">${gps}</div>${gpx}</section>
+   <section class="card"><h2>Temps et manches</h2><div class="grid md:grid-cols-3 gap-6">${rng('guessTime','Temps pour deviner',10,90,'s')}${rng('revealTime','Temps de la réponse',3,20,'s')}${rng('rounds','Nombre de manches',3,50,'')}</div></section>
+   <section class="card"><h2>Années de sortie : <span id="yl" class="text-pink-400">${S.years[0]} – ${S.years[1]}</span></h2>
+    <div class="tl"><div class="tl-rail"></div><div class="tl-fill" id="tlf"></div>
+     <input type="range" id="y0" min="${YMIN}" max="${YMAX}" value="${S.years[0]}"><input type="range" id="y1" min="${YMIN}" max="${YMAX}" value="${S.years[1]}">${ticks}</div></section>
+   <section class="card"><h2>Liste noire</h2><p class="text-sm text-slate-400 mb-3">Toute œuvre liée à ces noms (titre, auteur, acteur, doubleur) est exclue.</p>
+    <div class="flex flex-wrap gap-2 mb-3">${S.blacklist.map((b,i)=>`<button class="chip on" data-act="bl-del" data-v="${i}">${esc(b)} ✕</button>`).join('') || '<span class="text-sm text-slate-500">Aucune exclusion</span>'}</div>
+    <div class="flex gap-2"><input id="blIn" list="dl" class="inp" placeholder="Un titre, un acteur, un doubleur…"><button class="btn" data-act="bl-add">Ajouter</button></div><datalist id="dl">${dl}</datalist></section>
+  </div>
+  <div class="startbar"><span class="text-sm text-slate-400"><b id="cnt" class="text-white"></b> extraits disponibles</span><button class="btn-primary" data-act="start">Lancer la partie</button></div>`;
+  updYears(); updCount(); scrollTo(0, y);
+}
+function updYears() { const [a,b] = S.years; const f = $('#tlf'); if (!f) return; f.style.left = (a-YMIN)/(YMAX-YMIN)*100+'%'; f.style.width = (b-a)/(YMAX-YMIN)*100+'%'; $('#yl').textContent = a+' – '+b; }
+function updCount() { const c = $('#cnt'); if (c) c.textContent = pool().length; }
+
+$('#home').addEventListener('click', e => {
+  const b = e.target.closest('[data-act]'); if (!b) return;
+  const a = b.dataset.act, v = b.dataset.v;
+  if (a === 'cat') { const c = CATS.find(c => c.id===v), keys = c.subs ? c.subs.map(s => c.id+'.'+s[0]) : [c.id]; set('categories', keys.every(k => S.categories.includes(k)) ? S.categories.filter(k => !keys.includes(k)) : [...new Set([...S.categories, ...keys])]); }
+  else if (a === 'sub') set('categories', tog(S.categories, v));
+  else if (a === 'players') set('players', +v);
+  else if (a === 'gp') set('gameplays', tog(S.gameplays, v));
+  else if (a === 'ft') { if (S.firstTypes.length > 1 || !S.firstTypes.includes(v)) set('firstTypes', tog(S.firstTypes, v)); }
+  else if (a === 'va') set('vaLang', v);
+  else if (a === 'alang') set('animeLang', v);
+  else if (a === 'bl-del') set('blacklist', S.blacklist.filter((_,i) => i !== +v));
+  else if (a === 'bl-add') { const i = $('#blIn'), t = i.value.trim(); if (t && !S.blacklist.some(x => n(x)===n(t))) set('blacklist', [...S.blacklist, t]); }
+  else if (a === 'start') return startGame();
+  renderHome();
+});
+$('#home').addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id === 'blIn') $('[data-act=bl-add]').click(); });
+$('#home').addEventListener('input', e => {
+  const t = e.target;
+  if (t.dataset.k) { set(t.dataset.k, +t.value); t.closest('label').querySelector('[data-out]').textContent = t.value+' '+t.dataset.u; }
+  else if (t.dataset.name !== undefined) { const a = [...S.names]; a[+t.dataset.name] = t.value; set('names', a); }
+  else if (t.id === 'y0' || t.id === 'y1') {
+    let a = +$('#y0').value, b = +$('#y1').value;
+    if (a > b) { if (t.id==='y0') a = b; else b = a; $('#y0').value = a; $('#y1').value = b; }
+    set('years', [a,b]); updYears(); updCount();
+  } else return;
+  updCount();
+});
+
+/* ---------- partie ---------- */
+let G = null, ytp = null, playerReady = null;
+const ytApi = new Promise(r => window.onYouTubeIframeAPIReady = r);
+{ const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; s.onerror = () => {}; document.head.appendChild(s); }
+function initPlayer() {
+  if (playerReady) return playerReady;
+  playerReady = new Promise(res => ytApi.then(() => { ytp = new YT.Player('ytbox', { width:'100%', height:'100%',
+    playerVars:{controls:0,disablekb:1,rel:0,modestbranding:1,playsinline:1,iv_load_policy:3,fs:0},
+    events:{ onReady:res,
+      onStateChange:e => { if (e.data === 1 && G && G.phase === 'guess') startTimer(); },
+      onError:() => { if (G && G.phase === 'guess') { toast('Vidéo indisponible, on passe à la suite'); next(); } } } }); }));
+  return playerReady;
+}
+const label = it => { if (it.gameplay) { const g = GP.find(x => x[0]===it.gameplay); return g[2]+' '+g[1]; } const c = CATS.find(c => c.id===it.category), s = c && c.subs && c.subs.find(s => s[0]===it.type); return c ? c.icon+' '+c.label+(s?' · '+s[1]:'') : ''; };
+const caption = it => ({face:'Qui est ce personnage ?',retine:'À qui appartient ce regard ?','voix-perso':'Qui est ce personnage ?','voix-doubleur':'Qui est ce doubleur ?',premieres:'Quelle est cette œuvre ?'})[it.gameplay] || (it.category==='musiques' ? 'Quel est ce titre ?' : 'Quelle est cette œuvre ?');
+const prog = () => S.players > 0 && S.gameplays.includes('progressive');
+
+async function startGame() {
+  const p = pool();
+  if (!p.length) return toast('Aucun extrait ne correspond à ces réglages');
+  show('game');
+  G = { queue: shuffle(p).slice(0, S.rounds), i: 0, scores: Array(Math.max(1,S.players)).fill(0), phase: 'idle' };
+  $('#play').innerHTML = '';
+  if (p.some(i => ytId(i.url))) { toast('Chargement du lecteur…'); await Promise.race([initPlayer(), new Promise(r => setTimeout(r, 8000))]); if (!ytp || !ytp.loadVideoById) toast('Lecteur YouTube indisponible : vérifie ta connexion'); }
+  startRound();
+}
+function startRound() {
+  clearInterval(G.timer); clearTimeout(G.rt);
+  const it = G.item = G.queue[G.i];
+  Object.assign(G, { phase:'guess', locked:new Set(), buzzed:null, paused:false, el:0, mc:0, timer:0 });
+  const st = $('#stage'); st.classList.remove('revealed','paused'); st.classList.toggle('img', !!it.image);
+  $('#imgbox').innerHTML = it.image ? `<img src="${esc(it.image)}" alt="">` : '';
+  $('#cap').textContent = caption(it); $('#answer').innerHTML = '';
+  $('#hdr').innerHTML = `Manche ${G.i+1}/${G.queue.length} · ${esc(label(it))}${S.players?'':' · Score '+G.scores[0]}`;
+  $('#bar').style.width = '100%'; $('#clock').textContent = S.guessTime;
+  const letters = [...it.name].map((c,i) => /[\p{L}\p{N}]/u.test(c) ? i : -1).filter(i => i >= 0);
+  G.order = shuffle(letters); $('#mask').className = 'mask'; $('#mask').innerHTML = prog() ? maskHTML() : '';
+  renderPlay();
+  const id = ytId(it.url);
+  if (id && ytp && ytp.loadVideoById) {
+    const s = it.start || 0, e = it.gameplay === 'premieres' ? s + S.firstDur : it.end;
+    ytp.loadVideoById({ videoId:id, startSeconds:s, ...(e ? {endSeconds:e} : {}) });
+    G.fallback = setTimeout(() => { if (G && G.phase==='guess' && !G.timer) startTimer(); }, 6000);
+  } else { try { ytp && ytp.stopVideo(); } catch {} startTimer(); }
+}
+function maskHTML(full) {
+  const show = new Set(full ? G.order : G.order.slice(0, G.mc)), nm = [...G.item.name];
+  return nm.map((c,i) => c === ' ' ? '<span class="sp"></span>' : /[\p{L}\p{N}]/u.test(c) ? `<span class="l ${show.has(i) && !full ? 'on' : ''}">${show.has(i) ? esc(c) : '_'}</span>` : `<span class="l">${esc(c)}</span>`).join('');
+}
+function startTimer() {
+  if (G.timer) return; clearTimeout(G.fallback);
+  G.timer = setInterval(() => {
+    if (G.paused) return;
+    G.el += 0.1; const f = Math.min(1, G.el / S.guessTime);
+    $('#bar').style.width = (100 - f*100)+'%'; $('#clock').textContent = Math.max(0, Math.ceil(S.guessTime - G.el));
+    if (prog()) { const c = Math.floor(f * G.order.length * 0.7); if (c !== G.mc) { G.mc = c; $('#mask').innerHTML = maskHTML(); } }
+    if (G.el >= S.guessTime) reveal(null);
+  }, 100);
+}
+function renderPlay() {
+  const el = $('#play');
+  if (G.phase !== 'guess') { el.innerHTML = S.players ? playersHTML(true) : ''; return; }
+  const form = who => `<form id="f" class="flex gap-2 max-w-xl mx-auto mt-4">${who?`<span class="self-center text-sm text-amber-300 whitespace-nowrap">${esc(who)}</span>`:''}<input id="ans" class="inp" autocomplete="off" placeholder="Ta réponse…"><button class="btn-primary !px-5">Valider</button>${S.players?'<button type="button" class="btn" data-cancel>✕</button>':''}</form>`;
+  if (!S.players) { el.innerHTML = form(''); $('#ans').focus(); return; }
+  el.innerHTML = playersHTML(false) + (G.buzzed !== null ? form(S.names[G.buzzed]) : '<p class="text-center text-sm text-slate-500 mt-3">Clique sur ton nom (ou touche 1 à '+S.players+') pour buzzer</p>');
+  if (G.buzzed !== null) $('#ans').focus();
+}
+function playersHTML(dis, win) {
+  return `<div class="grid gap-3" style="grid-template-columns:repeat(${Math.min(S.players,4)},minmax(0,1fr))">${Array.from({length:S.players},(_,i)=>`<button class="pl ${G.buzzed===i?'me':''} ${G.locked&&G.locked.has(i)?'out':''} ${win===i?'win':''}" data-p="${i}" ${dis||G.locked.has(i)?'disabled':''}><span class="text-sm text-slate-300">${esc(S.names[i])}</span><b>${G.scores[i]}</b></button>`).join('')}</div>`;
+}
+function buzz(p) {
+  if (G.phase !== 'guess' || G.locked.has(p) || G.buzzed !== null) return;
+  G.buzzed = p; G.paused = true; $('#stage').classList.add('paused'); try { ytp.pauseVideo(); } catch {}
+  renderPlay();
+}
+function resume() { G.buzzed = null; G.paused = false; $('#stage').classList.remove('paused'); try { ytp.playVideo(); } catch {} }
+$('#play').addEventListener('click', e => {
+  const p = e.target.closest('[data-p]'); if (p) return buzz(+p.dataset.p);
+  if (e.target.closest('[data-cancel]')) { resume(); renderPlay(); }
+});
+$('#play').addEventListener('submit', e => {
+  e.preventDefault(); if (G.phase !== 'guess') return;
+  const v = $('#ans').value, it = G.item; if (!n(v)) return;
+  if ([it.name, ...(it.aliases||[])].some(a => n(a) === n(v))) {
+    let pts = 1;
+    if (prog()) pts = Math.max(1, Math.ceil(5 * (1 - G.mc / (G.order.length * 0.7 || 1))));
+    const w = S.players ? G.buzzed : 0; G.scores[w] += S.players ? pts : 1; reveal(w, S.players ? pts : 1);
+  } else {
+    const f = $('#f'); f.classList.add('shake'); setTimeout(() => f.classList.remove('shake'), 400);
+    if (S.players) { G.locked.add(G.buzzed); resume(); toast('Raté, '+S.names[[...G.locked].pop()]+' est éliminé pour cette manche'); if (G.locked.size >= S.players) return reveal(null); renderPlay(); }
+    else { $('#ans').value = ''; $('#ans').focus(); }
+  }
+});
+function reveal(w, pts = 0) {
+  if (G.phase !== 'guess') return;
+  G.phase = 'reveal'; clearInterval(G.timer); clearTimeout(G.fallback); G.timer = 0; G.buzzed = null; G.paused = false;
+  const it = G.item, id = ytId(it.url);
+  try { if (it.gameplay === 'premieres' && id) ytp.loadVideoById({videoId:id, startSeconds:it.start||0}); else ytp.playVideo(); } catch {}
+  $('#stage').classList.remove('paused'); $('#stage').classList.add('revealed');
+  $('#mask').className = 'mask full'; $('#mask').innerHTML = maskHTML(true);
+  $('#bar').style.width = '0%';
+  if (w !== null) { const a = new Audio('audio/correct.wav'); a.play().catch(() => {}); }
+  const info = [it.year, it.author, it.oeuvre, (it.actors||[]).join(', '), (it.doubleurs||[]).length ? 'Voix : '+it.doubleurs.join(', ') : ''].filter(Boolean).map(esc).join(' · ');
+  const res = w === null ? '<p class="text-slate-400 mt-1">Personne n’a trouvé</p>' : `<p class="text-pink-400 font-semibold mt-1">${S.players ? esc(S.names[w])+' +'+pts : 'Bien joué !'}</p>`;
+  $('#answer').innerHTML = `<div class="ans"><h3>${esc(it.name)}</h3><p class="text-slate-400 text-sm mt-1">${info}</p>${res}<div class="rb" style="animation-duration:${S.revealTime}s"></div><button class="btn mt-4" data-next>Suivant →</button></div>`;
+  $('#hdr').innerHTML = `Manche ${G.i+1}/${G.queue.length} · ${esc(label(it))}${S.players?'':' · Score '+G.scores[0]}`;
+  $('#play').innerHTML = S.players ? playersHTML(true, w) : '';
+  G.rt = setTimeout(next, S.revealTime * 1000);
+}
+function next() {
+  clearTimeout(G.rt); clearInterval(G.timer); G.timer = 0; try { ytp.stopVideo(); } catch {}
+  G.i++; G.i >= G.queue.length ? endGame() : startRound();
+}
+$('#answer').addEventListener('click', e => { if (e.target.closest('[data-next]')) next(); });
+function leave() { if (G) { clearTimeout(G.rt); clearInterval(G.timer); clearTimeout(G.fallback); G.phase = 'idle'; } try { ytp.stopVideo(); } catch {} }
+$('#quit').onclick = () => { leave(); show('home'); renderHome(); };
+document.addEventListener('keydown', e => {
+  if ($('#game').classList.contains('hidden') || !G) return;
+  const typing = document.activeElement && document.activeElement.tagName === 'INPUT';
+  if (G.phase === 'guess' && S.players && !typing && /^[1-8]$/.test(e.key) && +e.key <= S.players) buzz(+e.key - 1);
+  if (G.phase === 'reveal' && e.key === 'Enter') next();
+  if (e.key === 'Escape' && G.buzzed !== null) { resume(); renderPlay(); }
+});
+function endGame() {
+  leave(); show('end');
+  const rows = (S.players ? G.scores.map((s,i) => [S.names[i], s]).sort((a,b) => b[1]-a[1]) : [['Ton score', G.scores[0]]]);
+  const tot = G.queue.length, top = rows[0][1];
+  $('#end').innerHTML = `<h1 class="text-4xl font-extrabold text-center">${S.players ? (rows.filter(r => r[1]===top).length>1 ? 'Égalité !' : esc(rows[0][0])+' gagne !') : G.scores[0]+' / '+tot}</h1>
+   <div class="space-y-3 mt-10">${rows.map((r,i) => `<div class="card flex justify-between items-center ${i===0&&S.players?'!border-pink-500':''}" style="animation:in .5s ${i*.12}s both"><span>${S.players?(i+1)+'. ':''}${esc(r[0])}</span><b class="text-2xl">${r[1]}</b></div>`).join('')}</div>
+   <div class="flex gap-3 justify-center mt-10"><button class="btn-primary" id="again">Rejouer</button><button class="btn" id="goHome">Réglages</button></div>`;
+  $('#again').onclick = startGame; $('#goHome').onclick = () => { show('home'); renderHome(); };
+}
+
+loadData().then(renderHome);
