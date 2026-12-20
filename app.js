@@ -3,10 +3,12 @@ const DATA_FILES = ['data.json']; // ajoute d'autres fichiers ici (ex. 'data/ani
 const $ = s => document.querySelector(s);
 const YMIN = 1860, YMAX = new Date().getFullYear();
 const STD = [['theme','Thème principal'],['ost','Bande son (OST)'],['extrait','Extrait']];
+const PROD_F = [['disney','Disney'],['pixar','Pixar'],['dreamworks','DreamWorks'],['illumination','Illumination'],['ghibli','Studio Ghibli']];
+const PROD_S = [['disney','Disney'],['pixar','Pixar'],['dreamworks','DreamWorks']];
 const CATS = [
   {id:'musiques',label:'Musiques',icon:'🎵'},
-  {id:'films',label:'Films',icon:'🎬',subs:STD},
-  {id:'series',label:'Séries',icon:'📺',subs:STD},
+  {id:'films',label:'Films',icon:'🎬',subs:STD,studios:PROD_F},
+  {id:'series',label:'Séries',icon:'📺',subs:[...STD,['cartoon','Dessins animés']],studios:PROD_S},
   {id:'animes',label:'Animes',icon:'🌸',subs:[['opening','Opening'],['ending','Ending'],['ost','Bande son (OST)'],['extrait','Extrait']]},
   {id:'jeux',label:'Jeux vidéo',icon:'🎮',subs:[['theme','Thème principal'],['ost','Bande son'],['cinematique','Extrait de cinématique']]},
   {id:'memes',label:'Mèmes',icon:'😂',subs:[['fr','Mèmes français'],['en','Mèmes internationaux (anglais)'],['politique','Mèmes politiques (français)']]},
@@ -20,9 +22,11 @@ const GP = [
   ['premieres','Premières secondes','⏱️','Les premières secondes d’un anime, d’une série ou d’un film'],
   ['progressive','Révélation progressive','🔤','Les lettres apparaissent, les points baissent (multijoueur)']
 ];
-const ALL = CATS.flatMap(c => c.subs ? c.subs.map(s => c.id+'.'+s[0]) : [c.id]);
+const catKeys = c => [...(c.subs ? c.subs.map(s => c.id+'.'+s[0]) : [c.id]), ...(c.studios||[]).map(s => c.id+'.@'+s[0])];
+const ALL = CATS.flatMap(catKeys);
+const OLD = ALL.filter(k => !k.includes('.@') && k !== 'series.cartoon');
 const DEF = {
-  categories: ALL, players: 0, names: Array.from({length:8},(_,i)=>'Joueur '+(i+1)),
+  categories: ALL, catsSeen: OLD, players: 0, names: Array.from({length:8},(_,i)=>'Joueur '+(i+1)),
   gameplays: [], firstTypes: ['anime','serie','film'], firstDur: 30, vaLang: 'both', animeLang: 'both',
   guessTime: 30, revealTime: 8, rounds: 10, volume: 70, ytKey: '', years: [YMIN, YMAX], blacklist: ['Harry Potter','J.K. Rowling']
 };
@@ -30,6 +34,7 @@ const S = {};
 for (const k in DEF) { try { const v = localStorage.getItem('bt_'+k); S[k] = v === null ? structuredClone(DEF[k]) : JSON.parse(v); } catch { S[k] = structuredClone(DEF[k]); } }
 const set = (k,v) => { S[k] = v; try { localStorage.setItem('bt_'+k, JSON.stringify(v)); } catch {} };
 const tog = (a,v) => a.includes(v) ? a.filter(x => x!==v) : [...a,v];
+{ const nk = ALL.filter(k => !S.catsSeen.includes(k)); if (nk.length) { set('categories', [...new Set([...S.categories, ...nk])]); set('catsSeen', ALL); } }
 const n = s => String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' et ').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuffle = a => { a = [...a]; for (let i=a.length-1;i>0;i--) { const j = Math.random()*(i+1)|0; [a[i],a[j]] = [a[j],a[i]]; } return a; };
@@ -50,7 +55,7 @@ async function loadData() {
 function pool() {
   const bl = S.blacklist.map(n).filter(Boolean), cats = new Set(S.categories);
   return DATA.filter(it => {
-    if (!ytId(it.url) && !it.image) return false;
+    if (!ytId(it.url) && !it.image && !(it['no-yt'] && it.url)) return false;
     if (it.year && (it.year < S.years[0] || it.year > S.years[1])) return false;
     if (it.gameplay) {
       if (!S.gameplays.includes(it.gameplay)) return false;
@@ -58,6 +63,7 @@ function pool() {
       if (it.gameplay === 'premieres' && !S.firstTypes.includes(it.media)) return false;
     } else {
       if (!cats.has(it.category+'.'+it.type) && !cats.has(it.category)) return false;
+      if (it.studio && !cats.has(it.category+'.@'+it.studio)) return false;
       if (it.category === 'animes' && it.type === 'extrait' && S.animeLang !== 'both' && it.lang && it.lang !== S.animeLang) return false;
     }
     const hay = ' ' + [it.name, it.oeuvre, it.author, ...(it.actors||[]), ...(it.doubleurs||[])].filter(Boolean).map(n).join(' | ') + ' ';
@@ -72,12 +78,12 @@ const rng = (k,label,min,max,unit) => `<label class="block"><div class="flex jus
 function renderHome() {
   const y = scrollY;
   const cats = CATS.map(c => {
-    const keys = c.subs ? c.subs.map(s => c.id+'.'+s[0]) : [c.id];
+    const keys = catKeys(c);
     const cnt = keys.filter(k => S.categories.includes(k)).length;
     const extra = c.id==='animes' && S.categories.includes('animes.extrait')
       ? `<div class="flex gap-2 mt-2 items-center text-sm text-slate-400">Extraits :${[['both','VF et VOSTFR'],['vf','VF'],['vostfr','VOSTFR']].map(l => chip(S.animeLang===l[0],'alang',l[0],l[1])).join('')}</div>` : '';
     return `<div class="card"><button class="chip ${cnt===keys.length?'on':cnt?'half':''} mb-3" data-act="cat" data-v="${c.id}">${c.icon} ${c.label}</button>
-      <div class="flex flex-wrap gap-2">${c.subs ? c.subs.map(s => chip(S.categories.includes(c.id+'.'+s[0]),'sub',c.id+'.'+s[0],s[1])).join('') : '<span class="text-sm text-slate-500">Titres musicaux</span>'}</div>${extra}</div>`;
+      <div class="flex flex-wrap gap-2">${c.subs ? c.subs.map(s => chip(S.categories.includes(c.id+'.'+s[0]),'sub',c.id+'.'+s[0],s[1])).join('') : '<span class="text-sm text-slate-500">Titres musicaux</span>'}</div>${c.studios ? `<p class="text-xs text-slate-500 mt-3 mb-1">Productions</p><div class="flex flex-wrap gap-2">${c.studios.map(x => chip(S.categories.includes(c.id+'.@'+x[0]),'sub',c.id+'.@'+x[0],x[1])).join('')}</div>` : ''}${extra}</div>`;
   }).join('');
   const players = `<div class="flex flex-wrap gap-2">${Array.from({length:9},(_,i)=>chip(S.players===i,'players',i,i===0?'Sans joueur':i)).join('')}</div>` +
     (S.players ? `<div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-4">${Array.from({length:S.players},(_,i)=>`<input class="inp" data-name="${i}" maxlength="16" value="${esc(S.names[i])}">`).join('')}</div>` : '<p class="text-sm text-slate-500 mt-3">Un seul joueur, il suffit de taper la réponse.</p>');
@@ -112,7 +118,7 @@ function updCount() { const c = $('#cnt'); if (c) c.textContent = pool().length;
 $('#home').addEventListener('click', e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
   const a = b.dataset.act, v = b.dataset.v;
-  if (a === 'cat') { const c = CATS.find(c => c.id===v), keys = c.subs ? c.subs.map(s => c.id+'.'+s[0]) : [c.id]; set('categories', keys.every(k => S.categories.includes(k)) ? S.categories.filter(k => !keys.includes(k)) : [...new Set([...S.categories, ...keys])]); }
+  if (a === 'cat') { const c = CATS.find(c => c.id===v), keys = catKeys(c); set('categories', keys.every(k => S.categories.includes(k)) ? S.categories.filter(k => !keys.includes(k)) : [...new Set([...S.categories, ...keys])]); }
   else if (a === 'sub') set('categories', tog(S.categories, v));
   else if (a === 'players') set('players', +v);
   else if (a === 'gp') set('gameplays', tog(S.gameplays, v));
@@ -151,7 +157,7 @@ function initPlayer() {
       onError:() => { if (G && G.phase === 'guess') { toast('Vidéo indisponible, on passe à la suite'); next(); } } } }); }));
   return playerReady;
 }
-const label = it => { if (it.gameplay) { const g = GP.find(x => x[0]===it.gameplay); return g[2]+' '+g[1]; } const c = CATS.find(c => c.id===it.category), s = c && c.subs && c.subs.find(s => s[0]===it.type); return c ? c.icon+' '+c.label+(s?' · '+s[1]:'') : ''; };
+const label = it => { if (it.gameplay) { const g = GP.find(x => x[0]===it.gameplay); return g[2]+' '+g[1]; } const c = CATS.find(c => c.id===it.category), s = c && c.subs && c.subs.find(s => s[0]===it.type); const st = c && c.studios && c.studios.find(x => x[0]===it.studio); return c ? c.icon+' '+c.label+(s?' · '+s[1]:'')+(st?' · '+st[1]:'') : ''; };
 const caption = it => ({face:'Qui est ce personnage ?',retine:'À qui appartient ce regard ?','voix-perso':'Qui est ce personnage ?','voix-doubleur':'Qui est ce doubleur ?',premieres:'Quelle est cette œuvre ?'})[it.gameplay] || (it.category==='musiques' ? 'Quel est ce titre ?' : 'Quelle est cette œuvre ?');
 const prog = () => S.players > 0 && S.gameplays.includes('progressive');
 
@@ -189,12 +195,19 @@ function renderHdr() {
 }
 function say(msg, cls) { const f = $('#fb'); if (f) f.innerHTML = `<span class="fb ${cls}">${msg}</span>`; }
 let prevVol = 70;
-function applyVol() { try { ytp.setVolume(S.volume); S.volume === 0 ? ytp.mute() : ytp.unMute(); } catch {} }
+const au = new Audio(); au.preload = 'auto';
+au.onplaying = () => { applyVol(); if (G && G.phase === 'guess') startTimer(); };
+au.ontimeupdate = () => { if (G && G.endAt && au.currentTime >= G.endAt) au.pause(); };
+au.onerror = () => { if (G && G.phase === 'guess' && G.item && G.item['no-yt']) { toast('Fichier audio introuvable : '+G.item.url); next(); } };
+const mPause = () => { try { ytp.pauseVideo(); } catch {} try { au.pause(); } catch {} };
+const mPlay = () => { if (G && G.item && G.item['no-yt']) au.play().catch(() => {}); else try { ytp.playVideo(); } catch {} };
+const mStop = () => { try { ytp.stopVideo(); } catch {} try { au.pause(); } catch {} };
+function applyVol() { au.volume = S.volume / 100; try { ytp.setVolume(S.volume); S.volume === 0 ? ytp.mute() : ytp.unMute(); } catch {} }
 function setVol(v) {
   v = Math.max(0, Math.min(100, +v)); set('volume', v); if (v > 0) prevVol = v;
   $('#vol').value = v; $('#volIco').textContent = v === 0 ? '🔇' : v < 40 ? '🔈' : '🔊'; applyVol(); updVolWarn();
 }
-function updVolWarn() { $('#volwarn').classList.toggle('hidden', !(G && G.phase === 'guess' && G.item && ytId(G.item.url) && S.volume <= 2)); }
+function updVolWarn() { $('#volwarn').classList.toggle('hidden', !(G && G.phase === 'guess' && G.item && (ytId(G.item.url) || G.item['no-yt']) && S.volume <= 2)); }
 $('#vol').addEventListener('input', e => setVol(e.target.value));
 $('#volIco').onclick = () => setVol(S.volume > 0 ? 0 : prevVol || 70);
 
@@ -210,9 +223,10 @@ async function startGame() {
 function startRound() {
   clearInterval(G.timer); clearTimeout(G.rt);
   const it = G.item = G.queue[G.i];
-  Object.assign(G, { phase:'guess', locked:new Set(), buzzed:null, paused:false, el:0, mc:0, timer:0 });
-  const st = $('#stage'); st.classList.remove('revealed','paused'); st.classList.toggle('img', !!it.image);
-  $('#imgbox').innerHTML = it.image ? `<img src="${esc(it.image)}" alt="">` : '';
+  au.pause(); Object.assign(G, { endAt:0, phase:'guess', locked:new Set(), buzzed:null, paused:false, el:0, mc:0, timer:0 });
+  const st = $('#stage'); st.classList.remove('revealed','paused'); st.classList.toggle('img', !!it.image); st.classList.toggle('thumb', !!it['no-yt']);
+  const pic = it.image || (it['no-yt'] && it.thumbnail);
+  $('#imgbox').innerHTML = pic ? `<img src="${esc(pic)}" alt="" onerror="this.style.display='none'">` : '';
   $('#cap').textContent = caption(it); $('#answer').innerHTML = '';
   G.tier = null; renderHdr(); getViews(it).then(v => { if (G && G.item === it) { G.tier = tier(v); renderHdr(); } }); updVolWarn();
   $('#bar').style.width = '100%'; $('#clock').textContent = S.guessTime;
@@ -220,7 +234,12 @@ function startRound() {
   G.order = shuffle(letters); $('#mask').className = 'mask'; $('#mask').innerHTML = prog() ? maskHTML() : '';
   renderPlay();
   const id = ytId(it.url);
-  if (id && ytp && ytp.loadVideoById) {
+  if (it['no-yt'] && it.url) {
+    try { ytp && ytp.stopVideo(); } catch {}
+    const s0 = it.start || 0; G.endAt = it.gameplay === 'premieres' ? s0 + S.firstDur : (it.end || 0);
+    au.src = it.url + (s0 ? '#t='+s0 : ''); au.volume = S.volume / 100; au.play().catch(() => {});
+    G.fallback = setTimeout(() => { if (G && G.phase === 'guess' && !G.timer) startTimer(); }, 6000);
+  } else if (id && ytp && ytp.loadVideoById) {
     const s = it.start || 0, e = it.gameplay === 'premieres' ? s + S.firstDur : it.end;
     ytp.loadVideoById({ videoId:id, startSeconds:s, ...(e ? {endSeconds:e} : {}) });
     G.fallback = setTimeout(() => { if (G && G.phase==='guess' && !G.timer) startTimer(); }, 6000);
@@ -253,10 +272,10 @@ function playersHTML(dis, win) {
 }
 function buzz(p) {
   if (G.phase !== 'guess' || G.locked.has(p) || G.buzzed !== null) return;
-  G.buzzed = p; G.paused = true; $('#stage').classList.add('paused'); try { ytp.pauseVideo(); } catch {}
+  G.buzzed = p; G.paused = true; $('#stage').classList.add('paused'); mPause();
   renderPlay();
 }
-function resume() { G.buzzed = null; G.paused = false; $('#stage').classList.remove('paused'); try { ytp.playVideo(); } catch {} }
+function resume() { G.buzzed = null; G.paused = false; $('#stage').classList.remove('paused'); mPlay(); }
 $('#play').addEventListener('click', e => {
   const p = e.target.closest('[data-p]'); if (p) return buzz(+p.dataset.p);
   if (e.target.closest('[data-cancel]')) { resume(); renderPlay(); }
@@ -281,7 +300,7 @@ function reveal(w, pts = 0, bonus = 0) {
   if (G.phase !== 'guess') return;
   G.phase = 'reveal'; clearInterval(G.timer); clearTimeout(G.fallback); G.timer = 0; G.buzzed = null; G.paused = false;
   const it = G.item, id = ytId(it.url);
-  try { if (it.gameplay === 'premieres' && id) ytp.loadVideoById({videoId:id, startSeconds:it.start||0}); else ytp.playVideo(); } catch {}
+  G.endAt = 0; try { if (it['no-yt']) au.play(); else if (it.gameplay === 'premieres' && id) ytp.loadVideoById({videoId:id, startSeconds:it.start||0}); else ytp.playVideo(); } catch {}
   $('#stage').classList.remove('paused'); $('#stage').classList.add('revealed');
   $('#mask').className = 'mask full'; $('#mask').innerHTML = maskHTML(true);
   $('#bar').style.width = '0%';
@@ -294,11 +313,11 @@ function reveal(w, pts = 0, bonus = 0) {
   updVolWarn(); G.rt = setTimeout(next, S.revealTime * 1000);
 }
 function next() {
-  clearTimeout(G.rt); clearInterval(G.timer); G.timer = 0; try { ytp.stopVideo(); } catch {}
+  clearTimeout(G.rt); clearInterval(G.timer); G.timer = 0; mStop();
   G.i++; G.i >= G.queue.length ? endGame() : startRound();
 }
 $('#answer').addEventListener('click', e => { if (e.target.closest('[data-next]')) next(); });
-function leave() { if (G) { clearTimeout(G.rt); clearInterval(G.timer); clearTimeout(G.fallback); G.phase = 'idle'; } try { ytp.stopVideo(); } catch {} }
+function leave() { if (G) { clearTimeout(G.rt); clearInterval(G.timer); clearTimeout(G.fallback); G.phase = 'idle'; } mStop(); }
 $('#quit').onclick = () => { leave(); show('home'); renderHome(); };
 document.addEventListener('keydown', e => {
   if ($('#game').classList.contains('hidden') || !G) return;

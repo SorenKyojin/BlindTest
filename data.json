@@ -303,6 +303,100 @@
   "start": 30
  },
  {
+  "id": "mus-031",
+  "name": "DEMON SHOT",
+  "category": "musiques",
+  "type": "musique",
+  "year": 2026,
+  "author": "Aiobahn",
+  "url": "https://www.youtube.com/watch?v=hmzlgMhbefo",
+  "start": 78
+ },
+ {
+  "id": "vgm-001",
+  "name": "Finis",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2011,
+  "author": "Piotr Maciejewski",
+  "oeuvre": "Cyberpunk 2077",
+  "url": "https://www.youtube.com/watch?v=FrEcA8f8hts",
+  "start": 0
+ },
+ {
+  "id": "vgm-002",
+  "name": "Phantom Liberty",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2023,
+  "author": "Dawid Podsiadło, P.T. Adamczyk",
+  "oeuvre": "Cyberpunk 2077",
+  "url": "https://www.youtube.com/watch?v=u15tEo0wsQI",
+  "start": 0
+ },
+ {
+  "id": "vgm-003",
+  "name": "Never Fade Away",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2011,
+  "author": "SAMURAI (Refused)",
+  "oeuvre": "Cyberpunk 2077",
+  "url": "https://www.youtube.com/watch?v=AN1RJF55NXI",
+  "start": 0,
+  "aliases" :[
+    "SAMURAI - Never Fade Away",
+    "Refused - Never Fade Away"
+  ]
+ },
+ {
+  "id": "vgm-004",
+  "name": "Crustpunk",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2011,
+  "author": "IBDY (Rat Boy)",
+  "oeuvre": "Cyberpunk 2077",
+  "url": "https://www.youtube.com/watch?v=Mutz2DgRofw",
+  "start": 10,
+  "aliases" :[
+    "Rat Boy - Crustpunk",
+    "IBDY - Crustpunk"
+  ]
+ },
+ {
+  "id": "vgm-005",
+  "name": "Who's Ready for Tomorrow",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2011,
+  "author": "Rat Boy",
+  "oeuvre": "Cyberpunk 2077",
+  "url": "https://www.youtube.com/watch?v=JVTS3fyoAEQ",
+  "start": 10,
+  "aliases" :[
+    "Rat Boy - Crustpunk",
+    "IBDY - Crustpunk"
+  ]
+ },
+ {
+  "id": "vgm-006",
+  "name": "Flower In A Hurricane",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2026,
+  "author": "Justice",
+  "oeuvre": "Grand Theft Auto VI",
+  "url": "https://www.youtube.com/watch?v=JWxoRY7AFSw",
+  "start": 0,
+  "aliases" :[
+    "Tame Impala - Flower In A Hurricane",
+    "GTA 6",
+    "Grand Theft Auto 6",
+    "GTA VI"
+  ]
+ },
+ {
   "id": "meme-001",
   "name": "Sandstorm",
   "category": "memes",
@@ -479,7 +573,7 @@
   "name": "GLUCKSMANN LOVE",
   "category": "memes",
   "type": "politique",
-  "year": 2026,
+  "year": 2018,
   "author": "Wailtoad",
   "url": "https://www.youtube.com/watch?v=omzY2RLc4K0",
   "start": 0,
@@ -498,6 +592,56 @@
   "start": 0,
   "aliases": [
    "Grenade Grenade"
+  ]
+ },
+ {
+  "id": "meme-017",
+  "name": "Mais si je suis très net !",
+  "category": "memes",
+  "type": "fr",
+  "year": 2018,
+  "author": "Baptiste Moirot",
+  "url": "https://www.youtube.com/watch?v=bxThjNww8qs",
+  "start": 0,
+  "aliases": [
+   "Nan mais ça va pas Baptiste",
+   "T'es pas net, non"
+  ]
+ },
+ {
+  "id": "meme-018",
+  "name": "Tequila, Heineken, Pas Le Temps De Niaiser",
+  "category": "memes",
+  "type": "fr",
+  "year": 2018,
+  "author": "Momo",
+  "url": "https://www.youtube.com/watch?v=WKuaf3nepF0",
+  "start": 0
+ },
+ {
+  "id": "meme-019",
+  "name": "Risitas et les paelleras",
+  "category": "memes",
+  "type": "en",
+  "year": 2015,
+  "author": "El Risitas",
+  "url": "https://www.youtube.com/watch?v=GDLBaHjy9Ho",
+  "start": 275,
+  "aliases":[
+    "ISSOU"
+  ]
+ },
+ {
+  "id": "meme-020",
+  "name": "The Hampster Dance Song",
+  "category": "memes",
+  "type": "en",
+  "year": 2015,
+  "author": "Hampton the Hampster",
+  "url": "https://www.youtube.com/watch?v=02lbBZgVnrY",
+  "start": 0,
+  "aliases":[
+    "Hamster Dance"
   ]
  },
  {
@@ -608,7 +752,7 @@
   "start": 75
  },
  {
-  "id": "mus-031",
+  "id": "mus-032",
   "name": "Barbie Girl",
   "category": "musiques",
   "type": "musique",
@@ -618,7 +762,7 @@
   "start": 20
  },
  {
-  "id": "mus-032",
+  "id": "mus-033",
   "name": "Y.M.C.A.",
   "category": "musiques",
   "type": "musique",
@@ -628,6 +772,53 @@
   "start": 20,
   "aliases": [
    "YMCA"
+  ]
+ },
+ {
+  "id": "mus-034",
+  "name": "Métamorphose",
+  "category": "musiques",
+  "type": "musique",
+  "year": 2026,
+  "author": "PAON",
+  "url": "https://www.youtube.com/watch?v=DdFfHoSGwgs",
+  "start": 0
+ },
+ {
+  "id": "mus-035",
+  "name": "Tides",
+  "category": "musiques",
+  "type": "musique",
+  "year": 2023,
+  "author": "Cepheid",
+  "url": "https://www.youtube.com/watch?v=3F-1Iakc_Ds",
+  "start": 0
+ },
+ {
+  "id": "mus-036",
+  "name": "Dark And Long (Dark Train)",
+  "category": "musiques",
+  "type": "musique",
+  "year": 2014,
+  "author": "Underworld",
+  "url": "https://www.youtube.com/watch?v=sHK9usHwxSs",
+  "start": 0,
+  "aliases":[
+    "Dark And Long",
+    "Dark Train"
+  ]
+ },
+ {
+  "id": "mus-037",
+  "name": "Dracula",
+  "category": "musiques",
+  "type": "musique",
+  "year": 2014,
+  "author": "Tame Impala",
+  "url": "https://www.youtube.com/watch?v=6KjVYeQ9SRw",
+  "start": 0,
+  "aliases":[
+    "JENNIE - Dracula"
   ]
  },
  {
@@ -830,8 +1021,8 @@
    "Pink Soldiers",
    "Le Jeu du calmar"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=q7uTnxYFDSw",
+  "start": 0
  },
  {
   "id": "anime-001",
@@ -844,8 +1035,8 @@
    "DBZ",
    "Cha-La Head-Cha-La"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=zq-zp0VfQes",
+  "start": 0
  },
  {
   "id": "anime-002",
@@ -857,8 +1048,8 @@
   "aliases": [
    "We Are!"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=YoeP9w5UIlg",
+  "start": 30
  },
  {
   "id": "anime-003",
@@ -871,8 +1062,8 @@
    "Evangelion",
    "A Cruel Angel's Thesis"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=o6wtDPVkKqI",
+  "start": 0
  },
  {
   "id": "anime-004",
@@ -886,8 +1077,8 @@
    "Shingeki no Kyojin",
    "Guren no Yumiya"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=2B6nj38AdD0",
+  "start": 21
  },
  {
   "id": "anime-005",
@@ -900,8 +1091,8 @@
    "Kimetsu no Yaiba",
    "Gurenge"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=x1FV6IrjZCY",
+  "start": 0
  },
  {
   "id": "anime-006",
@@ -913,8 +1104,8 @@
   "aliases": [
    "the WORLD"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=cAFOrxAlZkw",
+  "start": 0
  },
  {
   "id": "anime-007",
@@ -927,8 +1118,8 @@
    "JJK",
    "Kaikai Kitan"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=1tk1pqwrOys",
+  "start": 0
  },
  {
   "id": "anime-008",
@@ -941,8 +1132,8 @@
    "FMAB",
    "Again"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=FM3aJQzqV90",
+  "start": 0
  },
  {
   "id": "anime-009",
@@ -955,8 +1146,8 @@
    "Pokemon",
    "Pokémon Theme"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=jVm1NbrXaXc",
+  "start": 1
  },
  {
   "id": "anime-010",
@@ -968,8 +1159,8 @@
   "aliases": [
    "Tank!"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=UFFa0QoHWvE",
+  "start": 0
  },
  {
   "id": "anime-011",
@@ -982,8 +1173,8 @@
    "Naruto",
    "Hero's Come Back"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=EBNl8bwdVcA",
+  "start": 0
  },
  {
   "id": "anime-012",
@@ -995,8 +1186,430 @@
   "aliases": [
    "Saint Seiya"
   ],
-  "url": "",
-  "todo": true,
+  "url": "https://www.youtube.com/watch?v=234a0963oVw",
+  "start": 0,
   "lang": "vf"
+ },
+ {
+  "id": "parodie-006",
+  "name": "La musique du Oui",
+  "category": "parodies",
+  "type": "web",
+  "year": 2015,
+  "author": "Corobizar",
+  "oeuvre": "One Piece",
+  "aliases": [
+   "Musique du Oui",
+   "Musique d'attente'",
+   "Corobizar One Piece"
+  ],
+  "no-yt": true,
+  "thumbnail": "img/tn/corobizar.png",
+  "url": "audio/extracts/corobizar_musique_du_oui.mp3",
+  "start": 0
+ },
+ {
+  "id": "film-004",
+  "name": "Le Roi Lion",
+  "category": "films",
+  "type": "ost",
+  "year": 1994,
+  "author": "Elton John",
+  "aliases": [
+   "The Lion King",
+   "L'histoire de la vie",
+   "Circle of Life"
+  ],
+  "studio": "disney",
+  "url": "https://www.youtube.com/watch?v=V6HRvViYk8o",
+  "start": 0
+ },
+ {
+  "id": "film-005",
+  "name": "La Reine des neiges",
+  "category": "films",
+  "type": "ost",
+  "year": 2013,
+  "author": "Idina Menzel",
+  "aliases": [
+   "Frozen",
+   "Libérée, délivrée",
+   "Let It Go"
+  ],
+  "studio": "disney",
+  "url": "https://www.youtube.com/watch?v=vzgInDxzyGU",
+  "start": 0
+ },
+ {
+  "id": "film-006",
+  "name": "Toy Story",
+  "category": "films",
+  "type": "theme",
+  "year": 1995,
+  "author": "Randy Newman",
+  "aliases": [
+   "You've Got a Friend in Me",
+   "Je suis ton ami"
+  ],
+  "studio": "pixar",
+  "url": "https://www.youtube.com/watch?v=BTPTKOoMX24",
+  "start": 0
+ },
+ {
+  "id": "film-007",
+  "name": "Le Monde de Nemo",
+  "category": "films",
+  "type": "ost",
+  "year": 2003,
+  "author": "Thomas Newman",
+  "aliases": [
+   "Finding Nemo",
+   "Nemo Egg"
+  ],
+  "studio": "pixar",
+  "url": "https://www.youtube.com/watch?v=az1_Yk44AxA",
+  "start": 0
+ },
+ {
+  "id": "film-008",
+  "name": "Shrek",
+  "category": "films",
+  "type": "ost",
+  "year": 2001,
+  "author": "Harry Gregson-Williams",
+  "aliases": [
+   "Shrek 1",
+   "Fairytale"
+  ],
+  "studio": "dreamworks",
+  "url": "https://www.youtube.com/watch?v=tbBAZ50bWJg",
+  "start": 0
+ },
+ {
+  "id": "film-009",
+  "name": "Dragons",
+  "category": "films",
+  "type": "ost",
+  "year": 2010,
+  "author": "John Powell",
+  "aliases": [
+   "How to Train Your Dragon",
+   "Comment dresser son dragon"
+  ],
+  "studio": "dreamworks",
+  "url": "https://www.youtube.com/watch?v=IpPIK4T068s",
+  "start": 0
+ },
+ {
+  "id": "film-010",
+  "name": "Moi, moche et méchant",
+  "category": "films",
+  "type": "ost",
+  "year": 2010,
+  "author": "Heitor Pereira",
+  "aliases": [
+   "Despicable Me"
+  ],
+  "studio": "illumination",
+  "url": "https://www.youtube.com/watch?v=d7W5jppeFWg",
+  "start": 0
+ },
+ {
+  "id": "film-011",
+  "name": "Le Voyage de Chihiro",
+  "category": "films",
+  "type": "ost",
+  "year": 2001,
+  "author": "Joe Hisaishi",
+  "aliases": [
+   "Spirited Away"
+  ],
+  "studio": "ghibli",
+  "url": "https://www.youtube.com/watch?v=TK1Ij_-mank",
+  "start": 0
+ },
+ {
+  "id": "film-012",
+  "name": "Mon voisin Totoro",
+  "category": "films",
+  "type": "theme",
+  "year": 1988,
+  "author": "Joe Hisaishi",
+  "aliases": [
+   "My Neighbor Totoro",
+   "Totoro"
+  ],
+  "studio": "ghibli",
+  "url": "https://www.youtube.com/watch?v=BF3JGIvK71I",
+  "start": 0
+ },
+ {
+  "id": "film-013",
+  "name": "Moi, moche et méchant",
+  "category": "films",
+  "type": "ost",
+  "year": 2017,
+  "author": "Pharell Williams",
+  "aliases": [
+   "Despicable Me",
+   "Fun Fun Fun"
+  ],
+  "studio": "illumination",
+  "url": "https://www.youtube.com/watch?v=tWmK5ZZM124",
+  "start": 0
+ },
+ {
+  "id": "film-014",
+  "name": "Moi, moche et méchant 4",
+  "category": "films",
+  "type": "theme",
+  "year": 2024,
+  "author": "Pharell Williams",
+  "aliases": [
+   "Despicable Me 4",
+   "Double Life"
+  ],
+  "studio": "illumination",
+  "url": "https://www.youtube.com/watch?v=kSjGtfcaTjU",
+  "start": 0
+ },
+ {
+  "id": "film-015",
+  "name": "Hunger Games : La Révolte, partie 1",
+  "category": "films",
+  "type": "theme",
+  "year": 2024,
+  "author": "Jennifer Lawrence",
+  "aliases": [
+   "The Hanging Tree",
+   "Mockingjay Part 1",
+   "Mockingjay 1"
+  ],
+  "url": "https://www.youtube.com/watch?v=F3hTW9e20d8",
+  "start": 0
+ },
+ {
+  "id": "serie-010",
+  "name": "Bob l'éponge",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1999,
+  "author": "Patrick Pinney",
+  "aliases": [
+   "SpongeBob",
+   "SpongeBob SquarePants"
+  ],
+  "url": "https://www.youtube.com/watch?v=_OoScXurYUE",
+  "start": 0
+ },
+ {
+  "id": "serie-011",
+  "name": "Scooby-Doo",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1969,
+  "author": "Hoyt Curtin",
+  "aliases": [
+   "Scooby Doo"
+  ],
+  "url": "https://www.youtube.com/watch?v=KrmN-F5tUzw",
+  "start": 0
+ },
+ {
+  "id": "serie-012",
+  "name": "Les Schtroumpfs",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1981,
+  "author": "Hoyt Curtin",
+  "aliases": [
+   "The Smurfs",
+   "Schtroumpfs"
+  ],
+  "url": "https://www.youtube.com/watch?v=XUYeRpmXLDk",
+  "start": 0
+ },
+ {
+  "id": "serie-013",
+  "name": "Code Lyoko",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2003,
+  "author": "Subdigitals",
+  "aliases": [
+   "Lyoko"
+  ],
+  "url": "https://www.youtube.com/watch?v=lLwk_lpvL44",
+  "start": 9
+ },
+ {
+  "id": "serie-014",
+  "name": "Tom et Jerry",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1940,
+  "author": "Hanna-Barbera",
+  "aliases": [
+   "Tom and Jerry"
+  ],
+  "url": "https://www.youtube.com/watch?v=3cu0KOzunpI",
+  "start": 0
+ },
+ {
+  "id": "serie-015",
+  "name": "Hannah Montana",
+  "category": "series",
+  "type": "theme",
+  "year": 2006,
+  "author": "Miley Cyrus",
+  "aliases": [
+   "Best of Both Worlds"
+  ],
+  "studio": "disney",
+  "url": "https://www.youtube.com/watch?v=uVjRe8QXFHY",
+  "start": 0
+ },
+ {
+  "id": "serie-016",
+  "name": "Arcane",
+  "category": "series",
+  "type": "ost",
+  "year": 2024,
+  "author": "Woodkid",
+  "aliases": [
+   "To Ashes and Blood"
+  ],
+  "url": "https://www.youtube.com/watch?v=Gj-jmBi0aK8",
+  "start": 0
+ },
+ {
+  "id": "serie-017",
+  "name": "Arcane",
+  "category": "series",
+  "type": "ost",
+  "year": 2024,
+  "author": "ZAND",
+  "aliases": [
+   "Cocktail Molotov"
+  ],
+  "url": "https://www.youtube.com/watch?v=CvgR2TFIHSc",
+  "start": 10
+ },
+ {
+  "id": "serie-018",
+  "name": "Arcane",
+  "category": "series",
+  "type": "theme",
+  "year": 2024,
+  "author": "Imagine Dragons",
+  "aliases": [
+   "Enemy",
+   "Arcane 2",
+   "Arcane saison 2"
+  ],
+  "url": "https://www.youtube.com/watch?v=UqcE-IIevf0",
+  "start": 12
+ },
+ {
+  "id": "serie-019",
+  "name": "Arcane",
+  "category": "series",
+  "type": "ost",
+  "year": 2024,
+  "author": "Marcus King",
+  "aliases": [
+   "Sucker",
+   "Arcane 2",
+   "Arcane saison 2"
+  ],
+  "url": "https://www.youtube.com/watch?v=8sekyV_o2pM",
+  "start": 0
+ },
+ {
+  "id": "serie-020",
+  "name": "Arcane",
+  "category": "series",
+  "type": "ost",
+  "year": 2024,
+  "author": "Fever 333",
+  "aliases": [
+   "Hellfire",
+   "Arcane 2",
+   "Arcane saison 2"
+  ],
+  "url": "https://www.youtube.com/watch?v=8sekyV_o2pM",
+  "start": 0
+ },
+ {
+  "id": "serie-021",
+  "name": "Arcane",
+  "category": "series",
+  "type": "ost",
+  "year": 2024,
+  "author": "Ashnikko",
+  "aliases": [
+   "Paint The Town Blue",
+   "Arcane 2",
+   "Arcane saison 2"
+  ],
+  "url": "https://www.youtube.com/watch?v=JYDwTQC5TlE",
+  "start": 0
+ },
+ {
+  "id": "serie-022",
+  "name": "Arcane",
+  "category": "series",
+  "type": "ost",
+  "year": 2024,
+  "author": "Imagine Dragons",
+  "aliases": [
+   "Ennemi",
+   "JID - Ennemi",
+   "Enemy"
+  ],
+  "url": "https://www.youtube.com/watch?v=F5tSoaJ93ac",
+  "start": 31
+ },
+ {
+  "id": "serie-023",
+  "name": "Arcane",
+  "category": "series",
+  "type": "ost",
+  "year": 2024,
+  "author": "Sting",
+  "aliases": [
+   "What Could Have Been"
+  ],
+  "url": "https://www.youtube.com/watch?v=liPu1_aPH5k",
+  "start": 0
+ },
+ {
+  "id": "serie-024",
+  "name": "Arcane",
+  "category": "series",
+  "type": "ost",
+  "year": 2024,
+  "author": "Royal & the Serpent",
+  "aliases": [
+   "Wasteland",
+   "Arcane 2",
+   "Arcane saison 2"
+  ],
+  "url": "https://www.youtube.com/watch?v=WPDpgSBEWaI",
+  "start": 0
+ },
+ {
+  "id": "serie-025",
+  "name": "Cyberpunk: Edgerunners II",
+  "category": "series",
+  "type": "ost",
+  "year": 2024,
+  "author": "Petite Meller",
+  "aliases": [
+   "In Love With Myself",
+   "Edgerunners 2"
+  ],
+  "url": "https://www.youtube.com/watch?v=gKoaAow1XLY",
+  "start": 0
  }
 ]
