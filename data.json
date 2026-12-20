@@ -448,6 +448,124 @@
   ]
  },
  {
+  "id": "meme-013",
+  "name": "Mon compte Twitter Bloqué",
+  "category": "memes",
+  "type": "fr",
+  "year": 2015,
+  "author": "THEKAIRI78",
+  "url": "https://www.youtube.com/watch?v=SYyOczb1nf4",
+  "start": 0,
+  "aliases": [
+   "Tk78 twitter",
+   "fils de pute ma lumière"
+  ]
+ },
+ {
+  "id": "meme-014",
+  "name": "LA RÉPUBLIQUE C'EST MOI !",
+  "category": "memes",
+  "type": "politique",
+  "year": 2018,
+  "author": "Jean-Luc Mélenchon",
+  "url": "https://www.youtube.com/watch?v=ObgDNk2GXEk",
+  "start": 12,
+  "aliases": [
+   "Mélenchon et la \"police politique\""
+  ]
+ },
+ {
+  "id": "meme-015",
+  "name": "GLUCKSMANN LOVE",
+  "category": "memes",
+  "type": "politique",
+  "year": 2026,
+  "author": "Wailtoad",
+  "url": "https://www.youtube.com/watch?v=omzY2RLc4K0",
+  "start": 0,
+  "aliases": [
+   "Raphaël Glucksmann"
+  ]
+ },
+ {
+  "id": "meme-016",
+  "name": "Attention Grenade !",
+  "category": "memes",
+  "type": "fr",
+  "year": 2018,
+  "author": "Frédéric Delavier",
+  "url": "https://www.youtube.com/watch?v=S_TxruHTGOk",
+  "start": 0,
+  "aliases": [
+   "Grenade Grenade"
+  ]
+ },
+ {
+  "id": "parodie-001",
+  "name": "VHS Cours d'espagnol avec M. Puel",
+  "category": "parodies",
+  "type": "tv",
+  "year": 2012,
+  "author": "Les Appendices",
+  "url": "https://www.youtube.com/watch?v=96cZP0DsI0g",
+  "start": 3,
+  "aliases": [
+   "VHS Cours d'espagnol",
+   "Espagnol M. Puel"
+  ]
+ },
+ {
+  "id": "parodie-002",
+  "name": "Je suis gros",
+  "category": "parodies",
+  "type": "web",
+  "year": 2017,
+  "author": "Corobizar",
+  "url": "https://www.youtube.com/watch?v=EIgleil7_7o",
+  "start": 16,
+  "aliases": [
+   "Je suis gros"
+  ]
+ },
+ {
+  "id": "parodie-003",
+  "name": "J'VAIS VOUS PECHO",
+  "category": "parodies",
+  "type": "web",
+  "year": 2017,
+  "author": "JOYCA",
+  "url": "https://www.youtube.com/watch?v=rBPrIwwMYAw",
+  "start": 16,
+  "aliases": [
+   "LUIS FONSI - J'VAIS VOUS PECHO"
+  ]
+ },
+ {
+  "id": "parodie-004",
+  "name": "Revenge",
+  "category": "parodies",
+  "type": "web",
+  "year": 2017,
+  "author": "CaptainSparklez",
+  "url": "https://www.youtube.com/watch?v=rBPrIwwMYAw",
+  "start": 0,
+  "aliases": [
+   "Creeper Aww man",
+   "Don't mine at night"
+  ]
+ },
+ {
+  "id": "parodie-005",
+  "name": "Bonne nuit les tipeu",
+  "category": "parodies",
+  "type": "web",
+  "year": 2018,
+  "author": "EnfluredeRenard",
+  "url": "https://www.youtube.com/watch?v=_N4XunFaSnU",
+  "start": 215,
+  "aliases": []
+ },
+ {
   "id": "film-001",
   "name": "Time",
   "category": "films",
@@ -474,5 +592,411 @@
   ],
   "url": "https://www.youtube.com/watch?v=wtHra9tFISY",
   "start": 0
+ },
+ {
+  "id": "film-003",
+  "name": "Duel of the Fates",
+  "category": "films",
+  "type": "ost",
+  "year": 1999,
+  "author": "John Williams",
+  "oeuvre": "Star Wars",
+  "aliases": [
+   "Star Wars"
+  ],
+  "url": "https://www.youtube.com/watch?v=RxabLA7UQ9k",
+  "start": 75
+ },
+ {
+  "id": "mus-031",
+  "name": "Barbie Girl",
+  "category": "musiques",
+  "type": "musique",
+  "year": 1997,
+  "author": "Aqua",
+  "url": "https://www.youtube.com/watch?v=ZyhrYis509A",
+  "start": 20
+ },
+ {
+  "id": "mus-032",
+  "name": "Y.M.C.A.",
+  "category": "musiques",
+  "type": "musique",
+  "year": 1978,
+  "author": "Village People",
+  "url": "https://www.youtube.com/watch?v=CS9OO0S5w2k",
+  "start": 20,
+  "aliases": [
+   "YMCA"
+  ]
+ },
+ {
+  "id": "meme-017",
+  "name": "Friday",
+  "category": "memes",
+  "type": "en",
+  "year": 2011,
+  "author": "Rebecca Black",
+  "url": "https://www.youtube.com/watch?v=kfVsfOSbJY0",
+  "start": 0
+ },
+ {
+  "id": "meme-018",
+  "name": "What Does the Fox Say?",
+  "category": "memes",
+  "type": "en",
+  "year": 2013,
+  "author": "Ylvis",
+  "url": "https://www.youtube.com/watch?v=jofNR_WkoCE",
+  "start": 30,
+  "aliases": [
+   "The Fox",
+   "Fox Song"
+  ]
+ },
+ {
+  "id": "meme-019",
+  "name": "Baby Shark",
+  "category": "memes",
+  "type": "en",
+  "year": 2016,
+  "author": "Pinkfong",
+  "url": "https://www.youtube.com/watch?v=XqZsoesa55w",
+  "start": 0
+ },
+ {
+  "id": "meme-020",
+  "name": "Gummy Bear",
+  "category": "memes",
+  "type": "en",
+  "year": 2007,
+  "author": "Gummibär",
+  "url": "https://www.youtube.com/watch?v=astISOttCQ0",
+  "start": 0,
+  "aliases": [
+   "I'm a Gummy Bear",
+   "Gummibär"
+  ]
+ },
+ {
+  "id": "meme-021",
+  "name": "Bad Apple!!",
+  "category": "memes",
+  "type": "en",
+  "year": 2007,
+  "author": "Alstroemeria Records",
+  "url": "https://www.youtube.com/watch?v=FtutLA63Cp8",
+  "start": 0,
+  "aliases": [
+   "Bad Apple"
+  ]
+ },
+ {
+  "id": "meme-022",
+  "name": "Evolution of Dance",
+  "category": "memes",
+  "type": "en",
+  "year": 2006,
+  "author": "Judson Laipply",
+  "url": "https://www.youtube.com/watch?v=dMH0bHeiRNg",
+  "start": 0
+ },
+ {
+  "id": "meme-023",
+  "name": "Rasputin",
+  "category": "memes",
+  "type": "en",
+  "year": 1978,
+  "author": "Boney M.",
+  "url": "https://www.youtube.com/watch?v=fPO76Jlnz6c",
+  "start": 20
+ },
+ {
+  "id": "serie-001",
+  "name": "Game of Thrones",
+  "category": "series",
+  "type": "theme",
+  "year": 2011,
+  "author": "Ramin Djawadi",
+  "oeuvre": "Game of Thrones",
+  "url": "https://www.youtube.com/watch?v=s7L2PVdrb_8",
+  "start": 0,
+  "aliases": [
+   "Game of Thrones Main Title",
+   "Le Trône de fer",
+   "GOT"
+  ]
+ },
+ {
+  "id": "serie-002",
+  "name": "Friends",
+  "category": "series",
+  "type": "theme",
+  "year": 1994,
+  "author": "The Rembrandts",
+  "aliases": [
+   "I'll Be There for You"
+  ],
+  "url": "https://www.youtube.com/watch?v=s2TyVQGoCYo",
+  "start": 0
+ },
+ {
+  "id": "serie-003",
+  "name": "Stranger Things",
+  "category": "series",
+  "type": "theme",
+  "year": 2016,
+  "author": "Kyle Dixon & Michael Stein",
+  "aliases": [
+   "Stranger Things Main Title"
+  ],
+  "url": "https://www.youtube.com/watch?v=-RcPZdihrp4",
+  "start": 0
+ },
+ {
+  "id": "serie-004",
+  "name": "Breaking Bad",
+  "category": "series",
+  "type": "theme",
+  "year": 2008,
+  "author": "Dave Porter",
+  "aliases": [
+   "Breaking Bad Main Title"
+  ],
+  "url": "https://www.youtube.com/watch?v=ilfYnhXD-bE",
+  "start": 0
+ },
+ {
+  "id": "serie-005",
+  "name": "Les Simpson",
+  "category": "series",
+  "type": "theme",
+  "year": 1989,
+  "author": "Danny Elfman",
+  "aliases": [
+   "The Simpsons",
+   "Simpsons"
+  ],
+  "url": "https://www.youtube.com/watch?v=Fttst9dG6Ko",
+  "start": 0
+ },
+ {
+  "id": "serie-006",
+  "name": "Kaamelott",
+  "category": "series",
+  "type": "theme",
+  "year": 2005,
+  "author": "Alexandre Astier",
+  "aliases": [
+   "Kaamelott Générique"
+  ],
+  "url": "https://www.youtube.com/watch?v=vuQtzGvAxLY",
+  "start": 0
+ },
+ {
+  "id": "serie-007",
+  "name": "Peaky Blinders",
+  "category": "series",
+  "type": "theme",
+  "year": 2013,
+  "author": "Nick Cave & The Bad Seeds",
+  "aliases": [
+   "Red Right Hand"
+  ],
+  "url": "https://www.youtube.com/watch?v=RrxePKps87k",
+  "start": 0
+ },
+ {
+  "id": "serie-008",
+  "name": "The Witcher",
+  "category": "series",
+  "type": "ost",
+  "year": 2019,
+  "author": "Sonya Belousova & Giona Ostinelli",
+  "aliases": [
+   "Toss a Coin to Your Witcher"
+  ],
+  "url": "https://www.youtube.com/watch?v=waMkFIzvDpE",
+  "start": 0
+ },
+ {
+  "id": "serie-009",
+  "name": "Squid Game",
+  "category": "series",
+  "type": "ost",
+  "year": 2021,
+  "author": "Jung Jae-il",
+  "aliases": [
+   "Pink Soldiers",
+   "Le Jeu du calmar"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "anime-001",
+  "name": "Dragon Ball Z",
+  "category": "animes",
+  "type": "opening",
+  "year": 1989,
+  "author": "Hironobu Kageyama",
+  "aliases": [
+   "DBZ",
+   "Cha-La Head-Cha-La"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "anime-002",
+  "name": "One Piece",
+  "category": "animes",
+  "type": "opening",
+  "year": 1999,
+  "author": "Hiroshi Kitadani",
+  "aliases": [
+   "We Are!"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "anime-003",
+  "name": "Neon Genesis Evangelion",
+  "category": "animes",
+  "type": "opening",
+  "year": 1995,
+  "author": "Yoko Takahashi",
+  "aliases": [
+   "Evangelion",
+   "A Cruel Angel's Thesis"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "anime-004",
+  "name": "L'Attaque des Titans",
+  "category": "animes",
+  "type": "opening",
+  "year": 2013,
+  "author": "Linked Horizon",
+  "aliases": [
+   "Attack on Titan",
+   "Shingeki no Kyojin",
+   "Guren no Yumiya"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "anime-005",
+  "name": "Demon Slayer",
+  "category": "animes",
+  "type": "opening",
+  "year": 2019,
+  "author": "LiSA",
+  "aliases": [
+   "Kimetsu no Yaiba",
+   "Gurenge"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "anime-006",
+  "name": "Death Note",
+  "category": "animes",
+  "type": "opening",
+  "year": 2006,
+  "author": "Nightmare",
+  "aliases": [
+   "the WORLD"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "anime-007",
+  "name": "Jujutsu Kaisen",
+  "category": "animes",
+  "type": "opening",
+  "year": 2020,
+  "author": "Eve",
+  "aliases": [
+   "JJK",
+   "Kaikai Kitan"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "anime-008",
+  "name": "Fullmetal Alchemist Brotherhood",
+  "category": "animes",
+  "type": "opening",
+  "year": 2009,
+  "author": "Yui Ishikawa",
+  "aliases": [
+   "FMAB",
+   "Again"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "anime-009",
+  "name": "Pokémon",
+  "category": "animes",
+  "type": "opening",
+  "year": 1997,
+  "author": "Jason Paige",
+  "aliases": [
+   "Pokemon",
+   "Pokémon Theme"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "anime-010",
+  "name": "Cowboy Bebop",
+  "category": "animes",
+  "type": "opening",
+  "year": 1998,
+  "author": "Yoko Kanno",
+  "aliases": [
+   "Tank!"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "anime-011",
+  "name": "Naruto Shippuden",
+  "category": "animes",
+  "type": "opening",
+  "year": 2007,
+  "author": "Naruto",
+  "aliases": [
+   "Naruto",
+   "Hero's Come Back"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "anime-012",
+  "name": "Les Chevaliers du Zodiaque",
+  "category": "animes",
+  "type": "opening",
+  "year": 1986,
+  "author": "Bernard Minet",
+  "aliases": [
+   "Saint Seiya"
+  ],
+  "url": "",
+  "todo": true,
+  "lang": "vf"
  }
 ]
