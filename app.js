@@ -24,7 +24,7 @@ const ALL = CATS.flatMap(c => c.subs ? c.subs.map(s => c.id+'.'+s[0]) : [c.id]);
 const DEF = {
   categories: ALL, players: 0, names: Array.from({length:8},(_,i)=>'Joueur '+(i+1)),
   gameplays: [], firstTypes: ['anime','serie','film'], firstDur: 30, vaLang: 'both', animeLang: 'both',
-  guessTime: 30, revealTime: 8, rounds: 10, years: [YMIN, YMAX], blacklist: ['Harry Potter','J.K. Rowling']
+  guessTime: 30, revealTime: 8, rounds: 10, volume: 70, ytKey: '', years: [YMIN, YMAX], blacklist: ['Harry Potter','J.K. Rowling']
 };
 const S = {};
 for (const k in DEF) { try { const v = localStorage.getItem('bt_'+k); S[k] = v === null ? structuredClone(DEF[k]) : JSON.parse(v); } catch { S[k] = structuredClone(DEF[k]); } }
@@ -98,6 +98,7 @@ function renderHome() {
    <section class="card"><h2>Années de sortie : <span id="yl" class="text-pink-400">${S.years[0]} – ${S.years[1]}</span></h2>
     <div class="tl"><div class="tl-rail"></div><div class="tl-fill" id="tlf"></div>
      <input type="range" id="y0" min="${YMIN}" max="${YMAX}" value="${S.years[0]}"><input type="range" id="y1" min="${YMIN}" max="${YMAX}" value="${S.years[1]}">${ticks}</div></section>
+   <section class="card"><h2>Nombre de vues (facultatif)</h2><p class="text-sm text-slate-400 mb-3">Moins d’1 million de vues : badge « Difficile » (+1 point). Moins de 500 000 : « Challenge ! » (+2 points). Les vues viennent du champ <code>views</code> du JSON (voir update_views.py) ou, à défaut, de l’API YouTube avec ta clé.</p><input class="inp" data-sk="ytKey" placeholder="Clé API YouTube Data v3" value="${esc(S.ytKey)}"></section>
    <section class="card"><h2>Liste noire</h2><p class="text-sm text-slate-400 mb-3">Toute œuvre liée à ces noms (titre, auteur, acteur, doubleur) est exclue.</p>
     <div class="flex flex-wrap gap-2 mb-3">${S.blacklist.map((b,i)=>`<button class="chip on" data-act="bl-del" data-v="${i}">${esc(b)} ✕</button>`).join('') || '<span class="text-sm text-slate-500">Aucune exclusion</span>'}</div>
     <div class="flex gap-2"><input id="blIn" list="dl" class="inp" placeholder="Un titre, un acteur, un doubleur…"><button class="btn" data-act="bl-add">Ajouter</button></div><datalist id="dl">${dl}</datalist></section>
@@ -128,6 +129,7 @@ $('#home').addEventListener('input', e => {
   const t = e.target;
   if (t.dataset.k) { set(t.dataset.k, +t.value); t.closest('label').querySelector('[data-out]').textContent = t.value+' '+t.dataset.u; }
   else if (t.dataset.name !== undefined) { const a = [...S.names]; a[+t.dataset.name] = t.value; set('names', a); }
+  else if (t.dataset.sk) { set(t.dataset.sk, t.value.trim()); return; }
   else if (t.id === 'y0' || t.id === 'y1') {
     let a = +$('#y0').value, b = +$('#y1').value;
     if (a > b) { if (t.id==='y0') a = b; else b = a; $('#y0').value = a; $('#y1').value = b; }
@@ -144,8 +146,8 @@ function initPlayer() {
   if (playerReady) return playerReady;
   playerReady = new Promise(res => ytApi.then(() => { ytp = new YT.Player('ytbox', { width:'100%', height:'100%',
     playerVars:{controls:0,disablekb:1,rel:0,modestbranding:1,playsinline:1,iv_load_policy:3,fs:0},
-    events:{ onReady:res,
-      onStateChange:e => { if (e.data === 1 && G && G.phase === 'guess') startTimer(); },
+    events:{ onReady:() => { applyVol(); res(); },
+      onStateChange:e => { if (e.data === 1) applyVol(); if (e.data === 1 && G && G.phase === 'guess') startTimer(); },
       onError:() => { if (G && G.phase === 'guess') { toast('Vidéo indisponible, on passe à la suite'); next(); } } } }); }));
   return playerReady;
 }
@@ -153,11 +155,54 @@ const label = it => { if (it.gameplay) { const g = GP.find(x => x[0]===it.gamepl
 const caption = it => ({face:'Qui est ce personnage ?',retine:'À qui appartient ce regard ?','voix-perso':'Qui est ce personnage ?','voix-doubleur':'Qui est ce doubleur ?',premieres:'Quelle est cette œuvre ?'})[it.gameplay] || (it.category==='musiques' ? 'Quel est ce titre ?' : 'Quelle est cette œuvre ?');
 const prog = () => S.players > 0 && S.gameplays.includes('progressive');
 
+/* ---------- réponses, vues, volume ---------- */
+const lev = (a, b) => { const m = a.length, k = b.length; if (!m) return k; let p = Array.from({length:k+1}, (_,j) => j); for (let i = 1; i <= m; i++) { const c = [i]; for (let j = 1; j <= k; j++) c[j] = Math.min(p[j]+1, c[j-1]+1, p[j-1] + (a[i-1] === b[j-1] ? 0 : 1)); p = c; } return p[k]; };
+const close = (a, b) => a && b && Math.min(a.length, b.length) >= 4 && lev(a, b) <= Math.max(1, Math.floor(Math.max(a.length, b.length) * 0.2));
+function judge(it, raw) {
+  const v = n(raw); if (!v) return 'no';
+  const names = [it.name, ...(it.aliases||[])].map(n).filter(Boolean), au = n(it.author);
+  const needA = it.category === 'musiques' && au;
+  const full = needA ? names.flatMap(x => [au+' '+x, x+' '+au]) : names;
+  if (full.includes(v)) return 'ok';
+  const parts = needA ? [...names, au] : names;
+  if (needA && parts.includes(v)) return 'almost';
+  if (full.some(f => close(v, f)) || parts.some(p => close(v, p))) return 'almost';
+  const vt = v.split(' ');
+  if (v.replace(/ /g,'').length >= 3 && [...parts, ...full].some(f => { const ft = f.split(' '); return vt.length < ft.length && vt.every(t => ft.includes(t)); })) return 'almost';
+  return 'no';
+}
+const tier = v => v == null ? null : v < 500000 ? {k:'challenge', t:'Challenge !', b:2} : v < 1e6 ? {k:'hard', t:'Difficile', b:1} : null;
+const vcache = {};
+async function getViews(it) {
+  if (Number.isFinite(it.views)) return it.views;
+  const id = ytId(it.url); if (!id || !S.ytKey) return null;
+  if (id in vcache) return vcache[id];
+  try {
+    const j = await (await fetch('https://www.googleapis.com/youtube/v3/videos?part=statistics&id='+id+'&key='+encodeURIComponent(S.ytKey))).json();
+    const v = j.items && j.items[0] ? +j.items[0].statistics.viewCount : NaN;
+    return vcache[id] = Number.isFinite(v) ? v : null;
+  } catch { return null; }
+}
+function renderHdr() {
+  if (!G || !G.item) return;
+  $('#hdr').innerHTML = `Manche ${G.i+1}/${G.queue.length} · ${esc(label(G.item))}${S.players ? '' : ' · '+G.scores[0]+' pts'}${G.tier ? ` <span class="badge ${G.tier.k}">${G.tier.t}</span>` : ''}`;
+}
+function say(msg, cls) { const f = $('#fb'); if (f) f.innerHTML = `<span class="fb ${cls}">${msg}</span>`; }
+let prevVol = 70;
+function applyVol() { try { ytp.setVolume(S.volume); S.volume === 0 ? ytp.mute() : ytp.unMute(); } catch {} }
+function setVol(v) {
+  v = Math.max(0, Math.min(100, +v)); set('volume', v); if (v > 0) prevVol = v;
+  $('#vol').value = v; $('#volIco').textContent = v === 0 ? '🔇' : v < 40 ? '🔈' : '🔊'; applyVol(); updVolWarn();
+}
+function updVolWarn() { $('#volwarn').classList.toggle('hidden', !(G && G.phase === 'guess' && G.item && ytId(G.item.url) && S.volume <= 2)); }
+$('#vol').addEventListener('input', e => setVol(e.target.value));
+$('#volIco').onclick = () => setVol(S.volume > 0 ? 0 : prevVol || 70);
+
 async function startGame() {
   const p = pool();
   if (!p.length) return toast('Aucun extrait ne correspond à ces réglages');
   show('game');
-  G = { queue: shuffle(p).slice(0, S.rounds), i: 0, scores: Array(Math.max(1,S.players)).fill(0), phase: 'idle' };
+  G = { queue: shuffle(p).slice(0, S.rounds), i: 0, scores: Array(Math.max(1,S.players)).fill(0), phase: 'idle', found: 0 };
   $('#play').innerHTML = '';
   if (p.some(i => ytId(i.url))) { toast('Chargement du lecteur…'); await Promise.race([initPlayer(), new Promise(r => setTimeout(r, 8000))]); if (!ytp || !ytp.loadVideoById) toast('Lecteur YouTube indisponible : vérifie ta connexion'); }
   startRound();
@@ -169,7 +214,7 @@ function startRound() {
   const st = $('#stage'); st.classList.remove('revealed','paused'); st.classList.toggle('img', !!it.image);
   $('#imgbox').innerHTML = it.image ? `<img src="${esc(it.image)}" alt="">` : '';
   $('#cap').textContent = caption(it); $('#answer').innerHTML = '';
-  $('#hdr').innerHTML = `Manche ${G.i+1}/${G.queue.length} · ${esc(label(it))}${S.players?'':' · Score '+G.scores[0]}`;
+  G.tier = null; renderHdr(); getViews(it).then(v => { if (G && G.item === it) { G.tier = tier(v); renderHdr(); } }); updVolWarn();
   $('#bar').style.width = '100%'; $('#clock').textContent = S.guessTime;
   const letters = [...it.name].map((c,i) => /[\p{L}\p{N}]/u.test(c) ? i : -1).filter(i => i >= 0);
   G.order = shuffle(letters); $('#mask').className = 'mask'; $('#mask').innerHTML = prog() ? maskHTML() : '';
@@ -198,7 +243,7 @@ function startTimer() {
 function renderPlay() {
   const el = $('#play');
   if (G.phase !== 'guess') { el.innerHTML = S.players ? playersHTML(true) : ''; return; }
-  const form = who => `<form id="f" class="flex gap-2 max-w-xl mx-auto mt-4">${who?`<span class="self-center text-sm text-amber-300 whitespace-nowrap">${esc(who)}</span>`:''}<input id="ans" class="inp" autocomplete="off" placeholder="Ta réponse…"><button class="btn-primary !px-5">Valider</button>${S.players?'<button type="button" class="btn" data-cancel>✕</button>':''}</form>`;
+  const form = who => `<form id="f" class="flex gap-2 max-w-xl mx-auto mt-4">${who?`<span class="self-center text-sm text-amber-300 whitespace-nowrap">${esc(who)}</span>`:''}<input id="ans" class="inp" autocomplete="off" placeholder="Ta réponse…"><button class="btn-primary !px-5">Valider</button>${S.players?'<button type="button" class="btn" data-cancel>✕</button>':''}</form><div id="fb" class="text-center min-h-[1.75rem] mt-3"></div>`;
   if (!S.players) { el.innerHTML = form(''); $('#ans').focus(); return; }
   el.innerHTML = playersHTML(false) + (G.buzzed !== null ? form(S.names[G.buzzed]) : '<p class="text-center text-sm text-slate-500 mt-3">Clique sur ton nom (ou touche 1 à '+S.players+') pour buzzer</p>');
   if (G.buzzed !== null) $('#ans').focus();
@@ -218,18 +263,21 @@ $('#play').addEventListener('click', e => {
 });
 $('#play').addEventListener('submit', e => {
   e.preventDefault(); if (G.phase !== 'guess') return;
-  const v = $('#ans').value, it = G.item; if (!n(v)) return;
-  if ([it.name, ...(it.aliases||[])].some(a => n(a) === n(v))) {
-    let pts = 1;
-    if (prog()) pts = Math.max(1, Math.ceil(5 * (1 - G.mc / (G.order.length * 0.7 || 1))));
-    const w = S.players ? G.buzzed : 0; G.scores[w] += S.players ? pts : 1; reveal(w, S.players ? pts : 1);
-  } else {
-    const f = $('#f'); f.classList.add('shake'); setTimeout(() => f.classList.remove('shake'), 400);
-    if (S.players) { G.locked.add(G.buzzed); resume(); toast('Raté, '+S.names[[...G.locked].pop()]+' est éliminé pour cette manche'); if (G.locked.size >= S.players) return reveal(null); renderPlay(); }
-    else { $('#ans').value = ''; $('#ans').focus(); }
+  const inp = $('#ans'), it = G.item; if (!n(inp.value)) return;
+  const r = judge(it, inp.value), f = $('#f');
+  if (r === 'ok') {
+    let base = 1;
+    if (prog()) base = Math.max(1, Math.ceil(5 * (1 - G.mc / (G.order.length * 0.7 || 1))));
+    const bonus = G.tier ? G.tier.b : 0, pts = base + bonus, w = S.players ? G.buzzed : 0;
+    G.scores[w] += pts; G.found++; reveal(w, pts, bonus);
+  } else if (r === 'almost') { say('Presque !', 'almost'); inp.select(); }
+  else {
+    f.classList.add('shake'); setTimeout(() => f.classList.remove('shake'), 400);
+    if (S.players) { const p = G.buzzed; G.locked.add(p); resume(); toast('Raté, '+S.names[p]+' est éliminé pour cette manche'); if (G.locked.size >= S.players) return reveal(null); renderPlay(); }
+    else { inp.value = ''; say('Non, essaie encore', 'wrong'); inp.focus(); }
   }
 });
-function reveal(w, pts = 0) {
+function reveal(w, pts = 0, bonus = 0) {
   if (G.phase !== 'guess') return;
   G.phase = 'reveal'; clearInterval(G.timer); clearTimeout(G.fallback); G.timer = 0; G.buzzed = null; G.paused = false;
   const it = G.item, id = ytId(it.url);
@@ -237,13 +285,13 @@ function reveal(w, pts = 0) {
   $('#stage').classList.remove('paused'); $('#stage').classList.add('revealed');
   $('#mask').className = 'mask full'; $('#mask').innerHTML = maskHTML(true);
   $('#bar').style.width = '0%';
-  if (w !== null) { const a = new Audio('audio/correct.wav'); a.play().catch(() => {}); }
+  if (w !== null) { const a = new Audio('audio/correct.wav'); a.volume = S.volume / 100; a.play().catch(() => {}); }
   const info = [it.year, it.author, it.oeuvre, (it.actors||[]).join(', '), (it.doubleurs||[]).length ? 'Voix : '+it.doubleurs.join(', ') : ''].filter(Boolean).map(esc).join(' · ');
-  const res = w === null ? '<p class="text-slate-400 mt-1">Personne n’a trouvé</p>' : `<p class="text-pink-400 font-semibold mt-1">${S.players ? esc(S.names[w])+' +'+pts : 'Bien joué !'}</p>`;
+  const res = w === null ? '<p class="text-slate-400 mt-1">Personne n’a trouvé</p>' : `<p class="text-pink-400 font-semibold mt-1">${(S.players ? esc(S.names[w]) : 'Bien joué !')+' +'+pts+(bonus ? ' (bonus '+bonus+')' : '')}</p>`;
   $('#answer').innerHTML = `<div class="ans"><h3>${esc(it.name)}</h3><p class="text-slate-400 text-sm mt-1">${info}</p>${res}<div class="rb" style="animation-duration:${S.revealTime}s"></div><button class="btn mt-4" data-next>Suivant →</button></div>`;
-  $('#hdr').innerHTML = `Manche ${G.i+1}/${G.queue.length} · ${esc(label(it))}${S.players?'':' · Score '+G.scores[0]}`;
+  renderHdr();
   $('#play').innerHTML = S.players ? playersHTML(true, w) : '';
-  G.rt = setTimeout(next, S.revealTime * 1000);
+  updVolWarn(); G.rt = setTimeout(next, S.revealTime * 1000);
 }
 function next() {
   clearTimeout(G.rt); clearInterval(G.timer); G.timer = 0; try { ytp.stopVideo(); } catch {}
@@ -261,12 +309,14 @@ document.addEventListener('keydown', e => {
 });
 function endGame() {
   leave(); show('end');
-  const rows = (S.players ? G.scores.map((s,i) => [S.names[i], s]).sort((a,b) => b[1]-a[1]) : [['Ton score', G.scores[0]]]);
-  const tot = G.queue.length, top = rows[0][1];
-  $('#end').innerHTML = `<h1 class="text-4xl font-extrabold text-center">${S.players ? (rows.filter(r => r[1]===top).length>1 ? 'Égalité !' : esc(rows[0][0])+' gagne !') : G.scores[0]+' / '+tot}</h1>
+  const tot = G.queue.length;
+  const rows = (S.players ? G.scores.map((s,i) => [S.names[i], s]).sort((a,b) => b[1]-a[1]) : [['Bonnes réponses', G.found+' / '+tot], ['Points', G.scores[0]]]);
+  const top = rows[0][1];
+  $('#end').innerHTML = `<h1 class="text-4xl font-extrabold text-center">${S.players ? (rows.filter(r => r[1]===top).length>1 ? 'Égalité !' : esc(rows[0][0])+' gagne !') : G.scores[0]+' pts'}</h1>
    <div class="space-y-3 mt-10">${rows.map((r,i) => `<div class="card flex justify-between items-center ${i===0&&S.players?'!border-pink-500':''}" style="animation:in .5s ${i*.12}s both"><span>${S.players?(i+1)+'. ':''}${esc(r[0])}</span><b class="text-2xl">${r[1]}</b></div>`).join('')}</div>
    <div class="flex gap-3 justify-center mt-10"><button class="btn-primary" id="again">Rejouer</button><button class="btn" id="goHome">Réglages</button></div>`;
   $('#again').onclick = startGame; $('#goHome').onclick = () => { show('home'); renderHome(); };
 }
 
+setVol(S.volume);
 loadData().then(renderHome);

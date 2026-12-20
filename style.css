@@ -72,3 +72,13 @@ body{background:radial-gradient(900px 500px at 85% -10%,#ff4d8d22,transparent),r
 #toast.on{opacity:1;transform:translate(-50%,0)}
 .startbar{position:fixed;left:0;right:0;bottom:0;padding:1rem;display:flex;justify-content:center;align-items:center;gap:1.2rem;background:linear-gradient(transparent,var(--bg) 40%);z-index:20}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.vol{display:flex;align-items:center;gap:.5rem;width:9rem}
+.badge{display:inline-block;padding:.1rem .65rem;border-radius:999px;font-size:.75rem;font-weight:700;color:#1a0610;animation:pop .5s}
+.badge.hard{background:var(--acc2)}
+.badge.challenge{background:var(--acc);box-shadow:0 0 14px -2px var(--acc)}
+.volwarn{margin-top:1rem;padding:.7rem 1rem;border-radius:.9rem;text-align:center;background:#ffc85718;border:1px solid var(--acc2);color:var(--acc2);animation:pop .4s,pulse 2s 0.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px #ffc85722}}
+.fb{display:inline-block;font-weight:700;font-size:1.15rem;animation:pop .35s}
+.fb.almost{color:var(--acc2)}
+.fb.wrong{color:var(--mut);font-weight:500;font-size:.95rem}

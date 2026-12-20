@@ -12,7 +12,7 @@
 
 <main id="game" class="screen hidden max-w-4xl mx-auto px-4 py-5">
   <div class="flex items-center justify-between gap-3 mb-3">
-    <button id="quit" class="btn">← Quitter</button>
+    <div class="flex items-center gap-3"><button id="quit" class="btn">← Quitter</button><div class="vol"><button id="volIco" class="text-xl" aria-label="Couper ou rétablir le son">🔊</button><input id="vol" type="range" min="0" max="100" value="70" class="rng" aria-label="Volume"></div></div>
     <div id="hdr" class="text-sm text-slate-300 text-center"></div>
     <div id="clock" class="font-mono text-2xl tabular-nums w-12 text-right"></div>
   </div>
@@ -22,6 +22,7 @@
     <div id="imgbox"></div>
     <div class="ov" id="ov"><div class="vinyl"><span>?</span></div><p id="cap" class="text-slate-300"></p></div>
   </div>
+  <div id="volwarn" class="hidden volwarn">Quelqu’un entend quelque chose ? Vérifie le volume.</div>
   <div id="mask" class="mask"></div>
   <div id="answer"></div>
   <div id="play" class="mt-5"></div>
