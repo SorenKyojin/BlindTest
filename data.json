@@ -16,7 +16,9 @@
   "type": "musique",
   "year": 1975,
   "author": "Queen",
-  "url": "https://www.youtube.com/watch?v=fJ9rUzIMcZQ",
+  "no-yt":true,
+  "url": "audio/extracts/queen_bohemian_rhapsody.mp3",
+  "thumbnail": "img/tn/queen_bohemian_rhapsody.png",
   "start": 45
  },
  {
