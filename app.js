@@ -3,10 +3,10 @@ const DATA_FILES = ['data.json']; // ajoute d'autres fichiers ici (ex. 'data/ani
 const $ = s => document.querySelector(s);
 const YMIN = 1860, YMAX = new Date().getFullYear();
 const STD = [['theme','Thème principal'],['ost','Bande son (OST)'],['extrait','Extrait']];
-const PROD_F = [['disney','Disney'],['pixar','Pixar'],['dreamworks','DreamWorks'],['illumination','Illumination'],['ghibli','Studio Ghibli'],['netflix','Netflix']];
-const PROD_S = [['disney','Disney'],['pixar','Pixar'],['dreamworks','DreamWorks'],['netflix','Netflix']];
+const PROD_F = [['disney','Disney'],['pixar','Pixar'],['dreamworks','DreamWorks'],['illumination','Illumination'],['ghibli','Studio Ghibli']];
+const PROD_S = [['disney','Disney'],['pixar','Pixar'],['dreamworks','DreamWorks']];
 const CATS = [
-  {id:'musiques',label:'Musiques',icon:'🎵'},
+  {id:'musiques',label:'Musiques',icon:'🎵',subs:[['rapfr','Rap FR'],['rapus','Rap US'],['classique','Classique'],['rock','Rock'],['metal','Metal'],['punk','Punk'],['electro','Électronique'],['techno','Techno'],['house','House'],['pop','Pop'],['kpop','K-Pop'],['jpop','J-Pop'],['musique','Autres genres']]},
   {id:'films',label:'Films',icon:'🎬',subs:STD,studios:PROD_F},
   {id:'series',label:'Séries',icon:'📺',subs:[...STD,['cartoon','Dessins animés']],studios:PROD_S},
   {id:'animes',label:'Animes',icon:'🌸',subs:[['opening','Opening'],['ending','Ending'],['ost','Bande son (OST)'],['extrait','Extrait']]},
@@ -24,7 +24,7 @@ const GP = [
 ];
 const catKeys = c => [...(c.subs ? c.subs.map(s => c.id+'.'+s[0]) : [c.id]), ...(c.studios||[]).map(s => c.id+'.@'+s[0])];
 const ALL = CATS.flatMap(catKeys);
-const OLD = ALL.filter(k => !k.includes('.@') && k !== 'series.cartoon' && k !== 'parodies.ytp');
+const OLD = ALL.filter(k => !k.includes('.@') && k !== 'series.cartoon' && k !== 'parodies.ytp' && !k.startsWith('musiques.'));
 const DEF = {
   categories: ALL, catsSeen: OLD, players: 0, names: Array.from({length:8},(_,i)=>'Joueur '+(i+1)),
   gameplays: [], firstTypes: ['anime','serie','film'], firstDur: 30, vaLang: 'both', animeLang: 'both',
@@ -62,7 +62,7 @@ function pool() {
       if (it.gameplay === 'voix-doubleur' && S.vaLang !== 'both' && it.lang && it.lang !== S.vaLang) return false;
       if (it.gameplay === 'premieres' && !S.firstTypes.includes(it.media)) return false;
     } else {
-      if (!cats.has(it.category+'.'+it.type) && !cats.has(it.category)) return false;
+      if (!cats.has(it.category+'.'+it.type)) return false;
       if (it.studio && !cats.has(it.category+'.@'+it.studio)) return false;
       if (it.category === 'animes' && it.type === 'extrait' && S.animeLang !== 'both' && it.lang && it.lang !== S.animeLang) return false;
     }
@@ -195,6 +195,7 @@ function renderHdr() {
 }
 function say(msg, cls) { const f = $('#fb'); if (f) f.innerHTML = `<span class="fb ${cls}">${msg}</span>`; }
 let prevVol = 70;
+const sfx = f => { if (!S.sfx) return; const a = new Audio('audio/'+f); a.volume = S.volume / 100; a.play().catch(() => {}); };
 const au = new Audio(); au.preload = 'auto';
 au.onplaying = () => { applyVol(); if (G && G.phase === 'guess') startTimer(); };
 au.ontimeupdate = () => { if (G && G.endAt && au.currentTime >= G.endAt) au.pause(); };
@@ -211,7 +212,7 @@ function updVolWarn() { $('#volwarn').classList.toggle('hidden', !(G && G.phase 
 $('#vol').addEventListener('input', e => setVol(e.target.value));
 $('#volIco').onclick = () => setVol(S.volume > 0 ? 0 : prevVol || 70);
 function setSfx(v) { set('sfx', !!v); const b = $('#sfx'); b.textContent = S.sfx ? '🔔' : '🔕'; b.title = S.sfx ? 'Sons du jeu : activés' : 'Sons du jeu : coupés'; b.setAttribute('aria-pressed', String(!S.sfx)); }
-$('#sfx').onclick = () => { setSfx(!S.sfx); if (S.sfx) { const a = new Audio('audio/correct.wav'); a.volume = S.volume / 100; a.play().catch(() => {}); } };
+$('#sfx').onclick = () => { setSfx(!S.sfx); if (S.sfx) sfx('correct.wav'); };
 
 const workKey = it => it.work ? n(it.work) : it.oeuvre ? n(it.oeuvre) : it.category === 'musiques' ? n(it.name+' '+it.author) : n(it.name);
 function pickQueue(p) {
@@ -299,9 +300,9 @@ $('#play').addEventListener('submit', e => {
     if (prog()) base = Math.max(1, Math.ceil(5 * (1 - G.mc / (G.order.length * 0.7 || 1))));
     const bonus = G.tier ? G.tier.b : 0, pts = base + bonus, w = S.players ? G.buzzed : 0;
     G.scores[w] += pts; G.found++; reveal(w, pts, bonus);
-  } else if (r === 'almost') { say('Presque !', 'almost'); inp.select(); }
+  } else if (r === 'almost') { say('Presque !', 'almost'); sfx('presque.mp3'); inp.select(); }
   else {
-    f.classList.add('shake'); setTimeout(() => f.classList.remove('shake'), 400);
+    sfx('incorrect.mp3'); f.classList.add('shake'); setTimeout(() => f.classList.remove('shake'), 400);
     if (S.players) { const p = G.buzzed; G.locked.add(p); resume(); toast('Raté, '+S.names[p]+' est éliminé pour cette manche'); if (G.locked.size >= S.players) return reveal(null); renderPlay(); }
     else { inp.value = ''; say('Non, essaie encore', 'wrong'); inp.focus(); }
   }
@@ -314,7 +315,7 @@ function reveal(w, pts = 0, bonus = 0) {
   $('#stage').classList.remove('paused'); $('#stage').classList.add('revealed');
   $('#mask').className = 'mask full'; $('#mask').innerHTML = maskHTML(true);
   $('#bar').style.width = '0%';
-  if (w !== null && S.sfx) { const a = new Audio('audio/correct.wav'); a.volume = S.volume / 100; a.play().catch(() => {}); }
+  if (w !== null) sfx('correct.wav');
   const info = [it.year, it.author, it.oeuvre, (it.actors||[]).join(', '), (it.doubleurs||[]).length ? 'Voix : '+it.doubleurs.join(', ') : ''].filter(Boolean).map(esc).join(' · ');
   const res = w === null ? '<p class="text-slate-400 mt-1">Personne n’a trouvé</p>' : `<p class="text-pink-400 font-semibold mt-1">${(S.players ? esc(S.names[w]) : 'Bien joué !')+' +'+pts+(bonus ? ' (bonus '+bonus+')' : '')}</p>`;
   $('#answer').innerHTML = `<div class="ans"><h3>${esc(it.name)}</h3><p class="text-slate-400 text-sm mt-1">${info}</p>${res}<div class="rb" style="animation-duration:${S.revealTime}s"></div><button class="btn mt-4" data-next>Suivant →</button></div>`;

@@ -3,7 +3,7 @@
   "id": "mus-001",
   "name": "Never Gonna Give You Up",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 1987,
   "author": "Rick Astley",
   "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
@@ -13,10 +13,10 @@
   "id": "mus-002",
   "name": "Bohemian Rhapsody",
   "category": "musiques",
-  "type": "musique",
+  "type": "rock",
   "year": 1975,
   "author": "Queen",
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/queen_bohemian_rhapsody.mp3",
   "thumbnail": "img/tn/queen_bohemian_rhapsody.png",
   "start": 45
@@ -25,7 +25,7 @@
   "id": "mus-003",
   "name": "Gangnam Style",
   "category": "musiques",
-  "type": "musique",
+  "type": "kpop",
   "year": 2012,
   "author": "PSY",
   "url": "https://www.youtube.com/watch?v=9bZkp7q19f0",
@@ -35,7 +35,7 @@
   "id": "mus-004",
   "name": "Despacito",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2017,
   "author": "Luis Fonsi",
   "url": "https://www.youtube.com/watch?v=kJQP7kiw5Fk",
@@ -45,7 +45,7 @@
   "id": "mus-005",
   "name": "Shape of You",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2017,
   "author": "Ed Sheeran",
   "url": "https://www.youtube.com/watch?v=JGwWNGJdvx8",
@@ -55,7 +55,7 @@
   "id": "mus-006",
   "name": "Counting Stars",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2013,
   "author": "OneRepublic",
   "url": "https://www.youtube.com/watch?v=hT_nvWreIhg",
@@ -65,7 +65,7 @@
   "id": "mus-007",
   "name": "Uptown Funk",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2014,
   "author": "Mark Ronson",
   "url": "https://www.youtube.com/watch?v=OPf0YbXqDm0",
@@ -78,7 +78,7 @@
   "id": "mus-008",
   "name": "See You Again",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2015,
   "author": "Wiz Khalifa",
   "url": "https://www.youtube.com/watch?v=RgKAFK5djSk",
@@ -88,7 +88,7 @@
   "id": "mus-009",
   "name": "Faded",
   "category": "musiques",
-  "type": "musique",
+  "type": "electro",
   "year": 2015,
   "author": "Alan Walker",
   "url": "https://www.youtube.com/watch?v=60ItHLz5WEA",
@@ -98,7 +98,7 @@
   "id": "mus-010",
   "name": "Hello",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2015,
   "author": "Adele",
   "url": "https://www.youtube.com/watch?v=YQHsXMglC9A",
@@ -108,7 +108,7 @@
   "id": "mus-011",
   "name": "Baby",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2010,
   "author": "Justin Bieber",
   "url": "https://www.youtube.com/watch?v=kffacxfA7G4",
@@ -118,7 +118,7 @@
   "id": "mus-012",
   "name": "Roar",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2013,
   "author": "Katy Perry",
   "url": "https://www.youtube.com/watch?v=CevxZvSJLk8",
@@ -128,7 +128,7 @@
   "id": "mus-013",
   "name": "Sugar",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2015,
   "author": "Maroon 5",
   "url": "https://www.youtube.com/watch?v=09R8_2nJtjg",
@@ -138,7 +138,7 @@
   "id": "mus-014",
   "name": "Someone Like You",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2011,
   "author": "Adele",
   "url": "https://www.youtube.com/watch?v=hLQl3WQQoQ0",
@@ -148,7 +148,7 @@
   "id": "mus-015",
   "name": "Thinking Out Loud",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2014,
   "author": "Ed Sheeran",
   "url": "https://www.youtube.com/watch?v=lp-EO5I60KA",
@@ -158,7 +158,7 @@
   "id": "mus-016",
   "name": "Shake It Off",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2014,
   "author": "Taylor Swift",
   "url": "https://www.youtube.com/watch?v=nfWlot6h_JM",
@@ -168,7 +168,7 @@
   "id": "mus-017",
   "name": "Blank Space",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2014,
   "author": "Taylor Swift",
   "url": "https://www.youtube.com/watch?v=e-ORhEE9VVg",
@@ -178,7 +178,7 @@
   "id": "mus-018",
   "name": "Chandelier",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2014,
   "author": "Sia",
   "url": "https://www.youtube.com/watch?v=2vjPBrBU-TM",
@@ -188,7 +188,7 @@
   "id": "mus-019",
   "name": "Just the Way You Are",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2010,
   "author": "Bruno Mars",
   "url": "https://www.youtube.com/watch?v=LjhCEhWiKXk",
@@ -198,7 +198,7 @@
   "id": "mus-020",
   "name": "Somebody That I Used to Know",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2011,
   "author": "Gotye",
   "url": "https://www.youtube.com/watch?v=8UVNT4wvIGY",
@@ -208,7 +208,7 @@
   "id": "mus-021",
   "name": "Radioactive",
   "category": "musiques",
-  "type": "musique",
+  "type": "rock",
   "year": 2012,
   "author": "Imagine Dragons",
   "url": "https://www.youtube.com/watch?v=ktvTqknDobU",
@@ -218,7 +218,7 @@
   "id": "mus-022",
   "name": "Believer",
   "category": "musiques",
-  "type": "musique",
+  "type": "rock",
   "year": 2017,
   "author": "Imagine Dragons",
   "url": "https://www.youtube.com/watch?v=7wtfhZwyrcc",
@@ -228,7 +228,7 @@
   "id": "mus-023",
   "name": "Africa",
   "category": "musiques",
-  "type": "musique",
+  "type": "rock",
   "year": 1982,
   "author": "Toto",
   "url": "https://www.youtube.com/watch?v=FTQbiNvZqaY",
@@ -238,7 +238,7 @@
   "id": "mus-024",
   "name": "Take On Me",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 1985,
   "author": "a-ha",
   "url": "https://www.youtube.com/watch?v=djV11Xbc914",
@@ -248,7 +248,7 @@
   "id": "mus-025",
   "name": "Sweet Child o' Mine",
   "category": "musiques",
-  "type": "musique",
+  "type": "rock",
   "year": 1987,
   "author": "Guns N' Roses",
   "url": "https://www.youtube.com/watch?v=1w7OgIMMRc4",
@@ -258,7 +258,7 @@
   "id": "mus-026",
   "name": "Thunderstruck",
   "category": "musiques",
-  "type": "musique",
+  "type": "metal",
   "year": 1990,
   "author": "AC/DC",
   "url": "https://www.youtube.com/watch?v=v2AC41dglnM",
@@ -268,7 +268,7 @@
   "id": "mus-027",
   "name": "Papaoutai",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2013,
   "author": "Stromae",
   "url": "https://www.youtube.com/watch?v=oiKj0Z_Xnjc",
@@ -278,7 +278,7 @@
   "id": "mus-028",
   "name": "Alors on danse",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 2009,
   "author": "Stromae",
   "url": "https://www.youtube.com/watch?v=VHoT4N43jK8",
@@ -288,7 +288,7 @@
   "id": "mus-029",
   "name": "Get Lucky",
   "category": "musiques",
-  "type": "musique",
+  "type": "electro",
   "year": 2013,
   "author": "Daft Punk",
   "url": "https://www.youtube.com/watch?v=5NV6Rdv1a3I",
@@ -298,7 +298,7 @@
   "id": "mus-030",
   "name": "Titanium",
   "category": "musiques",
-  "type": "musique",
+  "type": "electro",
   "year": 2011,
   "author": "David Guetta",
   "url": "https://www.youtube.com/watch?v=JRfuAukYTKg",
@@ -308,7 +308,7 @@
   "id": "mus-031",
   "name": "DEMON SHOT",
   "category": "musiques",
-  "type": "musique",
+  "type": "jpop",
   "year": 2026,
   "author": "Aiobahn",
   "url": "https://www.youtube.com/watch?v=hmzlgMhbefo",
@@ -324,8 +324,10 @@
   "oeuvre": "Cyberpunk 2077",
   "url": "https://www.youtube.com/watch?v=FrEcA8f8hts",
   "start": 0,
-  "aliases":[
-    "Cyberpunk 2077"
+  "aliases": [
+   "Cyberpunk 2077",
+   "V3RM1N - Finis",
+   "V3RM1N Finis"
   ]
  },
  {
@@ -338,8 +340,8 @@
   "oeuvre": "Cyberpunk 2077",
   "url": "https://www.youtube.com/watch?v=u15tEo0wsQI",
   "start": 0,
-  "aliases":[
-    "Cyberpunk 2077"
+  "aliases": [
+   "Cyberpunk 2077"
   ]
  },
  {
@@ -524,7 +526,7 @@
   "year": 2016,
   "author": "Pikotaro",
   "url": "https://www.youtube.com/watch?v=0E00Zuayv9Q",
-  "start": 0,
+  "start": 18,
   "aliases": [
    "Pen Pineapple Apple Pen"
   ]
@@ -766,7 +768,7 @@
   "id": "mus-032",
   "name": "Barbie Girl",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 1997,
   "author": "Aqua",
   "url": "https://www.youtube.com/watch?v=ZyhrYis509A",
@@ -776,7 +778,7 @@
   "id": "mus-033",
   "name": "Y.M.C.A.",
   "category": "musiques",
-  "type": "musique",
+  "type": "pop",
   "year": 1978,
   "author": "Village People",
   "url": "https://www.youtube.com/watch?v=CS9OO0S5w2k",
@@ -809,7 +811,7 @@
   "id": "mus-036",
   "name": "Dark And Long (Dark Train)",
   "category": "musiques",
-  "type": "musique",
+  "type": "techno",
   "year": 2014,
   "author": "Underworld",
   "url": "https://www.youtube.com/watch?v=sHK9usHwxSs",
@@ -1231,6 +1233,22 @@
   "no-yt": true,
   "thumbnail": "img/tn/corobizar.png",
   "url": "audio/extracts/corobizar_musique_du_oui.mp3",
+  "start": 0
+ },
+ {
+  "id": "parodie-007",
+  "name": "L'Assassinphobie",
+  "category": "parodies",
+  "type": "web",
+  "year": 2019,
+  "author": "PatateVolante",
+  "oeuvre": "Mozart Opéra Rock - L'assassymphonie",
+  "aliases": [
+   "Mozart Opéra Rock - L'assassymphonie",
+   "Assassinphobie",
+   "Corobizar One Piece"
+  ],
+  "url": "https://www.youtube.com/watch?v=dsaLRssGDV8",
   "start": 0
  },
  {
@@ -1859,7 +1877,7 @@
   "actors": [
    "Johnny Depp"
   ],
-  "studio":"disney",
+  "studio": "disney",
   "url": "https://www.youtube.com/watch?v=BuYf0taXoNw",
   "start": 0
  },
@@ -2249,12 +2267,1258 @@
   "url": "https://www.youtube.com/watch?v=apBWd1FLK9s",
   "start": 0,
   "aliases": [
-    "Call of Duty Zombies",
-    "CoD Zombies",
-    "bo1 Zombies",
-    "bo Zombies",
-    "black ops Zombies",
-    "black ops 1 Zombies"
+   "Call of Duty Zombies",
+   "CoD Zombies",
+   "bo1 Zombies",
+   "bo Zombies",
+   "black ops Zombies",
+   "black ops 1 Zombies"
   ]
+ },
+ {
+  "id": "film-026",
+  "name": "Avatar",
+  "category": "films",
+  "type": "ost",
+  "year": 2009,
+  "author": "James Horner",
+  "aliases": [],
+  "actors": [
+   "Sam Worthington"
+  ],
+  "url": "https://www.youtube.com/watch?v=i1BwcCuEOtM",
+  "start": 0
+ },
+ {
+  "id": "film-027",
+  "name": "Avengers",
+  "category": "films",
+  "type": "theme",
+  "year": 2012,
+  "author": "Alan Silvestri",
+  "aliases": [
+   "The Avengers"
+  ],
+  "actors": [
+   "Robert Downey Jr."
+  ],
+  "url": "https://www.youtube.com/watch?v=XNCQZ0wxphY",
+  "start": 80
+ },
+ {
+  "id": "film-028",
+  "name": "Jurassic World",
+  "category": "films",
+  "type": "ost",
+  "year": 2015,
+  "author": "Michael Giacchino",
+  "aliases": [
+   "Bury the Hatchling",
+   "Jurassic Park 4"
+  ],
+  "actors": [
+   "Chris Pratt",
+   "Bryce Dallas Howard",
+   "Omar Sy",
+   "Vincent D'Onofrio",
+   "Irfan Khan"
+  ],
+  "url": "https://www.youtube.com/watch?v=VctUMnM-N4s",
+  "start": 5
+ },
+ {
+  "id": "film-029",
+  "name": "Interstellar",
+  "category": "films",
+  "type": "ost",
+  "year": 2014,
+  "author": "Hans Zimmer",
+  "aliases": [
+   "Cornfield Chase"
+  ],
+  "actors": [
+   "Matthew McConaughey"
+  ],
+  "url": "https://www.youtube.com/watch?v=JuSsvM8B4Jc",
+  "start": 33
+ },
+ {
+  "id": "film-030",
+  "name": "La La Land",
+  "category": "films",
+  "type": "ost",
+  "year": 2016,
+  "author": "Justin Hurwitz",
+  "aliases": [
+   "City of Stars"
+  ],
+  "actors": [
+   "Ryan Gosling",
+   "Emma Stone"
+  ],
+  "url": "https://www.youtube.com/watch?v=Wk7RrtEGDyo",
+  "start": 0
+ },
+ {
+  "id": "film-031",
+  "name": "Forrest Gump",
+  "category": "films",
+  "type": "theme",
+  "year": 1994,
+  "author": "Alan Silvestri",
+  "aliases": [
+   "Forrest Gump Suite"
+  ],
+  "actors": [
+   "Tom Hanks"
+  ],
+  "url": "https://www.youtube.com/watch?v=VWoUcB7y4hw",
+  "start": 0
+ },
+ {
+  "id": "film-032",
+  "name": "Matrix",
+  "category": "films",
+  "type": "ost",
+  "year": 1999,
+  "author": "Don Davis",
+  "aliases": [
+   "The Matrix",
+   "Clubbed to Death"
+  ],
+  "actors": [
+   "Keanu Reeves"
+  ],
+  "url": "https://www.youtube.com/watch?v=pFS4zYWxzNA",
+  "start": 20
+ },
+ {
+  "id": "film-033",
+  "name": "Le Fabuleux Destin d'Amélie Poulain",
+  "category": "films",
+  "type": "ost",
+  "year": 2001,
+  "author": "Yann Tiersen",
+  "aliases": [
+   "Amélie",
+   "La Valse d'Amélie"
+  ],
+  "actors": [
+   "Audrey Tautou"
+  ],
+  "url": "https://www.youtube.com/watch?v=07xTvC5a9YQ",
+  "start": 0
+ },
+ {
+  "id": "film-034",
+  "name": "Les Choristes",
+  "category": "films",
+  "type": "ost",
+  "year": 2004,
+  "author": "Bruno Coulais",
+  "aliases": [
+   "Vois sur ton chemin"
+  ],
+  "actors": [
+   "Gérard Jugnot"
+  ],
+  "url": "https://www.youtube.com/watch?v=aSO5fQTmHNY",
+  "start": 51
+ },
+ {
+  "id": "film-035",
+  "name": "Intouchables",
+  "category": "films",
+  "type": "ost",
+  "year": 2011,
+  "author": "Ludovico Einaudi",
+  "aliases": [
+   "Fly"
+  ],
+  "actors": [
+   "Omar Sy",
+   "François Cluzet"
+  ],
+  "url": "https://www.youtube.com/watch?v=k016mR9tQdI",
+  "start": 0
+ },
+ {
+  "id": "film-036",
+  "name": "Rocky",
+  "category": "films",
+  "type": "theme",
+  "year": 1976,
+  "author": "Bill Conti",
+  "aliases": [
+   "Gonna Fly Now"
+  ],
+  "actors": [
+   "Sylvester Stallone"
+  ],
+  "url": "https://www.youtube.com/watch?v=LOyHMftfbGA",
+  "start": 0
+ },
+ {
+  "id": "film-037",
+  "name": "E.T. l'extra-terrestre",
+  "category": "films",
+  "type": "ost",
+  "year": 1982,
+  "author": "John Williams",
+  "aliases": [
+   "E.T.",
+   "ET"
+  ],
+  "actors": [],
+  "url": "https://www.youtube.com/watch?v=O15x-B8PgeE",
+  "start": 0
+ },
+ {
+  "id": "film-038",
+  "name": "Les Aristochats",
+  "category": "films",
+  "type": "ost",
+  "year": 1970,
+  "author": "Christian Jollet",
+  "aliases": [
+   "Tout le monde veut devenir un cat",
+   "The Aristocats"
+  ],
+  "studio": "disney",
+  "url": "https://www.youtube.com/watch?v=_IXSKwujXdw",
+  "start": 0
+ },
+ {
+  "id": "film-039",
+  "name": "La Belle et la Bête",
+  "category": "films",
+  "type": "theme",
+  "year": 1991,
+  "author": "Alan Menken",
+  "aliases": [
+   "Beauty and the Beast"
+  ],
+  "studio": "disney",
+  "url": "https://www.youtube.com/watch?v=rQgjzwBkSeo",
+  "start": 27
+ },
+ {
+  "id": "film-040",
+  "name": "Coco",
+  "category": "films",
+  "type": "ost",
+  "year": 2017,
+  "author": "Damien Ferrette & Anouck Petitgirard",
+  "aliases": [
+   "Remember Me",
+   "Ne m'oublie pas",
+   "Un poco loco"
+  ],
+  "studio": "pixar",
+  "url": "https://www.youtube.com/watch?v=7G93QfoOAkk",
+  "todo": true
+ },
+ {
+  "id": "film-041",
+  "name": "Kung Fu Panda",
+  "category": "films",
+  "type": "ost",
+  "year": 2008,
+  "author": "Hans Zimmer & John Powell",
+  "aliases": [],
+  "studio": "dreamworks",
+  "url": "https://www.youtube.com/watch?v=tAVnGvRwXew",
+  "start": 5
+ },
+ {
+  "id": "film-042",
+  "name": "Princesse Mononoké",
+  "category": "films",
+  "type": "ost",
+  "year": 1997,
+  "author": "Joe Hisaishi",
+  "aliases": [
+   "Mononoke Hime",
+   "Princess Mononoke",
+   "The Legend of Ashitaka",
+   "La Légende d'Ashitaka"
+  ],
+  "studio": "ghibli",
+  "url": "https://www.youtube.com/watch?v=y1MyXypbVho",
+  "start": 37
+ },
+ {
+  "id": "serie-042",
+  "name": "Lost",
+  "category": "series",
+  "type": "theme",
+  "year": 2004,
+  "author": "Michael Giacchino",
+  "aliases": [
+   "Lost : Les Disparus"
+  ],
+  "url": "https://www.youtube.com/watch?v=p6ws4n0Au2w",
+  "start": 14
+ },
+ {
+  "id": "serie-043",
+  "name": "Prison Break",
+  "category": "series",
+  "type": "theme",
+  "year": 2005,
+  "author": "Faf Larage",
+  "aliases": [
+    "Pas le temps"
+  ],
+  "url": "https://www.youtube.com/watch?v=sugcFgpjuio",
+  "start": 0
+ },
+ {
+  "id": "serie-044",
+  "name": "The Big Bang Theory",
+  "category": "series",
+  "type": "theme",
+  "year": 2007,
+  "author": "Barenaked Ladies",
+  "aliases": [
+   "TBBT",
+   "History of Everything",
+   "Big Bang Theory"
+  ],
+  "url": "https://www.youtube.com/watch?v=8KTA50Z9Z0U",
+  "start": 0
+ },
+ {
+  "id": "serie-045",
+  "name": "I'm Not a Robot",
+  "category": "series",
+  "type": "theme",
+  "year": 2017,
+  "author": "Artistes Variés",
+  "aliases": [
+   "You're Not Alone"
+  ],
+  "url": "https://www.youtube.com/watch?v=xvygABMQy7g",
+  "studio":"netflix",
+  "start": 0
+ },
+ {
+  "id": "serie-046",
+  "name": "Dexter",
+  "category": "series",
+  "type": "theme",
+  "year": 2006,
+  "author": "Rolfe Kent",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=ej8-Rqo-VT4",
+  "start": 8
+ },
+ {
+  "id": "serie-047",
+  "name": "Westworld",
+  "category": "series",
+  "type": "theme",
+  "year": 2016,
+  "author": "Ramin Djawadi",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=rYelEUVQ50g",
+  "start": 32
+ },
+ {
+  "id": "serie-048",
+  "name": "The Mandalorian",
+  "category": "series",
+  "type": "theme",
+  "year": 2019,
+  "author": "Ludwig Göransson",
+  "aliases": [
+   "Mandalorian"
+  ],
+  "url": "https://www.youtube.com/watch?v=i_OIKx9IG4o",
+  "start": 46
+ },
+ {
+  "id": "serie-049",
+  "name": "Les Experts",
+  "category": "series",
+  "type": "theme",
+  "year": 2000,
+  "author": "The Who",
+  "aliases": [
+   "CSI",
+   "Who Are You"
+  ],
+  "url": "https://www.youtube.com/watch?v=LYb_nqU_43w",
+  "start": 18
+ },
+ {
+  "id": "serie-050",
+  "name": "Lucifer",
+  "category": "series",
+  "type": "theme",
+  "year": 2016,
+  "author": "Heavy Young Heathens",
+  "aliases": [
+    "Being Evil Has a Price"
+  ],
+  "url": "https://www.youtube.com/watch?v=WCXc6nml7ec",
+  "start": 14
+ },
+ {
+  "id": "serie-051",
+  "name": "The Walking Dead",
+  "category": "series",
+  "type": "theme",
+  "year": 2010,
+  "author": "Bear McCreary",
+  "aliases": [
+   "TWD"
+  ],
+  "url": "https://www.youtube.com/watch?v=v5ISBJc1wFk",
+  "start": 0
+ },
+ {
+  "id": "serie-052",
+  "name": "Malcolm",
+  "category": "series",
+  "type": "theme",
+  "year": 2000,
+  "author": "They Might Be Giants",
+  "aliases": [
+   "Malcolm in the Middle",
+   "Boss of Me"
+  ],
+  "url": "https://www.youtube.com/watch?v=XBamqOG92kg",
+  "start": 4
+ },
+ {
+  "id": "serie-053",
+  "name": "Le Prince de Bel-Air",
+  "category": "series",
+  "type": "theme",
+  "year": 1990,
+  "author": "Will Smith",
+  "aliases": [
+   "The Fresh Prince of Bel-Air",
+   "Yo Home to Bel-Air"
+  ],
+  "url": "https://www.youtube.com/watch?v=1nCqRmx3Dnw",
+  "start": 9
+ },
+ {
+  "id": "serie-054",
+  "name": "Les Tortues Ninja",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2012,
+  "author": "Sebastian Evans",
+  "aliases": [
+   "Teenage Mutant Ninja Turtles",
+   "TMNT"
+  ],
+  "url": "https://www.youtube.com/watch?v=xN_EbTwS6cA",
+  "start": 0
+ },
+ {
+  "id": "serie-055",
+  "name": "Les Pierrafeu",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1960,
+  "author": "Hoyt Curtin",
+  "aliases": [
+   "The Flintstones"
+  ],
+  "url": "https://www.youtube.com/watch?v=IVkoK9fHBxU",
+  "start": 1
+ },
+ {
+  "id": "serie-056",
+  "name": "Hey Arnold!",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1996,
+  "author": "Jim Lang",
+  "aliases": [
+   "Hey Arnold"
+  ],
+  "url": "https://www.youtube.com/watch?v=PpiZ911Ij9c",
+  "start": 0
+ },
+ {
+  "id": "serie-057",
+  "name": "Ben 10",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2005,
+  "author": "Andy Sturmer",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=Wd7vFAyFLZk",
+  "start": 0
+ },
+ {
+  "id": "serie-058",
+  "name": "Adventure Time",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2010,
+  "author": "Pendleton Ward",
+  "aliases": [
+   "Heure d'aventure"
+  ],
+  "url": "https://www.youtube.com/watch?v=xi0vpfvBKYs",
+  "start": 0
+ },
+ {
+  "id": "serie-059",
+  "name": "Le Monde incroyable de Gumball",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2011,
+  "author": "Ben Locket",
+  "aliases": [
+   "Gumball",
+   "The Amazing World of Gumball"
+  ],
+  "url": "https://www.youtube.com/watch?v=mwl1reVfFzI",
+  "start": 0,
+  "end": 15
+ },
+ {
+  "id": "serie-060",
+  "name": "Phinéas et Ferb",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2007,
+  "author": "Bowling for Soup",
+  "aliases": [
+   "Phineas and Ferb"
+  ],
+  "studio": "disney",
+  "url": "https://www.youtube.com/watch?v=cRlHqkzjTIM",
+  "start": 0
+ },
+ {
+  "id": "serie-061",
+  "name": "Kim Possible",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2002,
+  "author": "Christina Milian",
+  "aliases": [
+   "Call Me, Beep Me!"
+  ],
+  "studio": "disney",
+  "url": "https://www.youtube.com/watch?v=GkKx5fz31w8",
+  "start": 0
+ },
+ {
+  "id": "serie-062",
+  "name": "Oggy et les Cafards",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1998,
+  "aliases": [
+   "Oggy"
+  ],
+  "no-yt": true,
+  "url": "audio/extracts/oggy.mp3",
+  "thumbnail": "img/tn/oggy.png"
+ },
+ {
+  "id": "serie-063",
+  "name": "Inspecteur Gadget",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1983,
+  "author": "Shuki Levy & Haim Saban",
+  "aliases": [
+   "Inspector Gadget"
+  ],
+  "url": "https://www.youtube.com/watch?v=Yh5-tdH6Cew",
+  "start": 14
+ },
+ {
+  "id": "serie-064",
+  "name": "Les Supers Nanas",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1998,
+  "aliases": [
+   "The Powerpuff Girls",
+   "Powerpuff Girls"
+  ],
+  "url": "https://www.youtube.com/watch?v=_LLeaRMW_os",
+  "start": 31
+ },
+ {
+  "id": "serie-065",
+  "name": "Le Laboratoire de Dexter",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1996,
+  "author": "Thomas Chase & Steve Rucker",
+  "aliases": [
+   "Dexter's Laboratory"
+  ],
+  "url": "https://www.youtube.com/watch?v=Ya3Q9OLk25g",
+  "start": 0
+ },
+ {
+  "id": "anime-014",
+  "name": "Bleach",
+  "category": "animes",
+  "type": "opening",
+  "year": 2004,
+  "author": "ORANGE RANGE",
+  "aliases": [
+   "Asterisk"
+  ],
+  "url": "https://www.youtube.com/watch?v=46DtSMqE3e8",
+  "start": 80
+ },
+ {
+  "id": "anime-015",
+  "name": "Hunter x Hunter",
+  "category": "animes",
+  "type": "opening",
+  "year": 2011,
+  "author": "Masatoshi Ono",
+  "aliases": [
+   "HxH",
+   "Departure!"
+  ],
+  "url": "https://www.youtube.com/watch?v=3SqhXiimlrg",
+  "start": 11
+ },
+ {
+  "id": "anime-016",
+  "name": "My Hero Academia",
+  "category": "animes",
+  "type": "opening",
+  "year": 2016,
+  "author": "Porno Graffitti",
+  "aliases": [
+   "Boku no Hero Academia",
+   "MHA",
+   "The Day"
+  ],
+  "url": "https://www.youtube.com/watch?v=Th7MAZYFIMc",
+  "start": 5
+ },
+ {
+  "id": "anime-017",
+  "name": "Sword Art Online",
+  "category": "animes",
+  "type": "opening",
+  "year": 2012,
+  "author": "LiSA",
+  "aliases": [
+   "SAO",
+   "Crossing Field"
+  ],
+  "url": "https://www.youtube.com/watch?v=KId6eunoiWk",
+  "start": 0
+ },
+ {
+  "id": "anime-018",
+  "name": "Tokyo Ghoul",
+  "category": "animes",
+  "type": "opening",
+  "year": 2014,
+  "author": "TK from Ling Tosite Sigure",
+  "aliases": [
+   "Unravel"
+  ],
+  "url": "https://www.youtube.com/watch?v=Fve_lHIPa-I",
+  "start": 2
+ },
+ {
+  "id": "anime-019",
+  "name": "One Punch Man",
+  "category": "animes",
+  "type": "opening",
+  "year": 2015,
+  "author": "JAM Project",
+  "aliases": [
+   "OPM",
+   "The Hero!!"
+  ],
+  "url": "https://www.youtube.com/watch?v=QImBolnTVH8",
+  "start": 40
+ },
+ {
+  "id": "anime-020",
+  "name": "Code Geass",
+  "category": "animes",
+  "type": "opening",
+  "year": 2006,
+  "author": "FLOW",
+  "aliases": [
+   "Colors"
+  ],
+  "url": "https://www.youtube.com/watch?v=FUH9S44D1BM",
+  "start": 5
+ },
+ {
+  "id": "anime-021",
+  "name": "Fairy Tail",
+  "category": "animes",
+  "type": "opening",
+  "year": 2009,
+  "author": "Funkist",
+  "aliases": [
+   "Snow Fairy"
+  ],
+  "url": "https://www.youtube.com/watch?v=sCxyiE1pI0k",
+  "start": 0
+ },
+ {
+  "id": "anime-022",
+  "name": "Black Clover",
+  "category": "animes",
+  "type": "opening",
+  "year": 2017,
+  "author": "Kankaku Piero",
+  "aliases": [
+   "Haruka Mirai"
+  ],
+  "url": "https://www.youtube.com/watch?v=_6KZI74zKfE",
+  "start": 0
+ },
+ {
+  "id": "anime-023",
+  "name": "Spy x Family",
+  "category": "animes",
+  "type": "opening",
+  "year": 2022,
+  "author": "Official HIGE DANdism",
+  "aliases": [
+   "Spy Family",
+   "Mixed Nuts"
+  ],
+  "url": "https://www.youtube.com/watch?v=CbH2F0kXgTY",
+  "start": 9
+ },
+ {
+  "id": "anime-024",
+  "name": "Chainsaw Man",
+  "category": "animes",
+  "type": "opening",
+  "year": 2022,
+  "author": "Kenshi Yonezu",
+  "aliases": [
+   "KICK BACK"
+  ],
+  "url": "https://www.youtube.com/watch?v=M2cckDmNLMI",
+  "start": 0
+ },
+ {
+  "id": "anime-025",
+  "name": "Haikyu!!",
+  "category": "animes",
+  "type": "opening",
+  "year": 2014,
+  "author": "SPYAIR",
+  "aliases": [
+   "Haikyuu",
+   "Imagination"
+  ],
+  "url": "https://www.youtube.com/watch?v=2QpeSCXP2t0",
+  "start": 3
+ },
+ {
+  "id": "anime-026",
+  "name": "Steins;Gate",
+  "category": "animes",
+  "type": "opening",
+  "year": 2011,
+  "author": "Kanako Itou",
+  "aliases": [
+   "Steins Gate",
+   "Hacking to the Gate"
+  ],
+  "url": "https://www.youtube.com/watch?v=3TADlbgAXHY",
+  "start": 0
+ },
+ {
+  "id": "anime-027",
+  "name": "Sailor Moon",
+  "category": "animes",
+  "type": "opening",
+  "year": 1992,
+  "author": "DALI",
+  "aliases": [
+   "Moonlight Densetsu"
+  ],
+  "url": "https://www.youtube.com/watch?v=obfP1lxjcXY",
+  "start": 17
+ },
+ {
+  "id": "mus-038",
+  "name": "Ce matin va être une pure soirée",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 1998,
+  "author": "Fatal Bazooka",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=AS4GlgkW5Fc",
+  "start": 48
+ },
+ {
+  "id": "mus-039",
+  "name": "Je danse le mia",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 1993,
+  "author": "IAM",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=7ceNf9qJjgc",
+  "start": 12
+ },
+ {
+  "id": "mus-040",
+  "name": "Sapés comme jamais",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Maître Gims",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=4bPGxLxogvw",
+  "start": 7
+ },
+ {
+  "id": "mus-041",
+  "name": "Lose Yourself",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 2002,
+  "author": "Eminem",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=xFYQQPAOz7Y",
+  "start": 31
+ },
+ {
+  "id": "mus-042",
+  "name": "In da Club",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 2003,
+  "author": "50 Cent",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=5qm8PH4xAss",
+  "start": 0
+ },
+ {
+  "id": "mus-043",
+  "name": "Sky's The Limit",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 1997,
+  "author": "The Notorious B.I.G.",
+  "aliases": [
+    "112 - Sky's The Limit",
+    "BiggieSmalls - Sky's The Limit",
+    "The Notorious B.I.G. ft 112 - Sky's The Limit"
+  ],
+  "url": "https://www.youtube.com/watch?v=nOUZI94P7Pc",
+  "todo": true
+ },
+ {
+  "id": "mus-044",
+  "name": "Juicy",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 1994,
+  "author": "The Notorious B.I.G.",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=_JZom_gVfuw",
+  "start": 20
+ },
+ {
+  "id": "mus-045",
+  "name": "Beethoven's 5 Secrets",
+  "category": "musiques",
+  "type": "classique",
+  "year": 2012,
+  "author": "The Piano Guys",
+  "aliases": [],
+  "origine": "Beethoven (1808)",
+  "url": "https://www.youtube.com/watch?v=DcTD6vK7k-0",
+  "start": 183
+ },
+ {
+  "id": "mus-046",
+  "name": "Experience",
+  "category": "musiques",
+  "type": "classique",
+  "year": 2013,
+  "author": "Ludovico Einaudi",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=1e9B31FLT-s",
+  "start": 100
+ },
+ {
+  "id": "mus-047",
+  "name": "River Flows in You",
+  "category": "musiques",
+  "type": "classique",
+  "year": 2001,
+  "author": "Yiruma",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=7maJOI3QMu0",
+  "start": 0
+ },
+ {
+  "id": "mus-048",
+  "name": "Smells Like Teen Spirit",
+  "category": "musiques",
+  "type": "rock",
+  "year": 1991,
+  "author": "Nirvana",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=hTWKbfoikeg",
+  "start": 0
+ },
+ {
+  "id": "mus-049",
+  "name": "Don't Stop Believin'",
+  "category": "musiques",
+  "type": "rock",
+  "year": 1981,
+  "author": "Journey",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=1k8craCGpgs",
+  "start": 0
+ },
+ {
+  "id": "mus-050",
+  "name": "Back in Black",
+  "category": "musiques",
+  "type": "rock",
+  "year": 1980,
+  "author": "AC/DC",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=pAgnJDJN4VA",
+  "start": 0
+ },
+ {
+  "id": "mus-051",
+  "name": "Master of Puppets",
+  "category": "musiques",
+  "type": "metal",
+  "year": 1986,
+  "author": "Metallica",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=c65yR7FWJsM",
+  "start": 0
+ },
+ {
+  "id": "mus-052",
+  "name": "Raining Blood",
+  "category": "musiques",
+  "type": "metal",
+  "year": 1986,
+  "author": "Slayer",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=CkaE237oiwE",
+  "start": 33
+ },
+ {
+  "id": "mus-053",
+  "name": "Du Hast",
+  "category": "musiques",
+  "type": "metal",
+  "year": 1997,
+  "author": "Rammstein",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=W3q8Od5qJio",
+  "start": 0
+ },
+ {
+  "id": "mus-054",
+  "name": "Painkiller",
+  "category": "musiques",
+  "type": "metal",
+  "year": 1990,
+  "author": "Judas Priest",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=nM__lPTWThU",
+  "start": 17
+ },
+ {
+  "id": "mus-055",
+  "name": "Basket Case",
+  "category": "musiques",
+  "type": "punk",
+  "year": 1994,
+  "author": "Green Day",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=NUTGr5t3MoY",
+  "start": 59
+ },
+ {
+  "id": "mus-056",
+  "name": "Blitzkrieg Bop",
+  "category": "musiques",
+  "type": "punk",
+  "year": 1976,
+  "author": "Ramones",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=skdE0KAFCEA",
+  "start": 0
+ },
+ {
+  "id": "mus-057",
+  "name": "London Calling",
+  "category": "musiques",
+  "type": "punk",
+  "year": 1979,
+  "author": "The Clash",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=EfK-WX2pa8c",
+  "start": 15
+ },
+ {
+  "id": "mus-058",
+  "name": "Around the World",
+  "category": "musiques",
+  "type": "electro",
+  "year": 1997,
+  "author": "Daft Punk",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=K0HSD_i2DvA",
+  "start": 0
+ },
+ {
+  "id": "mus-059",
+  "name": "Levels",
+  "category": "musiques",
+  "type": "electro",
+  "year": 2011,
+  "author": "Avicii",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=_ovdm2yX4MA",
+  "start": 0
+ },
+ {
+  "id": "mus-060",
+  "name": "Strobe",
+  "category": "musiques",
+  "type": "electro",
+  "year": 2009,
+  "author": "deadmau5",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=tKi9Z-f6qX4",
+  "start": 408
+ },
+ {
+  "id": "mus-061",
+  "name": "Spastik",
+  "category": "musiques",
+  "type": "techno",
+  "year": 1993,
+  "author": "Plastikman",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=Nsct-e-HVE0",
+  "start": 65
+ },
+ {
+  "id": "mus-062",
+  "name": "Born Slippy .NUXX",
+  "category": "musiques",
+  "type": "techno",
+  "year": 1996,
+  "author": "Underworld",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=XiMrrleH_hI",
+  "start": 0
+ },
+ {
+  "id": "mus-063",
+  "name": "Higher State of Consciousness",
+  "category": "musiques",
+  "type": "techno",
+  "year": 1995,
+  "author": "Josh Wink",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=d3hAnAnJwyU",
+  "start": 73
+ },
+ {
+  "id": "mus-064",
+  "name": "Show Me Love",
+  "category": "musiques",
+  "type": "house",
+  "year": 1993,
+  "author": "Robin S.",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=Ps2Jc28tQrw",
+  "start": 0
+ },
+ {
+  "id": "mus-065",
+  "name": "Finally",
+  "category": "musiques",
+  "type": "house",
+  "year": 1991,
+  "author": "CeCe Peniston",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=xk8mm1Qmt-Y",
+  "start": 107
+ },
+ {
+  "id": "mus-066",
+  "name": "One More Time",
+  "category": "musiques",
+  "type": "house",
+  "year": 2000,
+  "author": "Daft Punk",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=FGBhQbmPwH8",
+  "start": 16
+ },
+ {
+  "id": "mus-067",
+  "name": "Poker Face",
+  "category": "musiques",
+  "type": "pop",
+  "year": 2008,
+  "author": "Lady Gaga",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=bESGLojNYSo",
+  "start": 0
+ },
+ {
+  "id": "mus-068",
+  "name": "Billie Jean",
+  "category": "musiques",
+  "type": "pop",
+  "year": 1982,
+  "author": "Michael Jackson",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=Zi_XLOBDo_Y",
+  "start": 20
+ },
+ {
+  "id": "mus-069",
+  "name": "Dernière danse",
+  "category": "musiques",
+  "type": "pop",
+  "year": 2013,
+  "author": "Indila",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=K5KAc5CoCuk",
+  "start": 15
+ },
+ {
+  "id": "mus-070",
+  "name": "Flowers",
+  "category": "musiques",
+  "type": "pop",
+  "year": 2023,
+  "author": "Miley Cyrus",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=G7KNmW9a75Y",
+  "start": 49
+ },
+ {
+  "id": "mus-071",
+  "name": "Dynamite",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2020,
+  "author": "BTS",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=gdZLi9oWNZg",
+  "start": 90
+ },
+ {
+  "id": "mus-072",
+  "name": "How You Like That",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2020,
+  "author": "BLACKPINK",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=ioNng23DkIM",
+  "start": 1
+ },
+ {
+  "id": "mus-073",
+  "name": "Butter",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2021,
+  "author": "BTS",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=WMweEpGlu_U",
+  "start": 28
+ },
+ {
+  "id": "mus-074",
+  "name": "Lemon",
+  "category": "musiques",
+  "type": "jpop",
+  "year": 2018,
+  "author": "Kenshi Yonezu",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=SX_ViT4Ra7k",
+  "start": 55
+ },
+ {
+  "id": "mus-075",
+  "name": "Pretender",
+  "category": "musiques",
+  "type": "jpop",
+  "year": 2019,
+  "author": "Official HIGE DANdism",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=TQ8WlA2GXbk",
+  "start": 0
+ },
+ {
+  "id": "mus-076",
+  "name": "Yoru ni Kakeru",
+  "category": "musiques",
+  "type": "jpop",
+  "year": 2019,
+  "author": "YOASOBI",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=by4SYYWlhEs",
+  "start": 0
+ },
+ {
+  "id": "mus-077",
+  "name": "Ponponpon",
+  "category": "musiques",
+  "type": "jpop",
+  "year": 2011,
+  "author": "Kyary Pamyu Pamyu",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=yzC4hFK5P3g",
+  "start": 9
+ },
+ {
+  "id": "mus-078",
+  "name": "Pang pang pang",
+  "category": "musiques",
+  "type": "jpop",
+  "year": 2026,
+  "author": "Kyary Pamyu Pamyu",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=7W6uATT4IT0",
+  "start": 4
+ },
+ {
+  "id": "mus-079",
+  "name": "Le Poussin Piou",
+  "category": "musiques",
+  "type": "pop",
+  "year": 2012,
+  "author": "PULCINO PIO",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=6GsPLAslPIA",
+  "start": 4
  }
 ]
