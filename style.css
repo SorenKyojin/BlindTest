@@ -84,3 +84,5 @@ body{background:radial-gradient(900px 500px at 85% -10%,#ff4d8d22,transparent),r
 .fb.wrong{color:var(--mut);font-weight:500;font-size:.95rem}
 
 .stage.thumb.revealed #imgbox{display:block}
+
+.vol{width:auto}.vol .rng{width:6rem}

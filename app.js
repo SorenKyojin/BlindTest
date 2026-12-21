@@ -3,8 +3,8 @@ const DATA_FILES = ['data.json']; // ajoute d'autres fichiers ici (ex. 'data/ani
 const $ = s => document.querySelector(s);
 const YMIN = 1860, YMAX = new Date().getFullYear();
 const STD = [['theme','Thème principal'],['ost','Bande son (OST)'],['extrait','Extrait']];
-const PROD_F = [['disney','Disney'],['pixar','Pixar'],['dreamworks','DreamWorks'],['illumination','Illumination'],['ghibli','Studio Ghibli']];
-const PROD_S = [['disney','Disney'],['pixar','Pixar'],['dreamworks','DreamWorks']];
+const PROD_F = [['disney','Disney'],['pixar','Pixar'],['dreamworks','DreamWorks'],['illumination','Illumination'],['ghibli','Studio Ghibli'],['netflix','Netflix']];
+const PROD_S = [['disney','Disney'],['pixar','Pixar'],['dreamworks','DreamWorks'],['netflix','Netflix']];
 const CATS = [
   {id:'musiques',label:'Musiques',icon:'🎵'},
   {id:'films',label:'Films',icon:'🎬',subs:STD,studios:PROD_F},
@@ -12,7 +12,7 @@ const CATS = [
   {id:'animes',label:'Animes',icon:'🌸',subs:[['opening','Opening'],['ending','Ending'],['ost','Bande son (OST)'],['extrait','Extrait']]},
   {id:'jeux',label:'Jeux vidéo',icon:'🎮',subs:[['theme','Thème principal'],['ost','Bande son'],['cinematique','Extrait de cinématique']]},
   {id:'memes',label:'Mèmes',icon:'😂',subs:[['fr','Mèmes français'],['en','Mèmes internationaux (anglais)'],['politique','Mèmes politiques (français)']]},
-  {id:'parodies',label:'Parodies',icon:'🎭',subs:[['web','YouTube et réseaux sociaux'],['tv','Télévision']]}
+  {id:'parodies',label:'Parodies',icon:'🎭',subs:[['web','YouTube et réseaux sociaux'],['ytp','YouTube Poop'],['tv','Télévision']]}
 ];
 const GP = [
   ['face','Reconnaissance faciale','👤','Un visage, un personnage'],
@@ -24,11 +24,11 @@ const GP = [
 ];
 const catKeys = c => [...(c.subs ? c.subs.map(s => c.id+'.'+s[0]) : [c.id]), ...(c.studios||[]).map(s => c.id+'.@'+s[0])];
 const ALL = CATS.flatMap(catKeys);
-const OLD = ALL.filter(k => !k.includes('.@') && k !== 'series.cartoon');
+const OLD = ALL.filter(k => !k.includes('.@') && k !== 'series.cartoon' && k !== 'parodies.ytp');
 const DEF = {
   categories: ALL, catsSeen: OLD, players: 0, names: Array.from({length:8},(_,i)=>'Joueur '+(i+1)),
   gameplays: [], firstTypes: ['anime','serie','film'], firstDur: 30, vaLang: 'both', animeLang: 'both',
-  guessTime: 30, revealTime: 8, rounds: 10, volume: 70, ytKey: '', years: [YMIN, YMAX], blacklist: ['Harry Potter','J.K. Rowling']
+  guessTime: 30, revealTime: 8, rounds: 10, volume: 70, sfx: true, ytKey: '', years: [YMIN, YMAX], blacklist: ['Harry Potter','J.K. Rowling']
 };
 const S = {};
 for (const k in DEF) { try { const v = localStorage.getItem('bt_'+k); S[k] = v === null ? structuredClone(DEF[k]) : JSON.parse(v); } catch { S[k] = structuredClone(DEF[k]); } }
@@ -109,11 +109,11 @@ function renderHome() {
     <div class="flex flex-wrap gap-2 mb-3">${S.blacklist.map((b,i)=>`<button class="chip on" data-act="bl-del" data-v="${i}">${esc(b)} ✕</button>`).join('') || '<span class="text-sm text-slate-500">Aucune exclusion</span>'}</div>
     <div class="flex gap-2"><input id="blIn" list="dl" class="inp" placeholder="Un titre, un acteur, un doubleur…"><button class="btn" data-act="bl-add">Ajouter</button></div><datalist id="dl">${dl}</datalist></section>
   </div>
-  <div class="startbar"><span class="text-sm text-slate-400"><b id="cnt" class="text-white"></b> extraits disponibles</span><button class="btn-primary" data-act="start">Lancer la partie</button></div>`;
+  <div class="startbar"><span id="cnt" class="text-sm text-slate-400"></span><button class="btn-primary" data-act="start">Lancer la partie</button></div>`;
   updYears(); updCount(); scrollTo(0, y);
 }
 function updYears() { const [a,b] = S.years; const f = $('#tlf'); if (!f) return; f.style.left = (a-YMIN)/(YMAX-YMIN)*100+'%'; f.style.width = (b-a)/(YMAX-YMIN)*100+'%'; $('#yl').textContent = a+' – '+b; }
-function updCount() { const c = $('#cnt'); if (c) c.textContent = pool().length; }
+function updCount() { const c = $('#cnt'); if (!c) return; const p = pool(); c.innerHTML = '<b class="text-white">'+p.length+'</b> extraits · <b class="text-white">'+new Set(p.map(workKey)).size+'</b> œuvres'; }
 
 $('#home').addEventListener('click', e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
@@ -210,14 +210,24 @@ function setVol(v) {
 function updVolWarn() { $('#volwarn').classList.toggle('hidden', !(G && G.phase === 'guess' && G.item && (ytId(G.item.url) || G.item['no-yt']) && S.volume <= 2)); }
 $('#vol').addEventListener('input', e => setVol(e.target.value));
 $('#volIco').onclick = () => setVol(S.volume > 0 ? 0 : prevVol || 70);
+function setSfx(v) { set('sfx', !!v); const b = $('#sfx'); b.textContent = S.sfx ? '🔔' : '🔕'; b.title = S.sfx ? 'Sons du jeu : activés' : 'Sons du jeu : coupés'; b.setAttribute('aria-pressed', String(!S.sfx)); }
+$('#sfx').onclick = () => { setSfx(!S.sfx); if (S.sfx) { const a = new Audio('audio/correct.wav'); a.volume = S.volume / 100; a.play().catch(() => {}); } };
 
+const workKey = it => it.work ? n(it.work) : it.oeuvre ? n(it.oeuvre) : it.category === 'musiques' ? n(it.name+' '+it.author) : n(it.name);
+function pickQueue(p) {
+  const seen = new Set(), q = [];
+  for (const it of shuffle(p)) { const k = workKey(it); if (seen.has(k)) continue; seen.add(k); q.push(it); if (q.length >= S.rounds) break; }
+  return q;
+}
 async function startGame() {
   const p = pool();
   if (!p.length) return toast('Aucun extrait ne correspond à ces réglages');
   show('game');
-  G = { queue: shuffle(p).slice(0, S.rounds), i: 0, scores: Array(Math.max(1,S.players)).fill(0), phase: 'idle', found: 0 };
+  const queue = pickQueue(p);
+  G = { queue, i: 0, scores: Array(Math.max(1,S.players)).fill(0), phase: 'idle', found: 0 };
   $('#play').innerHTML = '';
   if (p.some(i => ytId(i.url))) { toast('Chargement du lecteur…'); await Promise.race([initPlayer(), new Promise(r => setTimeout(r, 8000))]); if (!ytp || !ytp.loadVideoById) toast('Lecteur YouTube indisponible : vérifie ta connexion'); }
+  if (queue.length < S.rounds) toast('Seulement '+queue.length+' œuvres différentes avec ces réglages');
   startRound();
 }
 function startRound() {
@@ -304,7 +314,7 @@ function reveal(w, pts = 0, bonus = 0) {
   $('#stage').classList.remove('paused'); $('#stage').classList.add('revealed');
   $('#mask').className = 'mask full'; $('#mask').innerHTML = maskHTML(true);
   $('#bar').style.width = '0%';
-  if (w !== null) { const a = new Audio('audio/correct.wav'); a.volume = S.volume / 100; a.play().catch(() => {}); }
+  if (w !== null && S.sfx) { const a = new Audio('audio/correct.wav'); a.volume = S.volume / 100; a.play().catch(() => {}); }
   const info = [it.year, it.author, it.oeuvre, (it.actors||[]).join(', '), (it.doubleurs||[]).length ? 'Voix : '+it.doubleurs.join(', ') : ''].filter(Boolean).map(esc).join(' · ');
   const res = w === null ? '<p class="text-slate-400 mt-1">Personne n’a trouvé</p>' : `<p class="text-pink-400 font-semibold mt-1">${(S.players ? esc(S.names[w]) : 'Bien joué !')+' +'+pts+(bonus ? ' (bonus '+bonus+')' : '')}</p>`;
   $('#answer').innerHTML = `<div class="ans"><h3>${esc(it.name)}</h3><p class="text-slate-400 text-sm mt-1">${info}</p>${res}<div class="rb" style="animation-duration:${S.revealTime}s"></div><button class="btn mt-4" data-next>Suivant →</button></div>`;
@@ -337,5 +347,5 @@ function endGame() {
   $('#again').onclick = startGame; $('#goHome').onclick = () => { show('home'); renderHome(); };
 }
 
-setVol(S.volume);
+setVol(S.volume); setSfx(S.sfx);
 loadData().then(renderHome);

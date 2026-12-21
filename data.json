@@ -321,7 +321,10 @@
   "author": "Piotr Maciejewski",
   "oeuvre": "Cyberpunk 2077",
   "url": "https://www.youtube.com/watch?v=FrEcA8f8hts",
-  "start": 0
+  "start": 0,
+  "aliases":[
+    "Cyberpunk 2077"
+  ]
  },
  {
   "id": "vgm-002",
@@ -332,7 +335,10 @@
   "author": "Dawid Podsiadło, P.T. Adamczyk",
   "oeuvre": "Cyberpunk 2077",
   "url": "https://www.youtube.com/watch?v=u15tEo0wsQI",
-  "start": 0
+  "start": 0,
+  "aliases":[
+    "Cyberpunk 2077"
+  ]
  },
  {
   "id": "vgm-003",
@@ -344,9 +350,10 @@
   "oeuvre": "Cyberpunk 2077",
   "url": "https://www.youtube.com/watch?v=AN1RJF55NXI",
   "start": 0,
-  "aliases" :[
-    "SAMURAI - Never Fade Away",
-    "Refused - Never Fade Away"
+  "aliases": [
+   "SAMURAI - Never Fade Away",
+   "Cyberpunk 2077",
+   "Refused - Never Fade Away"
   ]
  },
  {
@@ -359,9 +366,10 @@
   "oeuvre": "Cyberpunk 2077",
   "url": "https://www.youtube.com/watch?v=Mutz2DgRofw",
   "start": 10,
-  "aliases" :[
-    "Rat Boy - Crustpunk",
-    "IBDY - Crustpunk"
+  "aliases": [
+   "Rat Boy - Crustpunk",
+   "IBDY - Crustpunk",
+   "Cyberpunk 2077"
   ]
  },
  {
@@ -374,9 +382,10 @@
   "oeuvre": "Cyberpunk 2077",
   "url": "https://www.youtube.com/watch?v=JVTS3fyoAEQ",
   "start": 10,
-  "aliases" :[
-    "Rat Boy - Crustpunk",
-    "IBDY - Crustpunk"
+  "aliases": [
+   "Rat Boy - Crustpunk",
+   "Cyberpunk 2077",
+   "IBDY - Crustpunk"
   ]
  },
  {
@@ -389,11 +398,11 @@
   "oeuvre": "Grand Theft Auto VI",
   "url": "https://www.youtube.com/watch?v=JWxoRY7AFSw",
   "start": 0,
-  "aliases" :[
-    "Tame Impala - Flower In A Hurricane",
-    "GTA 6",
-    "Grand Theft Auto 6",
-    "GTA VI"
+  "aliases": [
+   "Tame Impala - Flower In A Hurricane",
+   "GTA 6",
+   "Grand Theft Auto 6",
+   "GTA VI"
   ]
  },
  {
@@ -627,8 +636,8 @@
   "author": "El Risitas",
   "url": "https://www.youtube.com/watch?v=GDLBaHjy9Ho",
   "start": 275,
-  "aliases":[
-    "ISSOU"
+  "aliases": [
+   "ISSOU"
   ]
  },
  {
@@ -640,8 +649,8 @@
   "author": "Hampton the Hampster",
   "url": "https://www.youtube.com/watch?v=02lbBZgVnrY",
   "start": 0,
-  "aliases":[
-    "Hamster Dance"
+  "aliases": [
+   "Hamster Dance"
   ]
  },
  {
@@ -691,7 +700,7 @@
   "type": "web",
   "year": 2017,
   "author": "CaptainSparklez",
-  "url": "https://www.youtube.com/watch?v=rBPrIwwMYAw",
+  "url": "https://www.youtube.com/watch?v=cPJUBQd-PNM",
   "start": 0,
   "aliases": [
    "Creeper Aww man",
@@ -702,7 +711,7 @@
   "id": "parodie-005",
   "name": "Bonne nuit les tipeu",
   "category": "parodies",
-  "type": "web",
+  "type": "ytp",
   "year": 2018,
   "author": "EnfluredeRenard",
   "url": "https://www.youtube.com/watch?v=_N4XunFaSnU",
@@ -803,9 +812,9 @@
   "author": "Underworld",
   "url": "https://www.youtube.com/watch?v=sHK9usHwxSs",
   "start": 0,
-  "aliases":[
-    "Dark And Long",
-    "Dark Train"
+  "aliases": [
+   "Dark And Long",
+   "Dark Train"
   ]
  },
  {
@@ -817,8 +826,8 @@
   "author": "Tame Impala",
   "url": "https://www.youtube.com/watch?v=6KjVYeQ9SRw",
   "start": 0,
-  "aliases":[
-    "JENNIE - Dracula"
+  "aliases": [
+   "JENNIE - Dracula"
   ]
  },
  {
@@ -1189,6 +1198,20 @@
   "url": "https://www.youtube.com/watch?v=234a0963oVw",
   "start": 0,
   "lang": "vf"
+ },
+ {
+  "id": "anime-013",
+  "name": "Dandadan",
+  "category": "animes",
+  "type": "opening",
+  "year": 2024,
+  "author": "Creepy Nuts",
+  "aliases": [
+   "Otonoke"
+  ],
+  "url": "https://www.youtube.com/watch?v=tRwHpyOq4P4",
+  "start": 0,
+  "lang": "vostfr"
  },
  {
   "id": "parodie-006",
@@ -1611,5 +1634,625 @@
   ],
   "url": "https://www.youtube.com/watch?v=gKoaAow1XLY",
   "start": 0
+ },
+ {
+  "id": "serie-026",
+  "name": "The Office",
+  "category": "series",
+  "type": "theme",
+  "year": 2005,
+  "author": "Jay Ferguson",
+  "aliases": [
+   "The Office US"
+  ],
+  "url": "https://www.youtube.com/watch?v=4iisysmwB_k",
+  "start": 0
+ },
+ {
+  "id": "serie-027",
+  "name": "Dr House",
+  "category": "series",
+  "type": "theme",
+  "year": 2004,
+  "author": "Massive Attack",
+  "aliases": [
+   "House"
+  ],
+  "url": "https://www.youtube.com/watch?v=IUBO3bA6JEY",
+  "start": 0
+ },
+ {
+  "id": "serie-028",
+  "name": "Les Soprano",
+  "category": "series",
+  "type": "theme",
+  "year": 1999,
+  "author": "Alabama 3",
+  "aliases": [
+   "The Sopranos",
+   "Woke Up This Morning"
+  ],
+  "url": "https://www.youtube.com/watch?v=fO6ddzILEXE",
+  "start": 25
+ },
+ {
+  "id": "serie-029",
+  "name": "Narcos",
+  "category": "series",
+  "type": "theme",
+  "year": 2015,
+  "author": "Rodrigo Amarante",
+  "aliases": [
+   "Tuyo"
+  ],
+  "url": "https://www.youtube.com/watch?v=zNPXnAVyAUA",
+  "start": 0
+ },
+ {
+  "id": "serie-030",
+  "name": "Sherlock",
+  "category": "series",
+  "type": "theme",
+  "year": 2010,
+  "author": "David Arnold & Michael Price",
+  "aliases": [
+   "Sherlock BBC"
+  ],
+  "url": "https://www.youtube.com/watch?v=RWW7L7hq-38",
+  "start": 0
+ },
+ {
+  "id": "serie-031",
+  "name": "Doctor Who",
+  "category": "series",
+  "type": "theme",
+  "year": 2005,
+  "author": "Murray Gold",
+  "aliases": [
+   "Dr Who"
+  ],
+  "url": "https://www.youtube.com/watch?v=c6E4IsTvPbI",
+  "start": 0
+ },
+ {
+  "id": "serie-032",
+  "name": "Les Feux de l'amour",
+  "category": "series",
+  "type": "theme",
+  "year": 1973,
+  "author": "Barry De Vorzon & Perry Botkin Jr.",
+  "aliases": [
+   "Nadia's Theme"
+  ],
+  "url": "https://www.youtube.com/watch?v=gWFP-P9YBv0",
+  "start": 0
+ },
+ {
+  "id": "serie-033",
+  "name": "Vikings",
+  "category": "series",
+  "type": "theme",
+  "year": 2013,
+  "author": "Fever Ray",
+  "aliases": [
+   "If I Had a Heart"
+  ],
+  "url": "https://www.youtube.com/watch?v=USOsp5yQhZY",
+  "start": 0
+ },
+ {
+  "id": "serie-034",
+  "name": "Futurama",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1999,
+  "author": "Christopher Tyng",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=Tz8HmN2uvuk",
+  "start": 40
+ },
+ {
+  "id": "serie-035",
+  "name": "South Park",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1997,
+  "author": "Primus",
+  "aliases": [
+   "Theme from South Park"
+  ],
+  "url": "https://www.youtube.com/watch?v=g8FsVK0yL3c",
+  "start": 5
+ },
+ {
+  "id": "serie-036",
+  "name": "Les Griffin",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1999,
+  "author": "Walter Murphy",
+  "aliases": [
+   "Family Guy"
+  ],
+  "url": "https://www.youtube.com/watch?v=VileKLJz6tQ",
+  "start": 0
+ },
+ {
+  "id": "serie-037",
+  "name": "Rick et Morty",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2013,
+  "author": "Ryan Elder",
+  "aliases": [
+   "Rick and Morty"
+  ],
+  "url": "https://www.youtube.com/watch?v=fcrm8XIvbcY",
+  "start": 0
+ },
+ {
+  "id": "serie-038",
+  "name": "Avatar : le dernier maître de l'air",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2005,
+  "author": "Jeremy Zuckerman",
+  "aliases": [
+   "Avatar The Last Airbender",
+   "Avatar"
+  ],
+  "url": "https://www.youtube.com/watch?v=zMrMDvW5MaM",
+  "start": 0
+ },
+ {
+  "id": "serie-039",
+  "name": "Totally Spies!",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2001,
+  "aliases": [
+   "Totally Spies"
+  ],
+  "url": "https://www.youtube.com/watch?v=QzpHRCfd5vU",
+  "start": 5
+ },
+ {
+  "id": "serie-040",
+  "name": "Les Razmoket",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1991,
+  "author": "Mark Mothersbaugh",
+  "aliases": [
+   "Rugrats"
+  ],
+  "url": "https://www.youtube.com/watch?v=3Hbi9ajKOy8",
+  "start": 0
+ },
+ {
+  "id": "serie-041",
+  "name": "La Bande à Picsou",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1987,
+  "author": "Mark Mueller",
+  "aliases": [
+   "DuckTales"
+  ],
+  "studio": "disney",
+  "url": "https://www.youtube.com/watch?v=TJatQjcE4fg",
+  "start": 2
+ },
+ {
+  "id": "film-016",
+  "name": "Pirates des Caraïbes",
+  "category": "films",
+  "type": "ost",
+  "year": 2003,
+  "author": "Klaus Badelt",
+  "aliases": [
+   "Pirates of the Caribbean",
+   "He's a Pirate"
+  ],
+  "actors": [
+   "Johnny Depp"
+  ],
+  "studio":"disney",
+  "url": "https://www.youtube.com/watch?v=BuYf0taXoNw",
+  "start": 0
+ },
+ {
+  "id": "film-017",
+  "name": "Le Seigneur des anneaux",
+  "category": "films",
+  "type": "ost",
+  "year": 2001,
+  "author": "Howard Shore",
+  "aliases": [
+   "The Lord of the Rings",
+   "Concerning Hobbits"
+  ],
+  "actors": [
+   "Elijah Wood"
+  ],
+  "url": "https://www.youtube.com/watch?v=CL_3mlOPnGI",
+  "start": 0
+ },
+ {
+  "id": "film-018",
+  "name": "Jurassic Park",
+  "category": "films",
+  "type": "theme",
+  "year": 1993,
+  "author": "John Williams",
+  "aliases": [],
+  "actors": [
+   "Sam Neill"
+  ],
+  "url": "https://www.youtube.com/watch?v=lDlU08RU7Tk",
+  "start": 68
+ },
+ {
+  "id": "film-019",
+  "name": "Titanic",
+  "category": "films",
+  "type": "ost",
+  "year": 1997,
+  "author": "James Horner",
+  "aliases": [
+   "My Heart Will Go On"
+  ],
+  "actors": [
+   "Leonardo DiCaprio",
+   "Kate Winslet"
+  ],
+  "url": "https://www.youtube.com/watch?v=9bFHsd3o1w0",
+  "start": 0
+ },
+ {
+  "id": "film-020",
+  "name": "Indiana Jones",
+  "category": "films",
+  "type": "theme",
+  "year": 1981,
+  "author": "John Williams",
+  "aliases": [
+   "Raiders of the Lost Ark",
+   "Les Aventuriers de l'arche perdue",
+   "Raiders March"
+  ],
+  "actors": [
+   "Harrison Ford"
+  ],
+  "url": "https://www.youtube.com/watch?v=ntXJJwEk1NA",
+  "start": 0
+ },
+ {
+  "id": "film-021",
+  "name": "Retour vers le futur",
+  "category": "films",
+  "type": "theme",
+  "year": 1985,
+  "author": "Alan Silvestri",
+  "aliases": [
+   "Back to the Future"
+  ],
+  "actors": [
+   "Michael J. Fox"
+  ],
+  "url": "https://www.youtube.com/watch?v=LpbHlXPmmcE",
+  "start": 0
+ },
+ {
+  "id": "film-022",
+  "name": "Mission: Impossible",
+  "category": "films",
+  "type": "theme",
+  "year": 1996,
+  "author": "Lalo Schifrin",
+  "aliases": [
+   "Mission Impossible"
+  ],
+  "actors": [
+   "Tom Cruise"
+  ],
+  "url": "https://www.youtube.com/watch?v=O07WucFwdq8",
+  "start": 0
+ },
+ {
+  "id": "film-023",
+  "name": "Le Parrain",
+  "category": "films",
+  "type": "theme",
+  "year": 1972,
+  "author": "Nino Rota",
+  "aliases": [
+   "The Godfather",
+   "Love Theme"
+  ],
+  "actors": [
+   "Marlon Brando",
+   "Al Pacino"
+  ],
+  "url": "https://www.youtube.com/watch?v=Flb01Ni3p3M",
+  "start": 0
+ },
+ {
+  "id": "film-024",
+  "name": "Gladiator",
+  "category": "films",
+  "type": "ost",
+  "year": 2000,
+  "author": "Lisa Gerrard",
+  "aliases": [
+   "Now We Are Free"
+  ],
+  "actors": [
+   "Russell Crowe"
+  ],
+  "url": "https://www.youtube.com/watch?v=ghxzLw2wRis",
+  "start": 113
+ },
+ {
+  "id": "film-025",
+  "name": "Soeur de Sort",
+  "category": "films",
+  "type": "ost",
+  "year": 2026,
+  "author": "Emei",
+  "aliases": [
+   "The Understudy",
+   "Steps"
+  ],
+  "studio": "netflix",
+  "url": "https://www.youtube.com/watch?v=oykbw9YCgsU",
+  "start": 52
+ },
+ {
+  "id": "vgm-007",
+  "name": "Super Mario Bros. Theme",
+  "category": "jeux",
+  "type": "theme",
+  "year": 1985,
+  "author": "Koji Kondo",
+  "aliases": [
+   "Super Mario Bros",
+   "Mario"
+  ],
+  "oeuvre": "Super Mario Bros.",
+  "url": "https://www.youtube.com/watch?v=NTa6Xbzfq1U",
+  "start": 0
+ },
+ {
+  "id": "vgm-008",
+  "name": "Overworld Theme",
+  "category": "jeux",
+  "type": "theme",
+  "year": 1986,
+  "author": "Koji Kondo",
+  "aliases": [
+   "Zelda",
+   "The Legend of Zelda",
+   "Link to the Past"
+  ],
+  "oeuvre": "The Legend of Zelda: Link to the Past",
+  "url": "https://www.youtube.com/watch?v=ukfppyAQ2uA",
+  "start": 0
+ },
+ {
+  "id": "vgm-009",
+  "name": "Korobeiniki",
+  "category": "jeux",
+  "type": "theme",
+  "year": 1984,
+  "author": "Hirokazu Tanaka",
+  "aliases": [
+   "Tetris Theme",
+   "Tetris"
+  ],
+  "oeuvre": "Tetris",
+  "url": "https://www.youtube.com/watch?v=NmCCQxVBfyM",
+  "start": 0
+ },
+ {
+  "id": "vgm-010",
+  "name": "Sweden",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2011,
+  "author": "C418",
+  "aliases": [
+   "Minecraft"
+  ],
+  "oeuvre": "Minecraft",
+  "url": "https://www.youtube.com/watch?v=aBkTkxKDduc",
+  "start": 55
+ },
+ {
+  "id": "vgm-011",
+  "name": "Megalovania",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2015,
+  "author": "Toby Fox",
+  "aliases": [
+   "Undertale"
+  ],
+  "oeuvre": "Undertale",
+  "url": "https://www.youtube.com/watch?v=0FCvzsVlXpQ",
+  "start": 0
+ },
+ {
+  "id": "vgm-012",
+  "name": "Dragonborn",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2011,
+  "author": "Jeremy Soule",
+  "aliases": [
+   "Skyrim",
+   "Skyrim Main Theme"
+  ],
+  "oeuvre": "The Elder Scrolls V: Skyrim",
+  "url": "https://www.youtube.com/watch?v=813-3iL5OsE",
+  "start": 0
+ },
+ {
+  "id": "vgm-013",
+  "name": "Green Hill Zone",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1991,
+  "author": "Masato Nakamura",
+  "aliases": [
+   "Sonic",
+   "Sonic le Hérisson"
+  ],
+  "oeuvre": "Sonic the Hedgehog",
+  "url": "https://www.youtube.com/watch?v=NaAb1s0MCQQ",
+  "todo": true
+ },
+ {
+  "id": "vgm-014",
+  "name": "One-Winged Angel",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1997,
+  "author": "Nobuo Uematsu",
+  "aliases": [
+   "FF7",
+   "Final Fantasy 7"
+  ],
+  "oeuvre": "Final Fantasy VII",
+  "url": "https://www.youtube.com/watch?v=IYMTzLxGv3M",
+  "start": 0
+ },
+ {
+  "id": "vgm-015",
+  "name": "Still Alive",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2007,
+  "author": "Jonathan Coulton",
+  "aliases": [
+   "Portal"
+  ],
+  "oeuvre": "Portal",
+  "url": "https://www.youtube.com/watch?v=-JZLqTnZZlY",
+  "start": 0
+ },
+ {
+  "id": "vgm-016",
+  "name": "Halo Theme",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2001,
+  "author": "Martin O'Donnell & Michael Salvatori",
+  "aliases": [
+   "Halo"
+  ],
+  "oeuvre": "Halo: Combat Evolved",
+  "url": "https://www.youtube.com/watch?v=DOZLSho2o-M",
+  "start": 0
+ },
+ {
+  "id": "vgm-017",
+  "name": "The Last of Us",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2013,
+  "author": "Gustavo Santaolalla",
+  "aliases": [
+   "TLOU"
+  ],
+  "oeuvre": "The Last of Us",
+  "url": "https://www.youtube.com/watch?v=Pt1pOY3_W64",
+  "start": 0
+ },
+ {
+  "id": "vgm-018",
+  "name": "Red Dead Redemption 2",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2018,
+  "author": "Woody Jackson",
+  "aliases": [
+   "RDR2"
+  ],
+  "oeuvre": "Red Dead Redemption 2",
+  "url": "https://www.youtube.com/watch?v=5iGoLmFK8jw",
+  "start": 0
+ },
+ {
+  "id": "vgm-019",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2020,
+  "author": "Yu-Peng",
+  "oeuvre": "Genshin Impact",
+  "url": "https://www.youtube.com/watch?v=EEYMlUVKmyE",
+  "start": 0
+ },
+ {
+  "id": "vgm-020",
+  "name": "Star Rail",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2023,
+  "author": "Wen Chi",
+  "oeuvre": "Honkai Star Rail",
+  "url": "https://www.youtube.com/watch?v=O72z3z8JvRA",
+  "start": 0
+ },
+ {
+  "id": "vgm-021",
+  "name": "Silver Palace",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2026,
+  "oeuvre": "Silver Palace",
+  "url": "https://www.youtube.com/watch?v=1Oq0_QrD--Q",
+  "start": 0
+ },
+ {
+  "id": "vgm-022",
+  "name": "Petit Planet",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2026,
+  "oeuvre": "Petit Planet",
+  "url": "https://www.youtube.com/watch?v=qf2HPQt0e1g",
+  "start": 0
+ },
+ {
+  "id": "vgm-023",
+  "name": "Aniimo",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2026,
+  "author": "POOKIELUV",
+  "oeuvre": "Aniimo",
+  "url": "https://www.youtube.com/watch?v=I0KkY9xeknE",
+  "start": 0
+ },
+ {
+  "id": "vgm-024",
+  "name": "Damned",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2010,
+  "author": "Kevin Sherwood",
+  "oeuvre": "Call of Duty Black Ops: Zombies",
+  "url": "https://www.youtube.com/watch?v=apBWd1FLK9s",
+  "start": 0,
+  "aliases": [
+    "Call of Duty Zombies",
+    "CoD Zombies",
+    "bo1 Zombies",
+    "bo Zombies",
+    "black ops Zombies",
+    "black ops 1 Zombies"
+  ]
  }
 ]
