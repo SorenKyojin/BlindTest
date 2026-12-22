@@ -154,7 +154,7 @@ function initPlayer() {
     playerVars:{controls:0,disablekb:1,rel:0,modestbranding:1,playsinline:1,iv_load_policy:3,fs:0},
     events:{ onReady:() => { applyVol(); res(); },
       onStateChange:e => { if (e.data === 1) applyVol(); if (e.data === 1 && G && G.phase === 'guess') startTimer(); },
-      onError:() => { if (G && G.phase === 'guess') { toast('Vidéo indisponible, on passe à la suite'); next(); } } } }); }));
+      onError:e => { if (G && G.phase === 'guess') { warnBlocked(G.item, e && e.data); toast('Vidéo indisponible, on passe à la suite'); next(); } } } }); }));
   return playerReady;
 }
 const label = it => { if (it.gameplay) { const g = GP.find(x => x[0]===it.gameplay); return g[2]+' '+g[1]; } const c = CATS.find(c => c.id===it.category), s = c && c.subs && c.subs.find(s => s[0]===it.type); const st = c && c.studios && c.studios.find(x => x[0]===it.studio); return c ? c.icon+' '+c.label+(s?' · '+s[1]:'')+(st?' · '+st[1]:'') : ''; };
@@ -195,11 +195,13 @@ function renderHdr() {
 }
 function say(msg, cls) { const f = $('#fb'); if (f) f.innerHTML = `<span class="fb ${cls}">${msg}</span>`; }
 let prevVol = 70;
+const YT_ERR = {2:'lien invalide',5:'erreur du lecteur HTML5',100:'vidéo introuvable, supprimée ou privée',101:'lecture intégrée interdite par le propriétaire',150:'lecture intégrée interdite par le propriétaire',153:'référent absent : ouvre le site via http://localhost, pas en file://'};
+function warnBlocked(it, code) { console.warn('[Blindtest] Vidéo bloquée — nom : « '+it.name+' » | auteur : '+(it.author || 'inconnu')+' | lien : '+it.url+' | id : '+it.id+' | erreur YouTube '+code+(YT_ERR[code] ? ' ('+YT_ERR[code]+')' : '')); }
 const sfx = f => { if (!S.sfx) return; const a = new Audio('audio/'+f); a.volume = S.volume / 100; a.play().catch(() => {}); };
 const au = new Audio(); au.preload = 'auto';
 au.onplaying = () => { applyVol(); if (G && G.phase === 'guess') startTimer(); };
 au.ontimeupdate = () => { if (G && G.endAt && au.currentTime >= G.endAt) au.pause(); };
-au.onerror = () => { if (G && G.phase === 'guess' && G.item && G.item['no-yt']) { toast('Fichier audio introuvable : '+G.item.url); next(); } };
+au.onerror = () => { if (G && G.phase === 'guess' && G.item && G.item['no-yt']) { console.warn('[Blindtest] Fichier audio introuvable — nom : « '+G.item.name+' » | auteur : '+(G.item.author || 'inconnu')+' | fichier : '+G.item.url+' | id : '+G.item.id); toast('Fichier audio introuvable : '+G.item.url); next(); } };
 const mPause = () => { try { ytp.pauseVideo(); } catch {} try { au.pause(); } catch {} };
 const mPlay = () => { if (G && G.item && G.item['no-yt']) au.play().catch(() => {}); else try { ytp.playVideo(); } catch {} };
 const mStop = () => { try { ytp.stopVideo(); } catch {} try { au.pause(); } catch {} };
