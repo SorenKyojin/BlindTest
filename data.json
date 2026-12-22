@@ -3055,6 +3055,71 @@
   "start": 17
  },
  {
+  "id": "anime-028",
+  "name": "Date a Live",
+  "category": "animes",
+  "type": "opening",
+  "year": 2015,
+  "author": "sweet ARMS",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=Vz_BqxcdHMM",
+  "start": 0
+ },
+ {
+  "id": "anime-029",
+  "name": "Golden Time",
+  "category": "animes",
+  "type": "opening",
+  "year": 2013,
+  "author": "Horie Yui",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=ZWre4Mde13I",
+  "start": 0
+ },
+ {
+  "id": "anime-030",
+  "name": "Call of the Night",
+  "category": "animes",
+  "type": "ending",
+  "year": 2022,
+  "author": "Creepy Nuts",
+  "aliases": [
+    "Yofukashi no uta"
+  ],
+  "url": "https://www.youtube.com/watch?v=ZWre4Mde13I",
+  "start": 0
+ },
+ {
+  "id": "anime-031",
+  "name": "Jojo's Bizarre Adventure",
+  "category": "animes",
+  "type": "opening",
+  "year": 2018,
+  "author": "Coda",
+  "aliases": [
+    "Golden Wind",
+    "Fighting Gold"
+  ],
+  "url": "https://www.youtube.com/watch?v=ZWre4Mde13I",
+  "start": 5
+ },
+ {
+  "id": "anime-032",
+  "name": "Tensei shitara slime datta ken 2",
+  "category": "animes",
+  "type": "ost",
+  "year": 2018,
+  "author": "Hitoshi Fujima",
+  "aliases": [
+    "Tensura",
+    "Tensura 2",
+    "Tensei shitara slime datta ken",
+    "Elements Garden"
+  ],
+  "url": "https://www.youtube.com/watch?v=WKUxIlsWz6E",
+  "start": 5
+ },
+ {
   "id": "mus-038",
   "name": "Ce matin va être une pure soirée",
   "category": "musiques",
@@ -3519,6 +3584,20 @@
   "author": "PULCINO PIO",
   "aliases": [],
   "url": "https://www.youtube.com/watch?v=6GsPLAslPIA",
+  "start": 4
+ },
+ {
+  "id": "mus-080",
+  "name": "glitter ✩‧₊˚",
+  "category": "musiques",
+  "type": "pop",
+  "year": 2012,
+  "author": "lexycat",
+  "aliases": [
+    "lexycat glitter",
+    "lexycat - glitter"
+  ],
+  "url": "https://www.youtube.com/watch?v=VJGaVkDpWr4",
   "start": 4
  }
 ]
