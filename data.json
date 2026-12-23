@@ -3869,12 +3869,51 @@
   "name": "Rock It for Me",
   "category": "musiques",
   "type": "electro",
-  "year": 2020,
+  "year": 2012,
   "author": "Caravan Palace",
   "aliases": [],
   "no-yt":true,
   "url": "audio/extracts/caravan_palace_rock_it_for_me.mp3",
-  "thumbnail":"img/tn/caravan_palace_rock_it_for_me.png",
+  "thumbnail":"img/tn/caravan_palace_panic.png",
   "start": 26
+ },
+ {
+  "id": "mus-085",
+  "name": "Lone Digger",
+  "category": "musiques",
+  "type": "electro",
+  "year": 2015,
+  "author": "Caravan Palace",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/caravan-palace-lone-digger.mp3",
+  "thumbnail":"img/tn/caravan_palace_lone_digger.png",
+  "start": 3
+ },
+ {
+  "id": "mus-086",
+  "name": "Dramophone",
+  "category": "musiques",
+  "type": "electro",
+  "year": 2012,
+  "author": "Caravan Palace",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/caravan_palace_dramophone.mp3",
+  "thumbnail":"img/tn/caravan_palace_panic.png",
+  "start": 26
+ },
+ {
+  "id": "mus-087",
+  "name": "Close to You",
+  "category": "musiques",
+  "type": "pop",
+  "year": 2025,
+  "author": "pinkpantheress",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/pinkpantheress_close_to_you.mp3",
+  "thumbnail":"img/tn/pinkpantheress_close_to_you.png",
+  "start": 0
  }
 ]
