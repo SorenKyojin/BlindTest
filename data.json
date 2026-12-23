@@ -2379,6 +2379,37 @@
   ]
  },
  {
+  "id": "vgm-033",
+  "name": "Luxor 3",
+  "category": "musiques",
+  "type": "jpop",
+  "year": 2007,
+  "author": "MumboJumbo",
+  "aliases": [
+    "Luxor 3 Danger"
+  ],
+  "no-yt":true,
+  "url": "audio/extracts/luxor-3-danger.mp3",
+  "thumbnail":"img/tn/luxor3.jpg",
+  "start": 0
+ },
+ {
+  "id": "vgm-034",
+  "name": "Minecraft",
+  "category": "musiques",
+  "type": "musique",
+  "year": 2007,
+  "author": "Lena Raine",
+  "aliases": [
+    "Pigstep",
+    "Lena Raine Pigstep"
+  ],
+  "no-yt":true,
+  "url": "audio/extracts/Lena Raine - Pigstep.mp3",
+  "thumbnail":"img/tn/minecraft_nether.png",
+  "start": 22
+ },
+ {
   "id": "film-026",
   "name": "Avatar",
   "category": "films",
@@ -3915,5 +3946,171 @@
   "url": "audio/extracts/pinkpantheress_close_to_you.mp3",
   "thumbnail":"img/tn/pinkpantheress_close_to_you.png",
   "start": 0
+ },
+ {
+  "id": "mus-088",
+  "name": "A.D.H.D.",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 2011,
+  "author": "Kendrick Lamar",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/Kendrick Lamar - A.D.H.D..mp3",
+  "thumbnail":"img/tn/kendrick_lamar_section_80.jpg",
+  "start": 0
+ },
+ {
+  "id": "mus-089",
+  "name": "Dancer",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 2020,
+  "author": "Vladimir Cauchemar",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/vladimir_cauchemar_dancer.mp3",
+  "thumbnail":"img/tn/vlad_cauch_dancer.jpg",
+  "start": 0
+ },
+ {
+  "id": "mus-090",
+  "name": "Motorsport",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 2018,
+  "author": "Migos",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/migos-motorsport-ft-nicki-minaj-cardi-b.mp3",
+  "thumbnail":"img/tn/migos_motorsport.png",
+  "start": 42
+ },
+ {
+  "id": "mus-091",
+  "name": "Givin it up",
+  "category": "musiques",
+  "type": "pop",
+  "year": 1993,
+  "author": "Incognito",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/incognito-givin-it-up.mp3",
+  "thumbnail":"img/tn/incognito_givin_it_up.png",
+  "start": 0
+ },
+ {
+  "id": "mus-092",
+  "name": "Gangsta's Paradise",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 1995,
+  "author": "Coolio",
+  "aliases": [
+    "Gangsta Paradise"
+  ],
+  "no-yt":true,
+  "url": "audio/extracts/gangstas-paradise.mp3",
+  "thumbnail":"img/tn/gangsta_paradise.png",
+  "start": 49
+ },
+ {
+  "id": "mus-093",
+  "name": "Hood Gone Love It",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 2011,
+  "author": "Jay Rock, Kendrick Lamar",
+  "aliases": [
+    "Jay Rock Hood Gone Love It",
+    "Jay Rock Hood - Gone Love It",
+    "Kendrick Lamar Hood Gone Love It",
+    "Kendrick Lamar - Hood Gone Love It"
+  ],
+  "no-yt":true,
+  "url": "audio/extracts/Hood Gone Love It (feat. Kendrick Lamar).mp3",
+  "thumbnail":"img/tn/Hood Gone Love It.png",
+  "start": 10
+ },
+ {
+  "id": "mus-094",
+  "name": "Panini",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 2019,
+  "author": "Lil Nas X",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/lil-nas-x-panini-official-audio.mp3",
+  "thumbnail":"img/tn/lil_nas_x_panini.png",
+  "start": 44
+ },
+ {
+  "id": "mus-095",
+  "name": "Leat'eq",
+  "category": "musiques",
+  "type": "jpop",
+  "year": 2018,
+  "author": "TOKYO",
+  "aliases": [
+    "Nya Ichi Ni San Nya Arigato"
+  ],
+  "no-yt":true,
+  "url": "audio/extracts/leateq-tokyo.mp3",
+  "thumbnail":"img/tn/tokyo_leateq.jpg",
+  "start": 16
+ },
+ {
+  "id": "mus-096",
+  "name": "Hung Up",
+  "category": "musiques",
+  "type": "pop",
+  "year": 2018,
+  "author": "Madonna",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/Madonna - Hung Up (Album Version).mp3",
+  "thumbnail":"img/tn/madonna_hung_up.png",
+  "start": 44
+ },
+ {
+  "id": "mus-097",
+  "name": "ROCKSTAR",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2021,
+  "author": "GALACTIKA",
+  "oeuvre":"dokeV",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/GALACTIKA - ROCKSTAR.mp3",
+  "thumbnail":"img/tn/galactika_rockstar.png",
+  "start": 0
+ },
+ {
+  "id": "mus-098",
+  "name": "Clash Assassins",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2020,
+  "author": "JOYCA & Mastu",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/joyca-clash-assassins-feat-mastu.mp3",
+  "thumbnail":"img/tn/clash_assassins.png",
+  "start": 22
+ },
+ {
+  "id": "mus-099",
+  "name": "Push the Feeling on",
+  "category": "musiques",
+  "type": "electro",
+  "year": 1995,
+  "author": "Nightcrawlers",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/nightcrawlers-push-the-feeling-on.mp3",
+  "thumbnail":"img/tn/nightcrawlers_push_the_feeling_on.jpg",
+  "start": 39
  }
 ]
