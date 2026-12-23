@@ -326,6 +326,7 @@
   "start": 0,
   "aliases": [
    "Cyberpunk 2077",
+   "Cyberpunk",
    "V3RM1N - Finis",
    "V3RM1N Finis"
   ]
@@ -341,7 +342,8 @@
   "url": "https://www.youtube.com/watch?v=u15tEo0wsQI",
   "start": 0,
   "aliases": [
-   "Cyberpunk 2077"
+   "Cyberpunk 2077",
+   "Cyberpunk"
   ]
  },
  {
@@ -357,6 +359,7 @@
   "aliases": [
    "SAMURAI - Never Fade Away",
    "Cyberpunk 2077",
+   "Cyberpunk",
    "Refused - Never Fade Away"
   ]
  },
@@ -2258,21 +2261,121 @@
  },
  {
   "id": "vgm-024",
-  "name": "Damned",
+  "name": "Call of Duty Black Ops: Zombies",
   "category": "jeux",
   "type": "theme",
   "year": 2010,
   "author": "Kevin Sherwood",
-  "oeuvre": "Call of Duty Black Ops: Zombies",
   "url": "https://www.youtube.com/watch?v=apBWd1FLK9s",
   "start": 0,
   "aliases": [
+   "Damned",
    "Call of Duty Zombies",
    "CoD Zombies",
    "bo1 Zombies",
    "bo Zombies",
    "black ops Zombies",
    "black ops 1 Zombies"
+  ]
+ },
+ {
+  "id": "vgm-025",
+  "name": "Petit Planet",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2026,
+  "author": "HOYO-MiX",
+  "url": "https://www.youtube.com/watch?v=4nd-csBXlRQ",
+  "start": 0,
+  "aliases": [
+   "P'tite Planète"
+  ]
+ },
+ {
+  "id": "vgm-026",
+  "name": "Tomodachi Life",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2013,
+  "author": "Daisuke Matsuoka",
+  "url": "https://www.youtube.com/watch?v=KEeEZTb-Ed4",
+  "start": 0,
+  "aliases": []
+ },
+ {
+  "id": "vgm-027",
+  "name": "Animal Crossing: New Horizon",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2020,
+  "author": "Kazumi Totaka",
+  "url": "https://www.youtube.com/watch?v=f0yelOf7rGI",
+  "start": 0,
+  "aliases": []
+ },
+ {
+  "id": "vgm-028",
+  "name": "Left4Dead 2",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2009,
+  "author": "Mike Morasky",
+  "url": "https://www.youtube.com/watch?v=kcbtiFidGdI",
+  "start": 10,
+  "aliases": [
+    "Left4Dead 2 Dead Centre"
+  ]
+ },
+ {
+  "id": "vgm-029",
+  "name": "Left4Dead 2",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2009,
+  "author": "Mike Morasky",
+  "url": "https://www.youtube.com/watch?v=CMCfZodRoIs",
+  "start": 18,
+  "aliases": [
+    "Left4Dead 2 Dark Carnival"
+  ]
+ },
+ {
+  "id": "vgm-030",
+  "name": "Left4Dead 2",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2009,
+  "author": "Mike Morasky",
+  "url": "https://www.youtube.com/watch?v=ZuRU35K1rF8",
+  "start": 0,
+  "aliases": [
+    "Left4Dead 2 Swamp Fever"
+  ]
+ },
+ {
+  "id": "vgm-031",
+  "name": "Escape the Backrooms",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2022,
+  "author": "insOmic",
+  "url": "https://www.youtube.com/watch?v=Dq70pgFUMBQ",
+  "start": 0,
+  "aliases": [
+    "insOmic The Menu"
+  ]
+ },
+ {
+  "id": "vgm-032",
+  "name": "Escape the Backrooms",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2022,
+  "author": "insOmic",
+  "url": "https://www.youtube.com/watch?v=jMiIyyYYWoU",
+  "start": 0,
+  "aliases": [
+    "Left4Dead 2 Swamp Fever"
   ]
  },
  {
@@ -2546,6 +2649,20 @@
   "studio": "ghibli",
   "url": "https://www.youtube.com/watch?v=y1MyXypbVho",
   "start": 37
+ },
+ {
+  "id": "film-043",
+  "name": "Soul",
+  "category": "films",
+  "type": "ost",
+  "year": 2020,
+  "author": "Trent Reznor & Atticus Ross",
+  "aliases": [
+   "Epiphany"
+  ],
+  "studio": "pixar",
+  "url": "https://www.youtube.com/watch?v=vbBVrfkFe2I",
+  "start": 60
  },
  {
   "id": "serie-042",
@@ -3120,11 +3237,105 @@
   "start": 5
  },
  {
+  "id": "anime-033",
+  "name": "Avatar: Les Septs Refuges",
+  "category": "animes",
+  "type": "ost",
+  "year": 2026,
+  "author": "Jeremy Zuckerman",
+  "aliases": [
+    "Return To Me",
+    "Avatar Seven Havens",
+    "Avatar"
+  ],
+  "url": "https://www.youtube.com/watch?v=AaC3p_cCHoU",
+  "start": 22
+ },
+ {
+  "id": "anime-034",
+  "name": "Frieren",
+  "category": "animes",
+  "type": "ost",
+  "year": 2023,
+  "author": "Evan Call",
+  "aliases": [
+    "Time Flows Ever Onward",
+    "Sousou no Frieren",
+    "Frieren la Fossoyeuse"
+  ],
+  "url": "https://www.youtube.com/watch?v=AaC3p_cCHoU",
+  "start": 22
+ },
+ {
+  "id": "cine-001",
+  "name": "Cyberpunk 2077",
+  "category": "jeux",
+  "type": "cinematique",
+  "year": 2020,
+  "author": "CD Projekt RED",
+  "aliases": [
+    "Cyberpunk"
+  ],
+  "url": "https://www.youtube.com/watch?v=943MWwFyn3w",
+  "start": 7729
+ },
+ {
+  "id": "cine-002",
+  "name": "God of War 4",
+  "category": "jeux",
+  "type": "cinematique",
+  "year": 2018,
+  "author": "Santa Monica Studio",
+  "aliases": [
+    "God of War"
+  ],
+  "url": "https://www.youtube.com/watch?v=RW2PgATwEnA",
+  "start": 2602
+ },
+ {
+  "id": "cine-003",
+  "name": "The Last of Us (Remastered)",
+  "category": "jeux",
+  "type": "cinematique",
+  "year": 2014,
+  "author": "Naughty Dog",
+  "aliases": [
+    "The Last of Us"
+  ],
+  "url": "https://www.youtube.com/watch?v=nveogGtJnNQ",
+  "start": 3093
+ },
+ {
+  "id": "cine-004",
+  "name": "League of Legends",
+  "category": "jeux",
+  "type": "cinematique",
+  "year": 2026,
+  "author": "Riot Games, Forts",
+  "aliases": [
+    "Salvation",
+    "Le Salut"
+  ],
+  "url": "https://www.youtube.com/watch?v=nveogGtJnNQ",
+  "start": 213
+ },
+ {
+  "id": "cine-005",
+  "name": "Silver Palace",
+  "category": "jeux",
+  "type": "cinematique",
+  "year": 2026,
+  "author": "ElementA",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=gl769DflMHI",
+  "start": 672
+ },
+ {
   "id": "mus-038",
   "name": "Ce matin va être une pure soirée",
   "category": "musiques",
   "type": "rapfr",
-  "year": 1998,
+  "year": 2010,
   "author": "Fatal Bazooka",
   "aliases": [],
   "url": "https://www.youtube.com/watch?v=AS4GlgkW5Fc",
@@ -3599,5 +3810,71 @@
   ],
   "url": "https://www.youtube.com/watch?v=VJGaVkDpWr4",
   "start": 4
+ },
+ {
+  "id": "mus-081",
+  "name": "Into The Void",
+  "category": "musiques",
+  "type": "techno",
+  "year": 2025,
+  "author": "POLTERGST, RØØTZ, Jordan Lindley",
+  "aliases": [
+    "POLTERGST Into The Void",
+    "ROOTZ Into The Void"
+  ],
+  "url": "https://www.youtube.com/watch?v=vm5Do0HZuzU",
+  "start": 10
+ },
+ {
+  "id": "mus-081",
+  "name": "Massacre",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2025,
+  "author": "SKARS",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=Qi-Lo2Jt-30",
+  "start": 7
+ },
+ {
+  "id": "mus-082",
+  "name": "Fluxxwave",
+  "category": "musiques",
+  "type": "musique",
+  "year": 2025,
+  "author": "Clovis Reyes",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/fluxxwave.mp3",
+  "thumbnail":"img/tn/fluxxwave.png",
+  "start": 59
+ },
+ {
+  "id": "mus-083",
+  "name": "After Party",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 2020,
+  "author": "Don Toliver",
+  "aliases": [
+    "Capybara meme"
+  ],
+  "no-yt":true,
+  "url": "audio/extracts/don_toliver_after_party.mp3",
+  "thumbnail":"img/tn/don_toliver_after_party.png",
+  "start": 0
+ },
+ {
+  "id": "mus-084",
+  "name": "Rock It for Me",
+  "category": "musiques",
+  "type": "electro",
+  "year": 2020,
+  "author": "Caravan Palace",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/caravan_palace_rock_it_for_me.mp3",
+  "thumbnail":"img/tn/caravan_palace_rock_it_for_me.png",
+  "start": 26
  }
 ]
