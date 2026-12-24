@@ -1,4 +1,8 @@
 'use strict';
+const EYES_FILE = 'eyes.json';   // base du gameplay « deviner un personnage avec son œil »
+const EYE_RATIO = 0.2;           // part des manches « œil » dans un blindtest (si le gameplay est activé)
+const TYPE_CAT = {anime:'animes',animes:'animes',film:'films',films:'films',serie:'series',series:'series','dessin anime':'series',cartoon:'series',jeu:'jeux',jeux:'jeux','jeu video':'jeux','jeux video':'jeux'};
+const toEyeItem = (e, i) => ({ id: e.id || 'eye-'+(i+1), _eye: true, gameplay: 'retine', name: e.name, oeuvre: e.oeuvre, type: e.type, aliases: e.aliases || [], year: e.year, studio: e.studio, image: 'img/eyes/'+e.eye, thumbnail: e.thumbnail ? 'img/tn/'+e.thumbnail : '', characterImg: e.character ? 'img/character/'+e.character : '' });
 const DATA_FILES = ['data.json']; // ajoute d'autres fichiers ici (ex. 'data/animes.json')
 const $ = s => document.querySelector(s);
 const YMIN = 1860, YMAX = new Date().getFullYear();
@@ -47,6 +51,7 @@ async function loadData() {
   try {
     let all = [];
     for (const f of DATA_FILES) { const r = await fetch(f); if (!r.ok) throw new Error(f); all = all.concat(await r.json()); }
+    try { const r = await fetch(EYES_FILE); if (r.ok) all = all.concat((await r.json()).filter(e => e.eye && e.name && !e.todo).map(toEyeItem)); } catch {}
     DATA = all;
   } catch (e) { loadErr = 'Impossible de lire les fichiers JSON ('+e.message+'). Ouvre le site via un petit serveur local : lance « python -m http.server » dans ce dossier, puis va sur http://localhost:8000'; }
 }
@@ -59,6 +64,7 @@ function pool() {
     if (it.year && (it.year < S.years[0] || it.year > S.years[1])) return false;
     if (it.gameplay) {
       if (!S.gameplays.includes(it.gameplay)) return false;
+      if (it._eye) { const c = TYPE_CAT[n(it.type)]; if (c && !S.categories.some(k => k.startsWith(c+'.') && !k.includes('.@'))) return false; }
       if (it.gameplay === 'voix-doubleur' && S.vaLang !== 'both' && it.lang && it.lang !== S.vaLang) return false;
       if (it.gameplay === 'premieres' && !S.firstTypes.includes(it.media)) return false;
     } else {
@@ -196,6 +202,15 @@ function renderHdr() {
 }
 function say(msg, cls) { const f = $('#fb'); if (f) f.innerHTML = `<span class="fb ${cls}">${msg}</span>`; }
 let prevVol = 70;
+const bgm = new Audio(); bgm.loop = true; let bgmList = null;
+async function loadBgm() {
+  if (bgmList) return; bgmList = [];
+  for (let i = 1; i <= 40; i++) { const u = 'audio/bgm_eyes'+i+'.mp3'; try { const r = await fetch(u, { method: 'HEAD' }); if (!r.ok) break; bgmList.push(u); } catch { break; } }
+}
+const bgmStop = () => { try { bgm.pause(); bgm.currentTime = 0; } catch {} };
+function bgmSync(it) { if (!it._eye || !bgmList || !bgmList.length) return bgmStop(); bgm.src = bgmList[Math.random() * bgmList.length | 0]; bgm.volume = S.volume / 100 * 0.6; bgm.play().catch(() => {}); }
+const IMG_ERR = `onerror="this.style.display='none';console.warn('[Blindtest] Image introuvable : '+this.getAttribute('src'))"`;
+const eyeHTML = (it, full) => { const big = full && it.characterImg; return `<img class="${big ? 'char' : 'eye'}" src="${esc(big ? it.characterImg : it.image)}" alt="" ${IMG_ERR}>` + (it.thumbnail ? `<img class="tn" src="${esc(it.thumbnail)}" alt="" ${IMG_ERR}>` : ''); };
 const YT_ERR = {2:'lien invalide',5:'erreur du lecteur HTML5',100:'vidéo introuvable, supprimée ou privée',101:'lecture intégrée interdite par le propriétaire',150:'lecture intégrée interdite par le propriétaire',153:'référent absent : ouvre le site via http://localhost, pas en file://'};
 function warnBlocked(it, code) { console.warn('[Blindtest] Vidéo bloquée — nom : « '+it.name+' » | auteur : '+(it.author || 'inconnu')+' | lien : '+it.url+' | id : '+it.id+' | erreur YouTube '+code+(YT_ERR[code] ? ' ('+YT_ERR[code]+')' : '')); }
 const sfx = f => { if (!S.sfx) return; const a = new Audio('audio/'+f); a.volume = S.volume / 100; a.play().catch(() => {}); };
@@ -205,8 +220,8 @@ au.ontimeupdate = () => { if (G && G.endAt && au.currentTime >= G.endAt) au.paus
 au.onerror = () => { if (G && G.phase === 'guess' && G.item && G.item['no-yt']) { console.warn('[Blindtest] Fichier audio introuvable — nom : « '+G.item.name+' » | auteur : '+(G.item.author || 'inconnu')+' | fichier : '+G.item.url+' | id : '+G.item.id); toast('Fichier audio introuvable : '+G.item.url); next(); } };
 const mPause = () => { try { ytp.pauseVideo(); } catch {} try { au.pause(); } catch {} };
 const mPlay = () => { if (G && G.item && G.item['no-yt']) au.play().catch(() => {}); else try { ytp.playVideo(); } catch {} };
-const mStop = () => { try { ytp.stopVideo(); } catch {} try { au.pause(); } catch {} };
-function applyVol() { au.volume = S.volume / 100; try { ytp.setVolume(S.volume); S.volume === 0 ? ytp.mute() : ytp.unMute(); } catch {} }
+const mStop = () => { try { ytp.stopVideo(); } catch {} try { au.pause(); } catch {} bgmStop(); };
+function applyVol() { au.volume = S.volume / 100; bgm.volume = S.volume / 100 * 0.6; try { ytp.setVolume(S.volume); S.volume === 0 ? ytp.mute() : ytp.unMute(); } catch {} }
 function setVol(v) {
   v = Math.max(0, Math.min(100, +v)); set('volume', v); if (v > 0) prevVol = v;
   $('#vol').value = v; $('#volIco').textContent = v === 0 ? '🔇' : v < 40 ? '🔈' : '🔊'; applyVol(); updVolWarn();
@@ -219,8 +234,12 @@ $('#sfx').onclick = () => { setSfx(!S.sfx); if (S.sfx) sfx('correct.wav'); };
 
 const workKey = it => it.work ? n(it.work) : it.oeuvre ? n(it.oeuvre) : it.category === 'musiques' ? n(it.name+' '+it.author) : n(it.name);
 function pickQueue(p) {
-  const seen = new Set(), q = [];
-  for (const it of shuffle(p)) { const k = workKey(it); if (seen.has(k)) continue; seen.add(k); q.push(it); if (q.length >= S.rounds) break; }
+  const seen = new Set();
+  const take = (arr, k) => { const out = []; for (const it of arr) { if (out.length >= k) break; const w = workKey(it); if (seen.has(w)) continue; seen.add(w); out.push(it); } return out; };
+  const eyes = shuffle(p.filter(i => i._eye)), normal = shuffle(p.filter(i => !i._eye));
+  const nE = !eyes.length ? 0 : !normal.length ? S.rounds : Math.min(eyes.length, Math.max(1, Math.round(S.rounds * EYE_RATIO)));
+  const E = take(eyes, nE), q = take(normal, S.rounds - E.length);
+  E.forEach(e => q.splice(Math.random() * (q.length + 1) | 0, 0, e));
   return q;
 }
 async function startGame() {
@@ -231,6 +250,7 @@ async function startGame() {
   G = { queue, i: 0, scores: Array(Math.max(1,S.players)).fill(0), phase: 'idle', found: 0 };
   $('#play').innerHTML = '';
   if (p.some(i => ytId(i.url))) { toast('Chargement du lecteur…'); await Promise.race([initPlayer(), new Promise(r => setTimeout(r, 8000))]); if (!ytp || !ytp.loadVideoById) toast('Lecteur YouTube indisponible : vérifie ta connexion'); }
+  if (queue.some(i => i._eye)) await loadBgm();
   if (queue.length < S.rounds) toast('Seulement '+queue.length+' œuvres différentes avec ces réglages');
   startRound();
 }
@@ -240,13 +260,13 @@ function startRound() {
   au.pause(); Object.assign(G, { endAt:0, phase:'guess', locked:new Set(), buzzed:null, paused:false, el:0, mc:0, timer:0 });
   const st = $('#stage'); st.classList.remove('revealed','paused'); st.classList.toggle('img', !!it.image); st.classList.toggle('thumb', !!it['no-yt']);
   const pic = it.image || (it['no-yt'] && it.thumbnail);
-  $('#imgbox').innerHTML = pic ? `<img src="${esc(pic)}" alt="" onerror="this.style.display='none'">` : '';
+  $('#imgbox').innerHTML = it._eye ? eyeHTML(it, false) : pic ? `<img src="${esc(pic)}" alt="" onerror="this.style.display='none'">` : '';
   $('#cap').textContent = caption(it); $('#answer').innerHTML = '';
   G.tier = null; renderHdr(); getViews(it).then(v => { if (G && G.item === it) { G.tier = tier(v); renderHdr(); } }); updVolWarn();
   $('#bar').style.width = '100%'; $('#clock').textContent = S.guessTime;
   const letters = [...it.name].map((c,i) => /[\p{L}\p{N}]/u.test(c) ? i : -1).filter(i => i >= 0);
   G.order = shuffle(letters); $('#mask').className = 'mask'; $('#mask').innerHTML = prog() ? maskHTML() : '';
-  renderPlay();
+  renderPlay(); bgmSync(it);
   const id = ytId(it.url);
   if (it['no-yt'] && it.url) {
     try { ytp && ytp.stopVideo(); } catch {}
@@ -316,6 +336,7 @@ function reveal(w, pts = 0, bonus = 0) {
   const it = G.item, id = ytId(it.url);
   G.endAt = 0; try { if (it['no-yt']) au.play(); else if (it.gameplay === 'premieres' && id) ytp.loadVideoById({videoId:id, startSeconds:it.start||0}); else ytp.playVideo(); } catch {}
   $('#stage').classList.remove('paused'); $('#stage').classList.add('revealed');
+  if (it._eye) $('#imgbox').innerHTML = eyeHTML(it, true);
   $('#mask').className = 'mask full'; $('#mask').innerHTML = maskHTML(true);
   $('#bar').style.width = '0%';
   if (w !== null) sfx('correct.wav');

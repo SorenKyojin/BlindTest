@@ -86,3 +86,9 @@ body{background:radial-gradient(900px 500px at 85% -10%,#ff4d8d22,transparent),r
 .stage.thumb.revealed #imgbox{display:block}
 
 .vol{width:auto}.vol .rng{width:6rem}
+
+#imgbox img.eye,#imgbox img.char{animation:eyein .8s cubic-bezier(.2,.8,.2,1)}
+#imgbox img.char{animation-name:charin;animation-duration:.7s}
+#imgbox img.tn{position:absolute;right:.75rem;top:.75rem;width:76px;height:auto;max-height:110px;object-fit:cover;border-radius:.6rem;border:1px solid var(--line);box-shadow:0 8px 24px -8px #000;animation:pop .5s}
+@keyframes eyein{from{opacity:0;transform:scale(1.08)}}
+@keyframes charin{from{opacity:0;transform:scale(.94)}}

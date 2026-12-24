@@ -1,0 +1,16 @@
+[
+ {
+  "id": "eye-001",
+  "eye": "momo_ayase.png",
+  "thumbnail": "dandadan.png",
+  "name": "Momo Ayase",
+  "oeuvre": "Dandadan",
+  "type": "anime",
+  "character": "momo_ayase.jpg",
+  "aliases": [
+   "Ayase Momo",
+   "Momo"
+  ],
+  "year": 2024
+ }
+]
