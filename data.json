@@ -1217,7 +1217,7 @@
    "Otonoke"
   ],
   "url": "https://www.youtube.com/watch?v=tRwHpyOq4P4",
-  "start": 0,
+  "start": 40,
   "lang": "vostfr"
  },
  {
@@ -2044,7 +2044,8 @@
   ],
   "oeuvre": "Super Mario Bros.",
   "url": "https://www.youtube.com/watch?v=NTa6Xbzfq1U",
-  "start": 0
+  "start": 0,
+  "studio": "nintendo"
  },
  {
   "id": "vgm-008",
@@ -2060,7 +2061,8 @@
   ],
   "oeuvre": "The Legend of Zelda: Link to the Past",
   "url": "https://www.youtube.com/watch?v=ukfppyAQ2uA",
-  "start": 0
+  "start": 0,
+  "studio": "nintendo"
  },
  {
   "id": "vgm-009",
@@ -2300,7 +2302,8 @@
   "author": "Daisuke Matsuoka",
   "url": "https://www.youtube.com/watch?v=KEeEZTb-Ed4",
   "start": 0,
-  "aliases": []
+  "aliases": [],
+  "studio": "nintendo"
  },
  {
   "id": "vgm-027",
@@ -2311,7 +2314,8 @@
   "author": "Kazumi Totaka",
   "url": "https://www.youtube.com/watch?v=f0yelOf7rGI",
   "start": 0,
-  "aliases": []
+  "aliases": [],
+  "studio": "nintendo"
  },
  {
   "id": "vgm-028",
@@ -2323,7 +2327,7 @@
   "url": "https://www.youtube.com/watch?v=kcbtiFidGdI",
   "start": 10,
   "aliases": [
-    "Left4Dead 2 Dead Centre"
+   "Left4Dead 2 Dead Centre"
   ]
  },
  {
@@ -2336,7 +2340,7 @@
   "url": "https://www.youtube.com/watch?v=CMCfZodRoIs",
   "start": 18,
   "aliases": [
-    "Left4Dead 2 Dark Carnival"
+   "Left4Dead 2 Dark Carnival"
   ]
  },
  {
@@ -2349,7 +2353,7 @@
   "url": "https://www.youtube.com/watch?v=ZuRU35K1rF8",
   "start": 0,
   "aliases": [
-    "Left4Dead 2 Swamp Fever"
+   "Left4Dead 2 Swamp Fever"
   ]
  },
  {
@@ -2362,7 +2366,7 @@
   "url": "https://www.youtube.com/watch?v=Dq70pgFUMBQ",
   "start": 0,
   "aliases": [
-    "insOmic The Menu"
+   "insOmic The Menu"
   ]
  },
  {
@@ -2375,7 +2379,7 @@
   "url": "https://www.youtube.com/watch?v=jMiIyyYYWoU",
   "start": 0,
   "aliases": [
-    "Left4Dead 2 Swamp Fever"
+   "Left4Dead 2 Swamp Fever"
   ]
  },
  {
@@ -2386,11 +2390,11 @@
   "year": 2007,
   "author": "MumboJumbo",
   "aliases": [
-    "Luxor 3 Danger"
+   "Luxor 3 Danger"
   ],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/luxor-3-danger.mp3",
-  "thumbnail":"img/tn/luxor3.jpg",
+  "thumbnail": "img/tn/luxor3.jpg",
   "start": 0
  },
  {
@@ -2401,12 +2405,12 @@
   "year": 2007,
   "author": "Lena Raine",
   "aliases": [
-    "Pigstep",
-    "Lena Raine Pigstep"
+   "Pigstep",
+   "Lena Raine Pigstep"
   ],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/Lena Raine - Pigstep.mp3",
-  "thumbnail":"img/tn/minecraft_nether.png",
+  "thumbnail": "img/tn/minecraft_nether.png",
   "start": 22
  },
  {
@@ -2716,7 +2720,7 @@
   "year": 2005,
   "author": "Faf Larage",
   "aliases": [
-    "Pas le temps"
+   "Pas le temps"
   ],
   "url": "https://www.youtube.com/watch?v=sugcFgpjuio",
   "start": 0
@@ -2747,7 +2751,7 @@
    "You're Not Alone"
   ],
   "url": "https://www.youtube.com/watch?v=xvygABMQy7g",
-  "studio":"netflix",
+  "studio": "netflix",
   "start": 0
  },
  {
@@ -2807,7 +2811,7 @@
   "year": 2016,
   "author": "Heavy Young Heathens",
   "aliases": [
-    "Being Evil Has a Price"
+   "Being Evil Has a Price"
   ],
   "url": "https://www.youtube.com/watch?v=WCXc6nml7ec",
   "start": 14
@@ -3232,7 +3236,7 @@
   "year": 2022,
   "author": "Creepy Nuts",
   "aliases": [
-    "Yofukashi no uta"
+   "Yofukashi no uta"
   ],
   "url": "https://www.youtube.com/watch?v=ZWre4Mde13I",
   "start": 0
@@ -3245,8 +3249,8 @@
   "year": 2018,
   "author": "Coda",
   "aliases": [
-    "Golden Wind",
-    "Fighting Gold"
+   "Golden Wind",
+   "Fighting Gold"
   ],
   "url": "https://www.youtube.com/watch?v=ZWre4Mde13I",
   "start": 5
@@ -3259,10 +3263,10 @@
   "year": 2018,
   "author": "Hitoshi Fujima",
   "aliases": [
-    "Tensura",
-    "Tensura 2",
-    "Tensei shitara slime datta ken",
-    "Elements Garden"
+   "Tensura",
+   "Tensura 2",
+   "Tensei shitara slime datta ken",
+   "Elements Garden"
   ],
   "url": "https://www.youtube.com/watch?v=WKUxIlsWz6E",
   "start": 5
@@ -3275,9 +3279,9 @@
   "year": 2026,
   "author": "Jeremy Zuckerman",
   "aliases": [
-    "Return To Me",
-    "Avatar Seven Havens",
-    "Avatar"
+   "Return To Me",
+   "Avatar Seven Havens",
+   "Avatar"
   ],
   "url": "https://www.youtube.com/watch?v=AaC3p_cCHoU",
   "start": 22
@@ -3290,9 +3294,9 @@
   "year": 2023,
   "author": "Evan Call",
   "aliases": [
-    "Time Flows Ever Onward",
-    "Sousou no Frieren",
-    "Frieren la Fossoyeuse"
+   "Time Flows Ever Onward",
+   "Sousou no Frieren",
+   "Frieren la Fossoyeuse"
   ],
   "url": "https://www.youtube.com/watch?v=AaC3p_cCHoU",
   "start": 22
@@ -3305,7 +3309,7 @@
   "year": 2020,
   "author": "CD Projekt RED",
   "aliases": [
-    "Cyberpunk"
+   "Cyberpunk"
   ],
   "url": "https://www.youtube.com/watch?v=943MWwFyn3w",
   "start": 7729
@@ -3318,7 +3322,7 @@
   "year": 2018,
   "author": "Santa Monica Studio",
   "aliases": [
-    "God of War"
+   "God of War"
   ],
   "url": "https://www.youtube.com/watch?v=RW2PgATwEnA",
   "start": 2602
@@ -3331,7 +3335,7 @@
   "year": 2014,
   "author": "Naughty Dog",
   "aliases": [
-    "The Last of Us"
+   "The Last of Us"
   ],
   "url": "https://www.youtube.com/watch?v=nveogGtJnNQ",
   "start": 3093
@@ -3344,8 +3348,8 @@
   "year": 2026,
   "author": "Riot Games, Forts",
   "aliases": [
-    "Salvation",
-    "Le Salut"
+   "Salvation",
+   "Le Salut"
   ],
   "url": "https://www.youtube.com/watch?v=nveogGtJnNQ",
   "start": 213
@@ -3424,9 +3428,9 @@
   "year": 1997,
   "author": "The Notorious B.I.G.",
   "aliases": [
-    "112 - Sky's The Limit",
-    "BiggieSmalls - Sky's The Limit",
-    "The Notorious B.I.G. ft 112 - Sky's The Limit"
+   "112 - Sky's The Limit",
+   "BiggieSmalls - Sky's The Limit",
+   "The Notorious B.I.G. ft 112 - Sky's The Limit"
   ],
   "url": "https://www.youtube.com/watch?v=nOUZI94P7Pc",
   "todo": true
@@ -3836,8 +3840,8 @@
   "year": 2012,
   "author": "lexycat",
   "aliases": [
-    "lexycat glitter",
-    "lexycat - glitter"
+   "lexycat glitter",
+   "lexycat - glitter"
   ],
   "url": "https://www.youtube.com/watch?v=VJGaVkDpWr4",
   "start": 4
@@ -3850,8 +3854,8 @@
   "year": 2025,
   "author": "POLTERGST, RØØTZ, Jordan Lindley",
   "aliases": [
-    "POLTERGST Into The Void",
-    "ROOTZ Into The Void"
+   "POLTERGST Into The Void",
+   "ROOTZ Into The Void"
   ],
   "url": "https://www.youtube.com/watch?v=vm5Do0HZuzU",
   "start": 10
@@ -3875,9 +3879,9 @@
   "year": 2025,
   "author": "Clovis Reyes",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/fluxxwave.mp3",
-  "thumbnail":"img/tn/fluxxwave.png",
+  "thumbnail": "img/tn/fluxxwave.png",
   "start": 59
  },
  {
@@ -3888,11 +3892,11 @@
   "year": 2020,
   "author": "Don Toliver",
   "aliases": [
-    "Capybara meme"
+   "Capybara meme"
   ],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/don_toliver_after_party.mp3",
-  "thumbnail":"img/tn/don_toliver_after_party.png",
+  "thumbnail": "img/tn/don_toliver_after_party.png",
   "start": 0
  },
  {
@@ -3903,9 +3907,9 @@
   "year": 2012,
   "author": "Caravan Palace",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/caravan_palace_rock_it_for_me.mp3",
-  "thumbnail":"img/tn/caravan_palace_panic.png",
+  "thumbnail": "img/tn/caravan_palace_panic.png",
   "start": 26
  },
  {
@@ -3916,9 +3920,9 @@
   "year": 2015,
   "author": "Caravan Palace",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/caravan-palace-lone-digger.mp3",
-  "thumbnail":"img/tn/caravan_palace_lone_digger.png",
+  "thumbnail": "img/tn/caravan_palace_lone_digger.png",
   "start": 3
  },
  {
@@ -3929,9 +3933,9 @@
   "year": 2012,
   "author": "Caravan Palace",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/caravan_palace_dramophone.mp3",
-  "thumbnail":"img/tn/caravan_palace_panic.png",
+  "thumbnail": "img/tn/caravan_palace_panic.png",
   "start": 26
  },
  {
@@ -3942,9 +3946,9 @@
   "year": 2025,
   "author": "pinkpantheress",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/pinkpantheress_close_to_you.mp3",
-  "thumbnail":"img/tn/pinkpantheress_close_to_you.png",
+  "thumbnail": "img/tn/pinkpantheress_close_to_you.png",
   "start": 0
  },
  {
@@ -3955,9 +3959,9 @@
   "year": 2011,
   "author": "Kendrick Lamar",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/Kendrick Lamar - A.D.H.D..mp3",
-  "thumbnail":"img/tn/kendrick_lamar_section_80.jpg",
+  "thumbnail": "img/tn/kendrick_lamar_section_80.jpg",
   "start": 0
  },
  {
@@ -3968,9 +3972,9 @@
   "year": 2020,
   "author": "Vladimir Cauchemar",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/vladimir_cauchemar_dancer.mp3",
-  "thumbnail":"img/tn/vlad_cauch_dancer.jpg",
+  "thumbnail": "img/tn/vlad_cauch_dancer.jpg",
   "start": 0
  },
  {
@@ -3981,9 +3985,9 @@
   "year": 2018,
   "author": "Migos",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/migos-motorsport-ft-nicki-minaj-cardi-b.mp3",
-  "thumbnail":"img/tn/migos_motorsport.png",
+  "thumbnail": "img/tn/migos_motorsport.png",
   "start": 42
  },
  {
@@ -3994,9 +3998,9 @@
   "year": 1993,
   "author": "Incognito",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/incognito-givin-it-up.mp3",
-  "thumbnail":"img/tn/incognito_givin_it_up.png",
+  "thumbnail": "img/tn/incognito_givin_it_up.png",
   "start": 0
  },
  {
@@ -4007,11 +4011,11 @@
   "year": 1995,
   "author": "Coolio",
   "aliases": [
-    "Gangsta Paradise"
+   "Gangsta Paradise"
   ],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/gangstas-paradise.mp3",
-  "thumbnail":"img/tn/gangsta_paradise.png",
+  "thumbnail": "img/tn/gangsta_paradise.png",
   "start": 49
  },
  {
@@ -4022,14 +4026,14 @@
   "year": 2011,
   "author": "Jay Rock, Kendrick Lamar",
   "aliases": [
-    "Jay Rock Hood Gone Love It",
-    "Jay Rock Hood - Gone Love It",
-    "Kendrick Lamar Hood Gone Love It",
-    "Kendrick Lamar - Hood Gone Love It"
+   "Jay Rock Hood Gone Love It",
+   "Jay Rock Hood - Gone Love It",
+   "Kendrick Lamar Hood Gone Love It",
+   "Kendrick Lamar - Hood Gone Love It"
   ],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/Hood Gone Love It (feat. Kendrick Lamar).mp3",
-  "thumbnail":"img/tn/Hood Gone Love It.png",
+  "thumbnail": "img/tn/Hood Gone Love It.png",
   "start": 10
  },
  {
@@ -4040,9 +4044,9 @@
   "year": 2019,
   "author": "Lil Nas X",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/lil-nas-x-panini-official-audio.mp3",
-  "thumbnail":"img/tn/lil_nas_x_panini.png",
+  "thumbnail": "img/tn/lil_nas_x_panini.png",
   "start": 44
  },
  {
@@ -4053,11 +4057,11 @@
   "year": 2018,
   "author": "TOKYO",
   "aliases": [
-    "Nya Ichi Ni San Nya Arigato"
+   "Nya Ichi Ni San Nya Arigato"
   ],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/leateq-tokyo.mp3",
-  "thumbnail":"img/tn/tokyo_leateq.jpg",
+  "thumbnail": "img/tn/tokyo_leateq.jpg",
   "start": 16
  },
  {
@@ -4068,9 +4072,9 @@
   "year": 2018,
   "author": "Madonna",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/Madonna - Hung Up (Album Version).mp3",
-  "thumbnail":"img/tn/madonna_hung_up.png",
+  "thumbnail": "img/tn/madonna_hung_up.png",
   "start": 44
  },
  {
@@ -4080,11 +4084,11 @@
   "type": "kpop",
   "year": 2021,
   "author": "GALACTIKA",
-  "oeuvre":"dokeV",
+  "oeuvre": "dokeV",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/GALACTIKA - ROCKSTAR.mp3",
-  "thumbnail":"img/tn/galactika_rockstar.png",
+  "thumbnail": "img/tn/galactika_rockstar.png",
   "start": 0
  },
  {
@@ -4095,9 +4099,9 @@
   "year": 2020,
   "author": "JOYCA & Mastu",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/joyca-clash-assassins-feat-mastu.mp3",
-  "thumbnail":"img/tn/clash_assassins.png",
+  "thumbnail": "img/tn/clash_assassins.png",
   "start": 22
  },
  {
@@ -4108,9 +4112,1269 @@
   "year": 1995,
   "author": "Nightcrawlers",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/nightcrawlers-push-the-feeling-on.mp3",
-  "thumbnail":"img/tn/nightcrawlers_push_the_feeling_on.jpg",
+  "thumbnail": "img/tn/nightcrawlers_push_the_feeling_on.jpg",
   "start": 39
+ },
+ {
+  "id": "vgm-035",
+  "name": "The Legend of Zelda: Ocarina of Time",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1998,
+  "author": "Koji Kondo",
+  "aliases": [
+   "Ocarina of Time",
+   "Zelda OoT",
+   "Gerudo Valley"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=0hEYvdMoF2g",
+  "start": 10
+ },
+ {
+  "id": "vgm-036",
+  "name": "Super Mario 64",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1996,
+  "author": "Koji Kondo",
+  "aliases": [
+   "Bob-omb Battlefield"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=CrjzjD67TZk",
+  "start": 0
+ },
+ {
+  "id": "vgm-037",
+  "name": "Donkey Kong Country",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1994,
+  "author": "David Wise",
+  "aliases": [
+   "DKC",
+   "Aquatic Ambience"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=o38ldEK8FjE",
+  "start": 0
+ },
+ {
+  "id": "vgm-038",
+  "name": "Pokémon Rouge et Bleu",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1996,
+  "author": "Junichi Masuda",
+  "aliases": [
+   "Pokémon Red and Blue",
+   "Pokémon Rouge",
+   "Pokémon Bleu",
+   "Pallet Town",
+   "Bourg Palette"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=cOWRNLaCMJg",
+  "start": 0
+ },
+ {
+  "id": "vgm-039",
+  "name": "Super Mario Galaxy",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2007,
+  "author": "Mahito Yokota",
+  "aliases": [
+   "Gusty Garden Galaxy"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=1bvDHAUv2ak",
+  "start": 12
+ },
+ {
+  "id": "vgm-040",
+  "name": "Mario Kart 64",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1996,
+  "author": "Kenta Nagata",
+  "aliases": [
+   "Rainbow Road"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=K5xdue7GFcc",
+  "start": 135
+ },
+ {
+  "id": "vgm-041",
+  "name": "Super Smash Bros. Brawl",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2008,
+  "author": "Nobuo Uematsu",
+  "aliases": [
+   "Smash Bros Brawl",
+   "Super Smash Bros",
+   "Brawl Main Theme"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=JBuEcxmZqPw",
+  "start": 5
+ },
+ {
+  "id": "vgm-042",
+  "name": "The Legend of Zelda: Breath of the Wild",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2017,
+  "author": "Manaka Kataoka",
+  "aliases": [
+   "Breath of the Wild",
+   "BOTW",
+   "Kass' Theme"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=1DAz_H4yzi0",
+  "start": 0
+ },
+ {
+  "id": "vgm-043",
+  "name": "Kirby Super Star",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1996,
+  "author": "Jun Ishikawa",
+  "aliases": [
+   "Kirby",
+   "Gourmet Race"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=Se1uh3PS78Y",
+  "start": 0
+ },
+ {
+  "id": "vgm-044",
+  "name": "Super Mario Odyssey",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2017,
+  "author": "Naoto Kubo",
+  "aliases": [
+   "Mario Odyssey",
+   "Jump Up, Super Star!"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=e9r5hx47kxM",
+  "start": 41
+ },
+ {
+  "id": "vgm-045",
+  "name": "F-Zero",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1990,
+  "author": "Yumiko Kanki",
+  "aliases": [
+   "Mute City"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=QxU0eHnQjo8",
+  "start": 19
+ },
+ {
+  "id": "vgm-046",
+  "name": "Metroid Zero Mission",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2004,
+  "author": "Hirokazu Tanaka",
+  "aliases": [
+   "Brinstar Theme",
+   "Metroid"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=hlrOAEr6dXc",
+  "start": 0
+ },
+ {
+  "id": "vgm-047",
+  "name": "Splatoon",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2015,
+  "aliases": [
+   "Splattack!"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=LBQmvJyIKTg",
+  "start": 5
+ },
+ {
+  "id": "vgm-048",
+  "name": "Pokémon Or et Argent",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1999,
+  "author": "Junichi Masuda",
+  "aliases": [
+   "Pokémon Gold and Silver",
+   "Pokémon Or",
+   "Pokémon Argent",
+   "Route 29"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=09yC4Ny8A5c",
+  "start": 0
+ },
+ {
+  "id": "vgm-049",
+  "name": "Super Mario World",
+  "category": "jeux",
+  "type": "theme",
+  "year": 1990,
+  "author": "Koji Kondo",
+  "aliases": [
+   "Overworld Theme"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=tAaGKo4XVvM",
+  "start": 0
+ },
+ {
+  "id": "vgm-050",
+  "name": "The Legend of Zelda: Majora's Mask",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2000,
+  "author": "Koji Kondo",
+  "aliases": [
+   "Majora's Mask",
+   "Clock Town"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=u2LEuANbk5s",
+  "start": 48
+ },
+ {
+  "id": "vgm-051",
+  "name": "Wii Sports",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2006,
+  "author": "Kazumi Totaka",
+  "aliases": [
+   "Wii Sports Theme"
+  ],
+  "studio": "nintendo",
+  "url": "https://www.youtube.com/watch?v=2qvAxPqy2wA",
+  "todo": true
+ },
+ {
+  "id": "anime-035",
+  "name": "Serial Experiments Lain",
+  "category": "animes",
+  "type": "opening",
+  "year": 1998,
+  "author": "Bôa",
+  "aliases": [
+   "Lain",
+   "Duvet"
+  ],
+  "url": "https://www.youtube.com/watch?v=MM8RufZr5lw",
+  "start": 0
+ },
+ {
+  "id": "anime-036",
+  "name": "Samurai Champloo",
+  "category": "animes",
+  "type": "opening",
+  "year": 2004,
+  "author": "Nujabes feat. Shing02",
+  "aliases": [
+   "Battlecry"
+  ],
+  "url": "https://www.youtube.com/watch?v=Eq6EYcpWB_c",
+  "start": 0
+ },
+ {
+  "id": "anime-037",
+  "name": "Ergo Proxy",
+  "category": "animes",
+  "type": "opening",
+  "year": 2006,
+  "author": "Radiohead",
+  "aliases": [
+   "Paranoid Android"
+  ],
+  "url": "https://www.youtube.com/watch?v=Lt8AfIeJOxw",
+  "start": 0
+ },
+ {
+  "id": "anime-038",
+  "name": "Welcome to the NHK",
+  "category": "animes",
+  "type": "opening",
+  "year": 2006,
+  "author": "Round Table featuring Nino",
+  "aliases": [
+   "NHK ni Youkoso",
+   "Welcome to the N.H.K.",
+   "Puzzle"
+  ],
+  "url": "https://www.youtube.com/watch?v=MeCHp0Bm_6g",
+  "start": 14
+ },
+ {
+  "id": "anime-039",
+  "name": "Paranoia Agent",
+  "category": "animes",
+  "type": "opening",
+  "year": 2004,
+  "author": "Susumu Hirasawa",
+  "aliases": [
+   "Mōsō Dairinin",
+   "Maboroshi no Ryuusei"
+  ],
+  "url": "https://www.youtube.com/watch?v=nuncFLIR1Qw",
+  "start": 0
+ },
+ {
+  "id": "anime-040",
+  "name": "Great Teacher Onizuka",
+  "category": "animes",
+  "type": "opening",
+  "year": 1999,
+  "author": "L'Arc~en~Ciel",
+  "aliases": [
+   "GTO",
+   "Driver's High"
+  ],
+  "url": "https://www.youtube.com/watch?v=2JGl6UzfPkE",
+  "start": 5
+ },
+ {
+  "id": "anime-041",
+  "name": "FLCL",
+  "category": "animes",
+  "type": "opening",
+  "year": 2000,
+  "author": "The Pillows",
+  "aliases": [
+   "Fooly Cooly",
+   "Furi Kuri",
+   "Ride on Shooting Star"
+  ],
+  "url": "https://www.youtube.com/watch?v=qgLZLuPBCOE",
+  "start": 26
+ },
+ {
+  "id": "anime-042",
+  "name": "Eden of the East",
+  "category": "animes",
+  "type": "opening",
+  "year": 2009,
+  "author": "Oasis",
+  "aliases": [
+   "Higashi no Eden",
+   "Falling Down"
+  ],
+  "url": "https://www.youtube.com/watch?v=4pdqeu9LW2c",
+  "start": 0
+ },
+ {
+  "id": "anime-043",
+  "name": "Toradora!",
+  "category": "animes",
+  "type": "opening",
+  "year": 2008,
+  "author": "Rie Kugimiya, Eri Kitamura & Yui Horie",
+  "aliases": [
+   "Toradora",
+   "Pre-Parade"
+  ],
+  "url": "https://www.youtube.com/watch?v=BDoNRDqgmT0",
+  "start": 14
+ },
+ {
+  "id": "anime-044",
+  "name": "Lucky Star",
+  "category": "animes",
+  "type": "opening",
+  "year": 2007,
+  "author": "Aya Hirano, Emiri Katou, Kaori Fukuhara & Aya Endo",
+  "aliases": [
+   "Raki Suta",
+   "Motteke! Sailor Fuku"
+  ],
+  "url": "https://www.youtube.com/watch?v=6iseNlvH2_s",
+  "start": 6
+ },
+ {
+  "id": "anime-045",
+  "name": "Space Dandy",
+  "category": "animes",
+  "type": "opening",
+  "year": 2014,
+  "author": "Yasuyuki Okamura",
+  "aliases": [
+   "Viva Namida"
+  ],
+  "url": "https://www.youtube.com/watch?v=OI9aye8uTCk",
+  "start": 1
+ },
+ {
+  "id": "anime-046",
+  "name": "Baccano!",
+  "category": "animes",
+  "type": "opening",
+  "year": 2007,
+  "author": "Paradise Lunch",
+  "aliases": [
+   "Baccano",
+   "Gun with a Smile"
+  ],
+  "url": "https://www.youtube.com/watch?v=gfKJ13-qqK8",
+  "start": 0
+ },
+ {
+  "id": "anime-047",
+  "name": "Tengen Toppa Gurren Lagann",
+  "category": "animes",
+  "type": "opening",
+  "year": 2007,
+  "author": "Shoko Nakagawa",
+  "aliases": [
+   "Gurren Lagann",
+   "Sorairo Days"
+  ],
+  "url": "https://www.youtube.com/watch?v=FwgMxjhXkKo",
+  "start": 5
+ },
+ {
+  "id": "anime-048",
+  "name": "Soul Eater",
+  "category": "animes",
+  "type": "opening",
+  "year": 2008,
+  "author": "T.M.Revolution",
+  "aliases": [
+   "Resonance"
+  ],
+  "url": "https://www.youtube.com/watch?v=zzJ8U8OtEsE",
+  "start": 0
+ },
+ {
+  "id": "anime-049",
+  "name": "Ghost in the Shell: Stand Alone Complex",
+  "category": "animes",
+  "type": "opening",
+  "year": 2002,
+  "author": "Origa",
+  "aliases": [
+   "GITS SAC",
+   "Ghost in the Shell",
+   "Inner Universe"
+  ],
+  "url": "https://www.youtube.com/watch?v=v1lBZ3urwBU",
+  "start": 0
+ },
+ {
+  "id": "anime-050",
+  "name": "Berserk",
+  "category": "animes",
+  "type": "ending",
+  "year": 1997,
+  "author": "Susumu Hirasawa",
+  "aliases": [
+   "Waiting So Long"
+  ],
+  "url": "https://www.youtube.com/watch?v=8MlYBcRr-dU",
+  "start": 0
+ },
+ {
+  "id": "anime-051",
+  "name": "Clannad",
+  "category": "animes",
+  "type": "ending",
+  "year": 2007,
+  "author": "Chata",
+  "aliases": [
+   "Dango Daikazoku"
+  ],
+  "url": "https://www.youtube.com/watch?v=cSipD1ob-y0",
+  "start": 0
+ },
+ {
+  "id": "anime-052",
+  "name": "La Mélancolie de Haruhi Suzumiya",
+  "category": "animes",
+  "type": "ending",
+  "year": 2006,
+  "author": "Aya Hirano, Minori Chihara & Yuko Goto",
+  "aliases": [
+   "Haruhi Suzumiya",
+   "Suzumiya Haruhi no Yuutsu",
+   "Hare Hare Yukai"
+  ],
+  "url": "https://www.youtube.com/watch?v=GLlH8jMBeR8",
+  "start": 0
+ },
+ {
+  "id": "anime-053",
+  "name": "Akame ga kill",
+  "category": "animes",
+  "type": "opening",
+  "year": 2014,
+  "author": "Rika Mayama",
+  "aliases": [
+   "Liar Mask",
+   "Red Eyes Sword"
+  ],
+  "url": "https://www.youtube.com/watch?v=mAzFWd5WqOg",
+  "start": 15
+ },
+ {
+  "id": "anime-054",
+  "name": "Another",
+  "category": "animes",
+  "type": "opening",
+  "year": 2012,
+  "author": "ALI PROJECT",
+  "aliases": [
+   "Kyoumu Densen"
+  ],
+  "url": "https://www.youtube.com/watch?v=O7yhjJGxTyY",
+  "start": 0
+ },
+ {
+  "id": "anime-055",
+  "name": "Bakemonogatari",
+  "category": "animes",
+  "type": "opening",
+  "year": 2009,
+  "author": "Kana Hanazawa",
+  "aliases": [
+   "Ren'ai Circulation"
+  ],
+  "url": "https://www.youtube.com/watch?v=jQ6gPyYNgPo",
+  "start": 0
+ },
+ {
+  "id": "anime-056",
+  "name": "Classroom of the Elite",
+  "category": "animes",
+  "type": "opening",
+  "year": 2022,
+  "author": "ZAQ",
+  "aliases": [
+   "Dance in the Game"
+  ],
+  "url": "https://www.youtube.com/watch?v=9deedzO71hk",
+  "start": 0
+ },
+ {
+  "id": "anime-057",
+  "name": "Unlimited Blade Works",
+  "category": "animes",
+  "type": "opening",
+  "year": 2010,
+  "author": "Aimer",
+  "aliases": [
+   "Brave Shine",
+   "Fate/Stay Night : Unlimited Blade Works",
+   "Fate/Stay Night UBW",
+   "Fate UBW"
+  ],
+  "url": "https://www.youtube.com/watch?v=plmXVrCKwnE",
+  "start": 0
+ },
+ {
+  "id": "anime-058",
+  "name": "Bunny Girl Senpai",
+  "category": "animes",
+  "type": "opening",
+  "year": 2018,
+  "author": "the peggies",
+  "aliases": [
+   "Kiminosei",
+   "Rascal Does Not Dream of Bunny Girl Senpai"
+  ],
+  "url": "https://www.youtube.com/watch?v=HIoeEngUiKU",
+  "start": 0
+ },
+ {
+  "id": "anime-059",
+  "name": "Mato Seihei no Slave",
+  "category": "animes",
+  "type": "opening",
+  "year": 2018,
+  "author": "Akari Kito",
+  "aliases": [
+   "Yume no Ito",
+   "Chained Soldier"
+  ],
+  "url": "https://www.youtube.com/watch?v=zgLov1TFHL4",
+  "start": 0
+ },
+ {
+  "id": "anime-060",
+  "name": "Donjon & Glouton",
+  "category": "animes",
+  "type": "opening",
+  "year": 2024,
+  "author": "Akari Kito",
+  "aliases": [
+   "Yume no Ito",
+   "Donjon et Glouton",
+   "Dungeon Meshi",
+   "Delicious in Dungeon"
+  ],
+  "url": "https://www.youtube.com/watch?v=60_2zt9l3Yk",
+  "start": 45
+ },
+ {
+  "id": "anime-061",
+  "name": "Jojo's Bizarre Adventure",
+  "category": "animes",
+  "type": "opening",
+  "year": 2012,
+  "author": "HIROAKI TOMMY TOMINAGA",
+  "aliases": [
+   "JOJO SONO CHINO SADAME",
+   "Jojo",
+   "JJBA",
+   "Jojo Phantom Blood"
+  ],
+  "url": "https://www.youtube.com/watch?v=BW4H15rK6iI",
+  "start": 52
+ },
+ {
+  "id": "anime-062",
+  "name": "Jojo's Bizarre Adventure",
+  "category": "animes",
+  "type": "opening",
+  "year": 2012,
+  "author": "Coda",
+  "aliases": [
+   "BLOODY STREAM",
+   "Jojo",
+   "JJBA",
+   "Jojo Battle Tendency"
+  ],
+  "url": "https://www.youtube.com/watch?v=hmpJqJLsR48",
+  "start": 52
+ },
+ {
+  "id": "anime-063",
+  "name": "Jojo's Bizarre Adventure",
+  "category": "animes",
+  "type": "opening",
+  "year": 2014,
+  "author": "JIN HASHIMOTO",
+  "aliases": [
+   "BLOODY STREAM",
+   "Jojo",
+   "JJBA",
+   "Jojo Stardust Crusaders"
+  ],
+  "url": "https://www.youtube.com/watch?v=dOQWNEv4_6U",
+  "start": 13
+ },
+ {
+  "id": "anime-064",
+  "name": "Jojo's Bizarre Adventure",
+  "category": "animes",
+  "type": "opening",
+  "year": 2014,
+  "author": "JIN HASHIMOTO",
+  "aliases": [
+   "BLOODY STREAM",
+   "Jojo",
+   "JJBA",
+   "Jojo Diamond is Unbreakable"
+  ],
+  "url": "https://www.youtube.com/watch?v=20m00ohYASw",
+  "start": 13
+ },
+ {
+  "id": "mus-100",
+  "name": "Seven Nation Army",
+  "category": "musiques",
+  "type": "rock",
+  "year": 2003,
+  "author": "The White Stripes",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=0J2QdDbelmY",
+  "start": 53
+ },
+ {
+  "id": "mus-101",
+  "name": "Mr. Brightside",
+  "category": "musiques",
+  "type": "rock",
+  "year": 2004,
+  "author": "The Killers",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=l7MaKmKJqoc",
+  "start": 26
+ },
+ {
+  "id": "mus-102",
+  "name": "Smoke on the Water",
+  "category": "musiques",
+  "type": "rock",
+  "year": 1972,
+  "author": "Deep Purple",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=Q2FzZSBD5LE",
+  "start": 6
+ },
+ {
+  "id": "mus-103",
+  "name": "Enter Sandman",
+  "category": "musiques",
+  "type": "metal",
+  "year": 1991,
+  "author": "Metallica",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=CD-E-LDc384",
+  "start": 58
+ },
+ {
+  "id": "mus-104",
+  "name": "Duality",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2004,
+  "author": "Slipknot",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=6fVE8kSM43I",
+  "start": 17
+ },
+ {
+  "id": "mus-105",
+  "name": "American Idiot",
+  "category": "musiques",
+  "type": "punk",
+  "year": 2004,
+  "author": "Green Day",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=Ee_uujKuJMI",
+  "start": 28
+ },
+ {
+  "id": "mus-106",
+  "name": "Sheena Is a Punk Rocker",
+  "category": "musiques",
+  "type": "punk",
+  "year": 1977,
+  "author": "Ramones",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=yCW7Aw8ugOI",
+  "start": 35
+ },
+ {
+  "id": "mus-107",
+  "name": "Humble.",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 2017,
+  "author": "Kendrick Lamar",
+  "aliases": [
+   "Humble"
+  ],
+  "url": "https://www.youtube.com/watch?v=tvTRZJ-4EyI",
+  "start": 14
+ },
+ {
+  "id": "mus-108",
+  "name": "God's Plan",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 2018,
+  "author": "Drake",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=xpVfcZ0ZcFM",
+  "start": 36
+ },
+ {
+  "id": "parodie-008",
+  "name": "Claude's Plan",
+  "category": "parodies",
+  "type": "web",
+  "year": 2026,
+  "author": "Jeff Guo",
+  "oeuvre": "Drake - God's Plan",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=gFx-NjTw3sM",
+  "start": 146
+ },
+ {
+  "id": "mus-109",
+  "name": "Sicko Mode",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 2018,
+  "author": "Travis Scott",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=6ONRf7h3Mdk",
+  "start": 0
+ },
+ {
+  "id": "mus-110",
+  "name": "L'école du micro d'argent",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 1997,
+  "author": "IAM",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=x4uHgwHdXOA",
+  "start": 40
+ },
+ {
+  "id": "mus-111",
+  "name": "Bouge de là",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 1991,
+  "author": "MC Solaar",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=MNYsmMDZfiA",
+  "start": 0
+ },
+ {
+  "id": "mus-112",
+  "name": "Qui sème le vent récolte le tempo",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 1991,
+  "author": "MC Solaar",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=5KWgIszyqdE",
+  "start": 21
+ },
+ {
+  "id": "mus-113",
+  "name": "Blinding Lights",
+  "category": "musiques",
+  "type": "pop",
+  "year": 2019,
+  "author": "The Weeknd",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=fHI8X4OXluQ",
+  "start": 60
+ },
+ {
+  "id": "mus-114",
+  "name": "Bad Guy",
+  "category": "musiques",
+  "type": "pop",
+  "year": 2019,
+  "author": "Billie Eilish",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=DyDfgMOUjCI",
+  "start": 89
+ },
+ {
+  "id": "mus-115",
+  "name": "Levitating",
+  "category": "musiques",
+  "type": "pop",
+  "year": 2020,
+  "author": "Dua Lipa",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=TUVcZfQe-Kw",
+  "start": 32
+ },
+ {
+  "id": "mus-116",
+  "name": "Djadja",
+  "category": "musiques",
+  "type": "pop",
+  "year": 2018,
+  "author": "Aya Nakamura",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=iPGgnzc34tY",
+  "start": 19
+ },
+ {
+  "id": "mus-117",
+  "name": "Love Dive",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2022,
+  "author": "IVE",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=Y8JFxS1HlDo",
+  "start": 57
+ },
+ {
+  "id": "mus-118",
+  "name": "Next Level",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2021,
+  "author": "aespa",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=4TWR90KJl84",
+  "start": 50
+ },
+ {
+  "id": "mus-119",
+  "name": "Pink Venom",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2022,
+  "author": "BLACKPINK",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=gQlMMD8auMs",
+  "start": 54
+ },
+ {
+  "id": "mus-120",
+  "name": "Idol",
+  "category": "musiques",
+  "type": "jpop",
+  "year": 2023,
+  "author": "YOASOBI",
+  "oeuvre": "Oshi no Ko",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=ZRtdQ81jPUQ",
+  "todo": 54
+ },
+ {
+  "id": "mus-121",
+  "name": "Shinunoga E-Wa",
+  "category": "musiques",
+  "type": "jpop",
+  "year": 2020,
+  "author": "Fujii Kaze",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=dawrQnvwMTY",
+  "start": 51
+ },
+ {
+  "id": "mus-122",
+  "name": "Subtitle",
+  "category": "musiques",
+  "type": "jpop",
+  "year": 2022,
+  "author": "Official HIGE DANdism",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=hN5MBlGv2Ac",
+  "start": 70
+ },
+ {
+  "id": "mus-123",
+  "name": "Animals",
+  "category": "musiques",
+  "type": "electro",
+  "year": 2013,
+  "author": "Martin Garrix",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=gCYcHz2k5x0",
+  "todo": 88
+ },
+ {
+  "id": "mus-124",
+  "name": "Wake Me Up",
+  "category": "musiques",
+  "type": "electro",
+  "year": 2013,
+  "author": "Avicii",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=IcrbM1l_BoI",
+  "start": 93
+ },
+ {
+  "id": "mus-125",
+  "name": "Popcorn",
+  "category": "musiques",
+  "type": "electro",
+  "year": 1972,
+  "author": "Hot Butter",
+  "aliases": [
+   "Pop Corn"
+  ],
+  "url": "https://www.youtube.com/watch?v=Yx0KBLFG8qc",
+  "start": 4
+ },
+ {
+  "id": "mus-126",
+  "name": "Rhythm Is a Dancer",
+  "category": "musiques",
+  "type": "house",
+  "year": 1992,
+  "author": "Snap!",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=JYIaWeVL1JM",
+  "start": 0
+ },
+ {
+  "id": "mus-127",
+  "name": "Insomnia",
+  "category": "musiques",
+  "type": "house",
+  "year": 1995,
+  "author": "Faithless",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=P8JEm4d6Wu4",
+  "start": 137
+ },
+ {
+  "id": "mus-128",
+  "name": "Rock Around the Clock",
+  "category": "musiques",
+  "type": "rock",
+  "year": 1954,
+  "author": "Bill Haley & His Comets",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=ZgdufzXvjqw",
+  "start": 10
+ },
+ {
+  "id": "mus-129",
+  "name": "Johnny B. Goode",
+  "category": "musiques",
+  "type": "rock",
+  "year": 1958,
+  "author": "Chuck Berry",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=aKCt8ssC7cs",
+  "start": 10
+ },
+ {
+  "id": "mus-130",
+  "name": "Twist and Shout",
+  "category": "musiques",
+  "type": "rock",
+  "year": 1963,
+  "author": "The Beatles",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=2RicaUqd9Hg",
+  "start": 0
+ },
+ {
+  "id": "mus-131",
+  "name": "Hey Jude",
+  "category": "musiques",
+  "type": "rock",
+  "year": 1968,
+  "author": "The Beatles",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-132",
+  "name": "Another One Bites the Dust",
+  "category": "musiques",
+  "type": "rock",
+  "year": 1980,
+  "author": "Queen",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-133",
+  "name": "Spirit in the Sky",
+  "category": "musiques",
+  "type": "rock",
+  "year": 1969,
+  "author": "Norman Greenbaum",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-134",
+  "name": "La Bamba",
+  "category": "musiques",
+  "type": "rock",
+  "year": 1958,
+  "author": "Ritchie Valens",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-135",
+  "name": "Oh, Pretty Woman",
+  "category": "musiques",
+  "type": "rock",
+  "year": 1964,
+  "author": "Roy Orbison",
+  "aliases": [
+   "Pretty Woman"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-136",
+  "name": "Stayin' Alive",
+  "category": "musiques",
+  "type": "pop",
+  "year": 1977,
+  "author": "Bee Gees",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-137",
+  "name": "Dancing Queen",
+  "category": "musiques",
+  "type": "pop",
+  "year": 1976,
+  "author": "ABBA",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-138",
+  "name": "Video Killed the Radio Star",
+  "category": "musiques",
+  "type": "pop",
+  "year": 1979,
+  "author": "The Buggles",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-139",
+  "name": "Voyage voyage",
+  "category": "musiques",
+  "type": "pop",
+  "year": 1986,
+  "author": "Desireless",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-140",
+  "name": "Born to Be Alive",
+  "category": "musiques",
+  "type": "pop",
+  "year": 1978,
+  "author": "Patrick Hernandez",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-141",
+  "name": "Il est libre Max",
+  "category": "musiques",
+  "type": "pop",
+  "year": 1983,
+  "author": "Hervé Cristiani",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-142",
+  "name": "Tití Me Preguntó",
+  "category": "musiques",
+  "type": "musique",
+  "year": 2022,
+  "author": "Bad Bunny",
+  "aliases": [
+   "Titi Me Pregunto"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-143",
+  "name": "Les Champs-Élysées",
+  "category": "musiques",
+  "type": "musique",
+  "year": 1969,
+  "author": "Joe Dassin",
+  "aliases": [
+   "Aux Champs-Élysées"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-144",
+  "name": "Mambo No. 5",
+  "category": "musiques",
+  "type": "musique",
+  "year": 1999,
+  "author": "Lou Bega",
+  "aliases": [
+   "Mambo Number 5",
+   "Mambo 5"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-145",
+  "name": "Macarena",
+  "category": "musiques",
+  "type": "musique",
+  "year": 1993,
+  "author": "Los del Río",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-146",
+  "name": "Take Me Home, Country Roads",
+  "category": "musiques",
+  "type": "musique",
+  "year": 1971,
+  "author": "John Denver",
+  "aliases": [
+   "Country Roads"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-147",
+  "name": "La Bohème",
+  "category": "musiques",
+  "type": "musique",
+  "year": 1965,
+  "author": "Charles Aznavour",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-148",
+  "name": "Le Sud",
+  "category": "musiques",
+  "type": "musique",
+  "year": 1975,
+  "author": "Nino Ferrer",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-149",
+  "name": "In the Summertime",
+  "category": "musiques",
+  "type": "musique",
+  "year": 1970,
+  "author": "Mungo Jerry",
+  "aliases": [],
+  "url": "",
+  "todo": true
  }
 ]
