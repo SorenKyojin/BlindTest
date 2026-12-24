@@ -12,5 +12,81 @@
    "Momo"
   ],
   "year": 2024
+ },
+ {
+  "id": "eye-002",
+  "eye": "huo_huo.jpg",
+  "thumbnail": "hsr.png",
+  "name": "HuoHuo",
+  "oeuvre": "Honkai: Star Rail",
+  "type": "jeux",
+  "character": "huo_huo.png",
+  "aliases": [
+   "Huo Huo"
+  ],
+  "year": 2023
+ },
+ {
+  "id": "eye-003",
+  "eye": "jingliu.jpg",
+  "thumbnail": "hsr.png",
+  "name": "Jingliu",
+  "oeuvre": "Honkai: Star Rail",
+  "type": "jeux",
+  "character": "jingliu.png",
+  "aliases": [],
+  "year": 2023
+ },
+ {
+  "id": "eye-004",
+  "eye": "march7.png",
+  "thumbnail": "hsr.png",
+  "name": "March 7th",
+  "oeuvre": "Honkai: Star Rail",
+  "type": "jeux",
+  "character": "march7.png",
+  "aliases": [
+    "March 7",
+    "March"
+  ],
+  "year": 2023
+ },
+ {
+  "id": "eye-005",
+  "eye": "nahida.png",
+  "thumbnail": "genshin.png",
+  "name": "Nahida",
+  "oeuvre": "Genshin Impact",
+  "type": "jeux",
+  "character": "nahida.png",
+  "aliases": [
+    "March 7",
+    "March"
+  ],
+  "year": 2020
+ },
+ {
+  "id": "eye-006",
+  "eye": "red_rose_sp.png",
+  "thumbnail": "silver_palace.jpg",
+  "name": "Rose Rouge",
+  "oeuvre": "Silver Palace",
+  "type": "jeux",
+  "character": "red_rose_sp.png",
+  "aliases": [
+    "Red Rose"
+  ],
+  "year": 2026
+ },
+ {
+  "id": "eye-007",
+  "eye": "seele.png",
+  "thumbnail": "hsr.png",
+  "name": "Seele",
+  "oeuvre": "Honkai: Star Rail",
+  "type": "jeux",
+  "character": "seele.jpg",
+  "aliases": [],
+  "year": 2023
  }
 ]

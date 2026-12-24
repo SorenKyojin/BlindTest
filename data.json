@@ -2700,6 +2700,90 @@
   "start": 60
  },
  {
+  "id": "film-044",
+  "name": "Megamind",
+  "category": "films",
+  "type": "extrait",
+  "year": 2010,
+  "author": "Tom McGrath",
+  "aliases": [],
+  "studio": "dreamworks",
+  "url": "https://www.youtube.com/watch?v=WD1cTPuEusU",
+  "start": 0
+ },
+ {
+  "id": "film-045",
+  "name": "Megamind",
+  "category": "films",
+  "type": "extrait",
+  "year": 2010,
+  "author": "Tom McGrath",
+  "aliases": [],
+  "studio": "dreamworks",
+  "url": "https://www.youtube.com/watch?v=k1Zg5KCLlLg",
+  "start": 0
+ },
+ {
+  "id": "film-046",
+  "name": "Megamind",
+  "category": "films",
+  "type": "extrait",
+  "year": 2010,
+  "author": "Tom McGrath",
+  "aliases": [],
+  "studio": "dreamworks",
+  "url": "https://www.youtube.com/watch?v=2WEjZZh_v-E",
+  "start": 21
+ },
+ {
+  "id": "film-047",
+  "name": "Le Roi Lion",
+  "category": "films",
+  "type": "extrait",
+  "year": 1994,
+  "author": "Roger Allers & Rob Minkoff",
+  "aliases": [],
+  "studio": "disney",
+  "url": "https://www.youtube.com/watch?v=2WEjZZh_v-E",
+  "start": 0
+ },
+ {
+  "id": "film-048",
+  "name": "Soeur de Sort",
+  "category": "films",
+  "type": "extrait",
+  "year": 2026,
+  "author": "Alyce Tzue & John Ripa",
+  "aliases": [],
+  "studio": "netflix",
+  "url": "https://www.youtube.com/shorts/7MxkcMQXk9s",
+  "start": 0
+ },
+ {
+  "id": "film-049",
+  "name": "Moi, moche et méchant",
+  "category": "films",
+  "type": "extrait",
+  "year": 2010,
+  "author": "Chris Renaud & Pierre Coffin",
+  "aliases": [],
+  "studio": "illumination",
+  "url": "https://www.youtube.com/watch?v=C5sYL8vikT0",
+  "start": 19
+ },
+ {
+  "id": "film-050",
+  "name": "Kung Fu Panda 2",
+  "category": "films",
+  "type": "extrait",
+  "year": 2011,
+  "author": "Jennifer Yuh Nelson",
+  "aliases": [],
+  "studio": "dreamworks",
+  "url": "https://www.youtube.com/watch?v=IPYWk9sdWFw",
+  "start": 19
+ },
+ {
   "id": "serie-042",
   "name": "Lost",
   "category": "series",
@@ -4370,7 +4454,20 @@
   ],
   "studio": "nintendo",
   "url": "https://www.youtube.com/watch?v=2qvAxPqy2wA",
-  "todo": true
+  "start": 0
+ },
+ {
+  "id": "vgm-052",
+  "name": "Guardian Tales",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2020,
+  "author": "Minjeong Kim",
+  "aliases": [
+   "Guardian Tales Theme"
+  ],
+  "url": "https://www.youtube.com/watch?v=UKqPtDgiJSI",
+  "start": 0
  },
  {
   "id": "anime-035",
@@ -4800,6 +4897,87 @@
   "start": 13
  },
  {
+  "id": "anime-065",
+  "name": "So I'm a Spider, So What?",
+  "category": "animes",
+  "type": "opening",
+  "year": 2021,
+  "author": "Riko Azuna",
+  "aliases": [
+   "keep weaving your spider way",
+   "Kumo desu ga, nani ka?"
+  ],
+  "url": "https://www.youtube.com/watch?v=2hyDlt_yvv4",
+  "start": 0
+ },
+ {
+  "id": "anime-066",
+  "name": "Goblin Slayer",
+  "category": "animes",
+  "type": "opening",
+  "year": 2018,
+  "author": "Mili",
+  "aliases": [
+   "Rightfully"
+  ],
+  "url": "https://www.youtube.com/watch?v=N301TAIEYy4",
+  "start": 0
+ },
+ {
+  "id": "anime-067",
+  "name": "Bocchi the Rock!",
+  "category": "animes",
+  "type": "opening",
+  "year": 2022,
+  "author": "Kessoku Band",
+  "aliases": [
+   "Seishun Complex",
+   "Bocchi the Rock",
+   "Botchi za rokku!"
+  ],
+  "url": "https://www.youtube.com/watch?v=dlSbEP4V-gI",
+  "start": 39
+ },
+ {
+  "id": "anime-068",
+  "name": "L'Attaque des Titans",
+  "category": "animes",
+  "type": "extrait",
+  "lang":"vf",
+  "year": 2013,
+  "author": "Hajime Isayama",
+  "aliases": [
+   "Attack on Titan",
+   "Shingeki no Kyojin"
+  ],
+  "url": "https://www.youtube.com/watch?v=dlSbEP4V-gI",
+  "start": 0
+ },
+ {
+  "id": "anime-069",
+  "name": "Tokyo Revengers",
+  "category": "animes",
+  "type": "extrait",
+  "lang":"vf",
+  "year": 2021,
+  "author": "Ken Wakui",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=gELj6AGv3tU",
+  "start": 0
+ },
+ {
+  "id": "anime-070",
+  "name": "One Piece",
+  "category": "animes",
+  "type": "extrait",
+  "lang":"vostfr",
+  "year": 2021,
+  "author": "Eiichirō Oda",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=dGGWk1VWic4",
+  "start": 0
+ },
+ {
   "id": "mus-100",
   "name": "Seven Nation Army",
   "category": "musiques",
@@ -5165,8 +5343,8 @@
   "year": 1968,
   "author": "The Beatles",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=A_MjCqQoLLA",
+  "start": 239
  },
  {
   "id": "mus-132",
@@ -5176,8 +5354,8 @@
   "year": 1980,
   "author": "Queen",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=rY0WxgSXdEE",
+  "start": 3
  },
  {
   "id": "mus-133",
@@ -5187,8 +5365,8 @@
   "year": 1969,
   "author": "Norman Greenbaum",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=W2msh0jut2Y",
+  "start": 30
  },
  {
   "id": "mus-134",
@@ -5198,8 +5376,8 @@
   "year": 1958,
   "author": "Ritchie Valens",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=0ymdjg9v8zM",
+  "start": 0
  },
  {
   "id": "mus-135",
@@ -5211,8 +5389,8 @@
   "aliases": [
    "Pretty Woman"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=3KFvoDDs0XM",
+  "start": 58
  },
  {
   "id": "mus-136",
@@ -5222,8 +5400,8 @@
   "year": 1977,
   "author": "Bee Gees",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=fNFzfwLM72c",
+  "start": 0
  },
  {
   "id": "mus-137",
@@ -5233,8 +5411,8 @@
   "year": 1976,
   "author": "ABBA",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=xFrGuyw1V8s",
+  "start": 21
  },
  {
   "id": "mus-138",
@@ -5244,8 +5422,8 @@
   "year": 1979,
   "author": "The Buggles",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=W8r-tXRLazs",
+  "start": 19
  },
  {
   "id": "mus-139",
@@ -5255,8 +5433,8 @@
   "year": 1986,
   "author": "Desireless",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=NlgmH5q9uNk",
+  "start": 31
  },
  {
   "id": "mus-140",
@@ -5266,8 +5444,8 @@
   "year": 1978,
   "author": "Patrick Hernandez",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=9UaJAnnipkY",
+  "start": 0
  },
  {
   "id": "mus-141",
@@ -5277,8 +5455,8 @@
   "year": 1983,
   "author": "Hervé Cristiani",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=98uUxfo_eMw",
+  "start": 0
  },
  {
   "id": "mus-142",
@@ -5290,8 +5468,8 @@
   "aliases": [
    "Titi Me Pregunto"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=Cr8K88UcO0s",
+  "start": 59
  },
  {
   "id": "mus-143",
@@ -5303,8 +5481,8 @@
   "aliases": [
    "Aux Champs-Élysées"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=1JhYYUWOBBs",
+  "start": 0
  },
  {
   "id": "mus-144",
@@ -5317,8 +5495,8 @@
    "Mambo Number 5",
    "Mambo 5"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=EK_LN3XEcnw",
+  "start": 7
  },
  {
   "id": "mus-145",
@@ -5328,8 +5506,8 @@
   "year": 1993,
   "author": "Los del Río",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=m2ugcRkwKdc",
+  "start": 0
  },
  {
   "id": "mus-146",
@@ -5341,8 +5519,8 @@
   "aliases": [
    "Country Roads"
   ],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=1vrEljMfXYo",
+  "start": 60
  },
  {
   "id": "mus-147",
@@ -5352,8 +5530,8 @@
   "year": 1965,
   "author": "Charles Aznavour",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=fVfnEyLOkrM",
+  "start": 15
  },
  {
   "id": "mus-148",
@@ -5363,8 +5541,8 @@
   "year": 1975,
   "author": "Nino Ferrer",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=aW3e2knvaE0",
+  "start": 10
  },
  {
   "id": "mus-149",
@@ -5374,7 +5552,432 @@
   "year": 1970,
   "author": "Mungo Jerry",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=wvUQcnfwUUM",
+  "start": 55
+ },
+ {
+  "id": "mus-150",
+  "name": "Animal I Have Become",
+  "category": "musiques",
+  "type": "rock",
+  "year": 2009,
+  "author": "Three Days Grace",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=xqds0B_meys",
+  "start": 55
+ },
+ {
+  "id": "mus-151",
+  "name": "Get Out alive",
+  "category": "musiques",
+  "type": "rock",
+  "year": 2006,
+  "author": "Three Days Grace",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=Wk_tUIImnXQ",
+  "start": 55
+ },
+ {
+  "id": "mus-152",
+  "name": "Pain",
+  "category": "musiques",
+  "type": "rock",
+  "year": 2006,
+  "author": "Three Days Grace",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=auvA9skU4cI",
+  "start": 15
+ },
+ {
+  "id": "mus-153",
+  "name": "City of the dead",
+  "category": "musiques",
+  "type": "pop",
+  "year": 2015,
+  "author": "Eurielle",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=E44JTzupWt0",
+  "start": 38
+ },
+ {
+  "id": "mus-154",
+  "name": "I'd Rather Burn",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2018,
+  "author": "Blackbriar",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=YJp8W7FQ6FQ",
+  "start": 1
+ },
+ {
+  "id": "mus-155",
+  "name": "Preserved Roses",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2017,
+  "author": "Blackbriar",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=6V3RliuDbZM",
+  "start": 28
+ },
+ {
+  "id": "mus-156",
+  "name": "Deadly Nightshade",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2017,
+  "author": "Blackbriar",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=aXfnIaa5jA8",
+  "start": 20
+ },
+ {
+  "id": "mus-157",
+  "name": "Let Me In",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2018,
+  "author": "Blackbriar",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=gKLuExD_myA",
+  "start": 20
+ },
+ {
+  "id": "mus-158",
+  "name": "Where the Lonely Ones Roam",
+  "category": "musiques",
+  "type": "rock",
+  "year": 2013,
+  "author": "Digital Daggers",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=KWG8MUFVBes",
+  "start": 65
+ },
+ {
+  "id": "mus-158",
+  "name": "Out of the fire",
+  "category": "musiques",
+  "type": "rock",
+  "year": 2014,
+  "author": "Digital Daggers",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=JCx_h4-yWJ4",
+  "start": 60
+ },
+ {
+  "id": "mus-159",
+  "name": "Angel",
+  "category": "musiques",
+  "type": "rock",
+  "year": 2014,
+  "author": "Digital Daggers",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=qw1lq70kr50",
+  "start": 135
+ },
+ {
+  "id": "mus-160",
+  "name": "Bleed for Me",
+  "category": "musiques",
+  "type": "rock",
+  "year": 2014,
+  "author": "Digital Daggers",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=erJmE1wf4zU",
+  "start": 8
+ },
+ {
+  "id": "mus-161",
+  "name": "Can't Sleep, Can't Breathe",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2013,
+  "author": "Digital Daggers",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=H9GgyXJmzko",
+  "start": 8
+ },
+ {
+  "id": "mus-162",
+  "name": "Carry On",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2021,
+  "author": "Mushroomhead",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=7iJ7oj-dAVY",
+  "start": 33
+ },
+ {
+  "id": "mus-163",
+  "name": "Qwerty",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2014,
+  "author": "Mushroomhead",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=1JZGFjufJEY",
+  "start": 3
+ },
+ {
+  "id": "mus-164",
+  "name": "The Heresy",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2014,
+  "author": "Mushroomhead",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=_-zWpdq3_2s",
+  "start": 148
+ },
+ {
+  "id": "mus-165",
+  "name": "Chop Suey!",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2014,
+  "author": "System Of A Down",
+  "aliases": [
+    "Chop Suey",
+    "SOAD - Chop Suey!",
+    "SOAD - Chop Suey",
+    "SOAD Chop Suey!",
+    "SOAD Chop Suey"
+  ],
+  "url": "https://www.youtube.com/watch?v=CSvFpBOe8eY",
+  "start": 44
+ },
+ {
+  "id": "mus-166",
+  "name": "Toxicity",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2014,
+  "author": "System Of A Down",
+  "aliases": [
+    "SOAD - Toxicity",
+    "SOAD Toxicity"
+  ],
+  "url": "https://www.youtube.com/watch?v=iywaBOMvYLI",
+  "start": 165
+ },
+ {
+  "id": "mus-167",
+  "name": "Lonely Day",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2014,
+  "author": "System Of A Down",
+  "aliases": [
+    "SOAD - Lonely Day",
+    "SOAD Lonely Day"
+  ],
+  "url": "https://www.youtube.com/watch?v=DnGdoEa1tPg",
+  "start": 0
+ },
+ {
+  "id": "mus-168",
+  "name": "Drum Go Dum",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2020,
+  "author": "K/DA",
+  "aliases": [
+    "KDA - Drum Go Dum",
+    "KDA Drum Go Dum"
+  ],
+  "url": "https://www.youtube.com/watch?v=VLE6Y1q13qE",
+  "start": 98
+ },
+ {
+  "id": "mus-169",
+  "name": "MORE",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2020,
+  "author": "K/DA",
+  "aliases": [
+    "KDA - MORE",
+    "KDA MORE"
+  ],
+  "url": "https://www.youtube.com/watch?v=3VTkBuxU4yk",
+  "start": 10
+ },
+ {
+  "id": "mus-170",
+  "name": "MORE",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2020,
+  "author": "K/DA",
+  "aliases": [
+    "KDA - MORE",
+    "KDA MORE"
+  ],
+  "url": "https://www.youtube.com/watch?v=3VTkBuxU4yk",
+  "start": 10
+ },
+ {
+  "id": "mus-171",
+  "name": "THE BADDEST",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2020,
+  "author": "K/DA",
+  "aliases": [
+    "KDA - THE BADDEST",
+    "KDA THE BADDEST"
+  ],
+  "url": "https://www.youtube.com/watch?v=k_S3NpUYx6A",
+  "start": 12
+ },
+ {
+  "id": "mus-172",
+  "name": "VILLAIN",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2020,
+  "author": "K/DA",
+  "aliases": [
+    "KDA - VILLAIN",
+    "KDA VILLAIN"
+  ],
+  "url": "https://www.youtube.com/watch?v=xoWxv2yZXLQ",
+  "start": 0
+ },
+ {
+  "id": "mus-173",
+  "name": "I'LL SHOW YOU",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2020,
+  "author": "K/DA",
+  "aliases": [
+    "KDA - I'LL SHOW YOU",
+    "KDA I'LL SHOW YOU"
+  ],
+  "url": "https://www.youtube.com/watch?v=WW1BpABbzHs",
+  "start": 0
+ },
+ {
+  "id": "mus-174",
+  "name": "FIRESTARTER",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2026,
+  "author": "K/DA",
+  "aliases": [
+    "KDA - FIRESTARTER",
+    "KDA FIRESTARTER"
+  ],
+  "url": "https://www.youtube.com/watch?v=Mmw-PpWhKFg",
+  "start": 101
+ },
+ {
+  "id": "mus-175",
+  "name": "FIRESTARTER",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2026,
+  "author": "K/DA",
+  "aliases": [
+    "KDA - FIRESTARTER",
+    "KDA FIRESTARTER"
+  ],
+  "url": "https://www.youtube.com/watch?v=Mmw-PpWhKFg",
+  "start": 101
+ },
+ {
+  "id": "mus-176",
+  "name": "WATCH ME",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2026,
+  "author": "K/DA",
+  "aliases": [
+    "KDA - WATCH ME",
+    "KDA WATCH ME"
+  ],
+  "url": "https://www.youtube.com/watch?v=R-JywodifoE",
+  "start": 0
+ },
+ {
+  "id": "mus-177",
+  "name": "NEVER GOING BACK",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2026,
+  "author": "K/DA",
+  "aliases": [
+    "KDA - NEVER GOING BACK",
+    "KDA NEVER GOING BACK"
+  ],
+  "url": "https://www.youtube.com/watch?v=WZpcuRYP26E",
+  "start": 114
+ },
+ {
+  "id": "mus-178",
+  "name": "NEVER GOING BACK",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2026,
+  "author": "K/DA",
+  "aliases": [
+    "KDA - NEVER GOING BACK",
+    "KDA NEVER GOING BACK"
+  ],
+  "url": "https://www.youtube.com/watch?v=WZpcuRYP26E",
+  "start": 114
+ },
+ {
+  "id": "mus-179",
+  "name": "GIRLS",
+  "category": "musiques",
+  "type": "kpop",
+  "year": 2026,
+  "author": "K/DA",
+  "aliases": [
+    "KDA - GIRLS",
+    "KDA GIRLS"
+  ],
+  "url": "https://www.youtube.com/watch?v=xl307wZk41E",
+  "start": 8
+ },
+ {
+  "id": "mus-180",
+  "name": "Loaded Guns",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2023,
+  "author": "TX2",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=GBPkAFyTuD4",
+  "start": 7
+ },
+ {
+  "id": "mus-180",
+  "name": "Dépassé",
+  "category": "musiques",
+  "type": "rock",
+  "year": 2022,
+  "author": "Nuit Incolore",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=sy1fG_LWUaQ",
+  "start": 7
+ },
+ {
+  "id": "mus-180",
+  "name": "STAR WALKIN'",
+  "category": "musiques",
+  "type": "rapus",
+  "year": 2022,
+  "author": "Lil Nas X",
+  "aliases": [
+    "Lil Nas X - STAR WALKIN",
+    "Lil Nas X STAR WALKIN"
+  ],
+  "url": "https://www.youtube.com/watch?v=HYsz1hP0BFo",
+  "start": 15
  }
 ]
