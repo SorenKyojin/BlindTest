@@ -50,31 +50,53 @@ let DATA = [], loadErr = '';
 async function loadData() {
   try {
     let all = [];
-    for (const f of DATA_FILES) { const r = await fetch(f); if (!r.ok) throw new Error(f); all = all.concat(await r.json()); }
-    try { const r = await fetch(EYES_FILE); if (r.ok) all = all.concat((await r.json()).filter(e => e.eye && e.name && !e.todo).map(toEyeItem)); } catch {}
+    for (const f of DATA_FILES) { const r = await fetch(f, { cache: 'no-store' }); if (!r.ok) throw new Error(f); all = all.concat(await r.json()); }
+    try {
+      const r = await fetch(EYES_FILE, { cache: 'no-store' });
+      if (!r.ok) console.warn('[Blindtest] '+EYES_FILE+' introuvable (HTTP '+r.status+') : le gameplay œil sera indisponible');
+      else {
+        const j = await r.json(), ok = j.filter(e => e.eye && e.name && !e.todo);
+        j.filter(e => !(e.eye && e.name) && !e.todo).forEach(e => console.warn('[Blindtest] '+EYES_FILE+' : entrée ignorée (champ "eye" ou "name" manquant)', e));
+        console.info('[Blindtest] '+EYES_FILE+' : '+ok.length+' personnage(s) chargé(s)');
+        all = all.concat(ok.map((e, i) => toEyeItem(e, i)));
+      }
+    } catch (e) { console.warn('[Blindtest] Erreur de lecture de '+EYES_FILE+' (JSON invalide ?) :', e.message); }
     DATA = all;
   } catch (e) { loadErr = 'Impossible de lire les fichiers JSON ('+e.message+'). Ouvre le site via un petit serveur local : lance « python -m http.server » dans ce dossier, puis va sur http://localhost:8000'; }
 }
 
 /* ---------- filtrage ---------- */
+function excluded(it, bl, cats) {
+  if (!ytId(it.url) && !it.image && !(it['no-yt'] && it.url)) return 'média manquant';
+  if (it.year && (it.year < S.years[0] || it.year > S.years[1])) return 'année hors de la frise';
+  if (it.gameplay) {
+    if (!S.gameplays.includes(it.gameplay)) return 'gameplay désactivé';
+    if (it._eye) { const c = TYPE_CAT[n(it.type)]; if (c && !S.categories.some(k => k.startsWith(c+'.') && !k.includes('.@'))) return 'catégorie « '+c+' » désactivée'; }
+    if (it.gameplay === 'voix-doubleur' && S.vaLang !== 'both' && it.lang && it.lang !== S.vaLang) return 'langue';
+    if (it.gameplay === 'premieres' && !S.firstTypes.includes(it.media)) return 'type de première seconde désactivé';
+  } else {
+    if (!cats.has(it.category+'.'+it.type)) return 'sous-catégorie désactivée';
+    if (it.studio && !cats.has(it.category+'.@'+it.studio)) return 'production désactivée';
+    if (it.category === 'animes' && it.type === 'extrait' && S.animeLang !== 'both' && it.lang && it.lang !== S.animeLang) return 'langue';
+  }
+  const hay = ' ' + [it.name, it.oeuvre, it.author, ...(it.actors||[]), ...(it.doubleurs||[])].filter(Boolean).map(n).join(' | ') + ' ';
+  return bl.some(t => hay.includes(' '+t+' ')) ? 'liste noire' : null;
+}
 function pool() {
   const bl = S.blacklist.map(n).filter(Boolean), cats = new Set(S.categories);
-  return DATA.filter(it => {
-    if (!ytId(it.url) && !it.image && !(it['no-yt'] && it.url)) return false;
-    if (it.year && (it.year < S.years[0] || it.year > S.years[1])) return false;
-    if (it.gameplay) {
-      if (!S.gameplays.includes(it.gameplay)) return false;
-      if (it._eye) { const c = TYPE_CAT[n(it.type)]; if (c && !S.categories.some(k => k.startsWith(c+'.') && !k.includes('.@'))) return false; }
-      if (it.gameplay === 'voix-doubleur' && S.vaLang !== 'both' && it.lang && it.lang !== S.vaLang) return false;
-      if (it.gameplay === 'premieres' && !S.firstTypes.includes(it.media)) return false;
-    } else {
-      if (!cats.has(it.category+'.'+it.type)) return false;
-      if (it.studio && !cats.has(it.category+'.@'+it.studio)) return false;
-      if (it.category === 'animes' && it.type === 'extrait' && S.animeLang !== 'both' && it.lang && it.lang !== S.animeLang) return false;
-    }
-    const hay = ' ' + [it.name, it.oeuvre, it.author, ...(it.actors||[]), ...(it.doubleurs||[])].filter(Boolean).map(n).join(' | ') + ' ';
-    return !bl.some(t => hay.includes(' '+t+' '));
-  });
+  return DATA.filter(it => !excluded(it, bl, cats));
+}
+function eyeReport() {
+  const all = DATA.filter(i => i._eye);
+  if (!all.length) return console.warn('[Blindtest] Gameplay œil activé, mais aucun personnage n\u2019est chargé ('+EYES_FILE+' introuvable ou vide).');
+  const bl = S.blacklist.map(n).filter(Boolean), cats = new Set(S.categories), why = {}; let ok = 0;
+  all.forEach(i => { const r = excluded(i, bl, cats); if (r) (why[r] = why[r] || []).push(i.name); else ok++; });
+  console.info('[Blindtest] Gameplay œil : '+ok+'/'+all.length+' personnage(s) éligible(s). Exclus :', why);
+}
+function eyeNote() {
+  const all = DATA.filter(i => i._eye), ok = pool().filter(i => i._eye);
+  const msg = !all.length ? 'Aucun personnage chargé : '+EYES_FILE+' est introuvable ou vide (voir la console).' : ok.length ? ok.length+' personnage(s) éligible(s) avec ces réglages.' : 'Aucun des '+all.length+' personnage(s) n’est éligible avec ces réglages (années, catégories ou liste noire).';
+  return `<p class="text-sm ${ok.length ? 'text-slate-400' : 'text-amber-300'} mt-3">👁️ ${msg}</p>`;
 }
 
 /* ---------- accueil ---------- */
@@ -96,7 +118,7 @@ function renderHome() {
   const gps = GP.map(g => `<div>${chip(S.gameplays.includes(g[0]),'gp',g[0],g[2]+' '+g[1])}<p class="text-xs text-slate-500 mt-1 ml-2">${g[3]}</p></div>`).join('');
   const gpx = (S.gameplays.includes('voix-doubleur') ? `<div class="flex gap-2 mt-4 items-center text-sm text-slate-400">Doubleurs :${[['both','Toutes'],['vf','VF'],['jp','Version japonaise']].map(l => chip(S.vaLang===l[0],'va',l[0],l[1])).join('')}</div>` : '') +
     (S.gameplays.includes('premieres') ? `<div class="mt-4 text-sm text-slate-400 flex flex-wrap gap-2 items-center">Premières secondes :${[['anime','Anime'],['serie','Série'],['film','Film']].map(l => chip(S.firstTypes.includes(l[0]),'ft',l[0],l[1])).join('')}</div><div class="mt-3 max-w-sm">${rng('firstDur','Durée de l’extrait',5,60,'s')}</div>` : '') +
-    (S.gameplays.includes('progressive') && !S.players ? '<p class="text-sm text-amber-300 mt-3">Choisis au moins 2 joueurs pour activer la révélation progressive.</p>' : '');
+    (S.gameplays.includes('progressive') && !S.players ? '<p class="text-sm text-amber-300 mt-3">Choisis au moins 2 joueurs pour activer la révélation progressive.</p>' : '') + (S.gameplays.includes('retine') ? eyeNote() : '');
   let ticks = ''; for (let t = 1880; t <= YMAX; t += 20) ticks += `<span class="tick" style="left:${(t-YMIN)/(YMAX-YMIN)*100}%">${t}</span>`;
   const dl = [...new Set(DATA.flatMap(i => [i.name, i.oeuvre, i.author, ...(i.actors||[]), ...(i.doubleurs||[])]).filter(Boolean))].map(v => `<option value="${esc(v)}">`).join('');
   $('#home').innerHTML = `
@@ -244,9 +266,11 @@ function pickQueue(p) {
 }
 async function startGame() {
   const p = pool();
+  if (S.gameplays.includes('retine')) eyeReport();
   if (!p.length) return toast('Aucun extrait ne correspond à ces réglages');
   show('game');
   const queue = pickQueue(p);
+  if (S.gameplays.includes('retine')) console.info('[Blindtest] Manches œil dans cette partie : '+queue.filter(i => i._eye).length+' / '+queue.length);
   G = { queue, i: 0, scores: Array(Math.max(1,S.players)).fill(0), phase: 'idle', found: 0 };
   $('#play').innerHTML = '';
   if (p.some(i => ytId(i.url))) { toast('Chargement du lecteur…'); await Promise.race([initPlayer(), new Promise(r => setTimeout(r, 8000))]); if (!ytp || !ytp.loadVideoById) toast('Lecteur YouTube indisponible : vérifie ta connexion'); }

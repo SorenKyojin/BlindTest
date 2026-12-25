@@ -3101,6 +3101,34 @@
   "start": 0
  },
  {
+  "id": "serie-066",
+  "name": "Hazbin Hotel",
+  "category": "series",
+  "type": "ost",
+  "year": 2019,
+  "author": "Arnaud Léonard & Maxime Hoareau",
+  "aliases": [
+    "Bad with Us",
+    "Regretter D'être Rentré"
+  ],
+  "url": "https://www.youtube.com/watch?v=i7qrqCzG5do",
+  "start": 16
+ },
+ {
+  "id": "serie-067",
+  "name": "Hazbin Hotel",
+  "category": "series",
+  "type": "ost",
+  "year": 2019,
+  "author": "Anaïs Delva & Fanny Delaigue",
+  "aliases": [
+    "Happy Day in Hell",
+    "Jour de joie en Enfer"
+  ],
+  "url": "https://www.youtube.com/watch?v=H4VjDYF_BiM",
+  "start": 38
+ },
+ {
   "id": "anime-014",
   "name": "Bleach",
   "category": "animes",
@@ -4468,6 +4496,443 @@
   ],
   "url": "https://www.youtube.com/watch?v=UKqPtDgiJSI",
   "start": 0
+ },
+ {
+  "id": "vgm-053",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "Yu-Peng Chen",
+  "aliases": [
+   "Liyue Theme"
+  ],
+  "url": "https://www.youtube.com/watch?v=fWiDmzQAbHA",
+  "start": 0
+ },
+ {
+  "id": "vgm-054",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "Yu-Peng Chen",
+  "aliases": [
+   "The Sealed Harbor"
+  ],
+  "url": "https://www.youtube.com/watch?v=onc5oK3sFM0",
+  "start": 20
+ },
+ {
+  "id": "vgm-055",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "Yu-Peng Chen",
+  "aliases": [
+   "Swirls of the Stream"
+  ],
+  "url": "https://www.youtube.com/watch?v=gjWRmoFIjjw",
+  "start": 20
+ },
+ {
+  "id": "vgm-056",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "Yijun Jiang",
+  "aliases": [
+   "Across Dimming Asterisms"
+  ],
+  "url": "https://www.youtube.com/watch?v=2r87wMGqCb4",
+  "start": 140
+ },
+ {
+  "id": "vgm-057",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "Dimeng Yuan",
+  "aliases": [
+   "Le Souvenir avec le crepuscule"
+  ],
+  "url": "https://www.youtube.com/watch?v=RvItw1O8CoE",
+  "start": 0
+ },
+ {
+  "id": "vgm-058",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "Peijia You",
+  "aliases": [
+   "Spring Song"
+  ],
+  "url": "https://www.youtube.com/watch?v=5OnfAZm0xhU",
+  "start": 0
+ },
+ {
+  "id": "vgm-059",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "Qian Ding",
+  "aliases": [
+   "The Oratrice's Verdict"
+  ],
+  "url": "https://www.youtube.com/watch?v=5OnfAZm0xhU",
+  "start": 40
+ },
+ {
+  "id": "vgm-060",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "HOYO-MiX",
+  "aliases": [
+   "Arcana of Zipacna"
+  ],
+  "url": "https://www.youtube.com/watch?v=CPbpiOn5rQM",
+  "start": 0
+ },
+ {
+  "id": "vgm-061",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "HOYO-MiX",
+  "aliases": [
+   "Venture of Tonalamatl"
+  ],
+  "url": "https://www.youtube.com/watch?v=mBf-3XXajk8",
+  "start": 0
+ },
+ {
+  "id": "vgm-062",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "Yuxi Wang",
+  "aliases": [
+   "The Bustling Port Market"
+  ],
+  "url": "https://www.youtube.com/watch?v=Hq_0eWWiQfo",
+  "start": 0
+ },
+ {
+  "id": "vgm-063",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "Yang Lee",
+  "aliases": [
+   "Lullaby of the New Moon (I): Somnias a Luna",
+   "Lullaby of the New Moon (I)",
+   "Somnias a Luna"
+  ],
+  "url": "https://www.youtube.com/watch?v=rX8kBUIT5dE",
+  "start": 0
+ },
+ {
+  "id": "vgm-064",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "Yang Lee",
+  "aliases": [
+   "Lullaby of the New Moon (II): Lucens Ut Risus",
+   "Lullaby of the New Moon (II)",
+   "Lucens Ut Risus"
+  ],
+  "url": "https://www.youtube.com/watch?v=tZMokJ84PTY",
+  "start": 0
+ },
+ {
+  "id": "vgm-065",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "Yang Lee",
+  "aliases": [
+   "Lullaby of the New Moon (III): Petala Ceciderunt",
+   "Lullaby of the New Moon (III)",
+   "Petala Ceciderunt"
+  ],
+  "url": "https://www.youtube.com/watch?v=71g5WurX08o",
+  "start": 0
+ },
+ {
+  "id": "vgm-066",
+  "name": "Genshin Impact",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2020,
+  "author": "HOYO-MiX",
+  "aliases": [
+   "Snezhnaya Theme"
+  ],
+  "url": "https://www.youtube.com/watch?v=m3CVM4ZvR3I",
+  "start": 0
+ },
+ {
+  "id": "vgm-067",
+  "name": "Grand Theft Auto: San Andreas",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2004,
+  "author": "Michael Hunter",
+  "aliases": [
+   "Grand Theft Auto San Andreas",
+   "GTA: San Andreas",
+   "GTA San Andreas",
+   "GTA: SA",
+   "GTA SA"
+  ],
+  "url": "https://www.youtube.com/watch?v=7qfbi3HACV8",
+  "start": 9
+ },
+ {
+  "id": "vgm-068",
+  "name": "Grand Theft Auto IV",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2004,
+  "author": "Michael Hunter",
+  "aliases": [
+   "Grand Theft Auto 4",
+   "GTA IV",
+   "GTA 4"
+  ],
+  "url": "https://www.youtube.com/watch?v=pWO718iy5mY",
+  "start": 60
+ },
+ {
+  "id": "vgm-069",
+  "name": "Grand Theft Auto III",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2001,
+  "author": "Craig Conner & Stuart Ross",
+  "aliases": [
+   "Grand Theft Auto 3",
+   "GTA III",
+   "GTA 3"
+  ],
+  "url": "https://www.youtube.com/watch?v=qqpTq9_rf_Q",
+  "start": 0
+ },
+ {
+  "id": "vgm-070",
+  "name": "Grand Theft Auto: Vice City",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2002,
+  "author": "Lex Horton",
+  "aliases": [
+   "Grand Theft Auto Vice City",
+   "GTA Vice City",
+   "GTA VC"
+  ],
+  "url": "https://www.youtube.com/watch?v=PE485kpuqrs",
+  "start": 42
+ },
+ {
+  "id": "vgm-071",
+  "name": "Grand Theft Auto 2",
+  "category": "jeux",
+  "type": "theme",
+  "year": 1999,
+  "author": "E-Z Rollers",
+  "aliases": [
+   "GTA 2",
+   "E-Z Rollers - Short Change"
+  ],
+  "url": "https://www.youtube.com/watch?v=NeUuvVsYsBM",
+  "start": 25
+ },
+ {
+  "id": "vgm-072",
+  "name": "Neverness To Everness",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2026,
+  "author": "Hotta Games",
+  "aliases": [
+   "NTE"
+  ],
+  "url": "https://www.youtube.com/watch?v=yY-0xH1GtVQ",
+  "start": 0
+ },
+ {
+  "id": "vgm-073",
+  "name": "Neverness To Everness",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2026,
+  "author": "Hotta Games",
+  "aliases": [
+   "NTE"
+  ],
+  "url": "https://www.youtube.com/watch?v=pyc2pH0ndYE",
+  "start": 0
+ },
+ {
+  "id": "vgm-074",
+  "name": "Neverness To Everness",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2026,
+  "author": "Hotta Games",
+  "aliases": [
+   "NTE"
+  ],
+  "url": "https://www.youtube.com/watch?v=omz9mTh46hc",
+  "start": 0
+ },
+ {
+  "id": "vgm-075",
+  "name": "Neverness To Everness",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2026,
+  "author": "Hotta Games",
+  "aliases": [
+   "NTE"
+  ],
+  "url": "https://www.youtube.com/watch?v=B5ddit5oYHU",
+  "start": 0
+ },
+ {
+  "id": "vgm-076",
+  "name": "Neverness To Everness",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2026,
+  "author": "Hotta Games",
+  "aliases": [
+   "NTE"
+  ],
+  "url": "https://www.youtube.com/watch?v=7V5ICBYiViA",
+  "start": 0
+ },
+ {
+  "id": "vgm-077",
+  "name": "Neverness To Everness",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2026,
+  "author": "Hotta Games",
+  "aliases": [
+   "NTE"
+  ],
+  "url": "https://www.youtube.com/watch?v=dCUeUr2i5gc",
+  "start": 0
+ },
+ {
+  "id": "vgm-078",
+  "name": "Zenless Zone Zero",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2024,
+  "author": "SAN-Z",
+  "aliases": [
+   "ZZZ",
+   "Endless Construction - Day"
+  ],
+  "url": "https://www.youtube.com/watch?v=yQEo1YU-AQc",
+  "start": 165
+ },
+ {
+  "id": "vgm-079",
+  "name": "Zenless Zone Zero",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2024,
+  "author": "SAN-Z & ChiliChill",
+  "aliases": [
+   "ZZZ",
+   "1% Battery Girl"
+  ],
+  "url": "https://www.youtube.com/watch?v=lQJQvEsVfZ0",
+  "start": 40
+ },
+ {
+  "id": "vgm-080",
+  "name": "Zenless Zone Zero",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2024,
+  "author": "SAN-Z",
+  "aliases": [
+   "ZZZ",
+   "Original Me"
+  ],
+  "url": "https://www.youtube.com/watch?v=3omB6DNSTbI",
+  "start": 48
+ },
+ {
+  "id": "vgm-081",
+  "name": "Half Life",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1998,
+  "author": "Valve",
+  "aliases": [
+   "Vague Voices"
+  ],
+  "url": "https://www.youtube.com/watch?v=8lUD6t1YYhE",
+  "start": 33
+ },
+ {
+  "id": "vgm-082",
+  "name": "Half Life",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1998,
+  "author": "Valve",
+  "aliases": [
+   "Valve Theme"
+  ],
+  "url": "https://www.youtube.com/watch?v=4xzCroUOj2U",
+  "start": 0
+ },
+ {
+  "id": "vgm-083",
+  "name": "Half Life",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1998,
+  "author": "Valve",
+  "aliases": [
+   "Credits Closing Theme"
+  ],
+  "url": "https://www.youtube.com/watch?v=AdRyMSANpIQ",
+  "start": 14
+ },
+ {
+  "id": "vgm-084",
+  "name": "Team Fortress 2",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2007,
+  "author": "Valve Studio Orchestra",
+  "aliases": [
+   "TF2",
+   "TF2 theme"
+  ],
+  "url": "https://www.youtube.com/watch?v=PDM2qukzKwg",
+  "start": 9
  },
  {
   "id": "anime-035",
