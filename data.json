@@ -2385,8 +2385,8 @@
  {
   "id": "vgm-033",
   "name": "Luxor 3",
-  "category": "musiques",
-  "type": "jpop",
+  "category": "jeux",
+  "type": "ost",
   "year": 2007,
   "author": "MumboJumbo",
   "aliases": [
@@ -2737,14 +2737,14 @@
  },
  {
   "id": "film-047",
-  "name": "Le Roi Lion",
+  "name": "Megamind",
   "category": "films",
   "type": "extrait",
-  "year": 1994,
-  "author": "Roger Allers & Rob Minkoff",
+  "year": 2010,
+  "author": "Tom McGrath",
   "aliases": [],
-  "studio": "disney",
-  "url": "https://www.youtube.com/watch?v=2WEjZZh_v-E",
+  "studio": "dreamworks",
+  "url": "https://www.youtube.com/watch?v=WD1cTPuEusU",
   "start": 0
  },
  {
@@ -2769,7 +2769,7 @@
   "aliases": [],
   "studio": "illumination",
   "url": "https://www.youtube.com/watch?v=C5sYL8vikT0",
-  "start": 19
+  "start": 32
  },
  {
   "id": "film-050",
@@ -2782,6 +2782,215 @@
   "studio": "dreamworks",
   "url": "https://www.youtube.com/watch?v=IPYWk9sdWFw",
   "start": 19
+ },
+ {
+  "id": "film-051",
+  "name": "Moi, moche et méchant",
+  "category": "films",
+  "type": "extrait",
+  "year": 2010,
+  "author": "Chris Renaud & Pierre Coffin",
+  "aliases": [],
+  "studio": "illumination",
+  "url": "https://www.youtube.com/watch?v=0vNRxczcW4g",
+  "start": 13
+ },
+ {
+  "id": "film-052",
+  "name": "Shrek 2",
+  "category": "films",
+  "type": "extrait",
+  "year": 2004,
+  "author": "Andrew Adamson & Kelly Asbury",
+  "aliases": [],
+  "studio": "dreamworks",
+  "url": "https://www.youtube.com/watch?v=pRsxDmxA9Qk",
+  "start": 16
+ },
+ {
+  "id": "film-053",
+  "name": "Raiponce",
+  "category": "films",
+  "type": "extrait",
+  "year": 2010,
+  "author": "Nathan Greno & Byron Howard",
+  "aliases": [],
+  "studio": "disney",
+  "url": "https://www.youtube.com/watch?v=pRsxDmxA9Qk",
+  "start": 141
+ },
+ {
+  "id": "film-054",
+  "name": "Cars: Quatre roues",
+  "category": "films",
+  "type": "extrait",
+  "year": 2006,
+  "author": "John Lasseter & Joe Ranft",
+  "aliases": [
+    "Cars",
+    "Les Bagnoles"
+  ],
+  "studio": "pixar",
+  "url": "https://www.youtube.com/watch?v=Ueq123iYgZQ",
+  "start": 232
+ },
+ {
+  "id": "film-055",
+  "name": "Le Roi Lion",
+  "category": "films",
+  "type": "extrait",
+  "year": 1994,
+  "author": "Roger Allers & Rob Minkoff",
+  "aliases": [
+    "The Lion King"
+  ],
+  "studio": "disney",
+  "url": "https://www.youtube.com/watch?v=emHwn748XAg",
+  "start": 32
+ },
+ {
+  "id": "film-056",
+  "name": "Sister Act",
+  "category": "films",
+  "type": "extrait",
+  "year": 1992,
+  "author": "Emile Ardolino",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=PzknL6OpW48",
+  "start": 44
+ },
+ {
+  "id": "film-057",
+  "name": "Là-Haut",
+  "category": "films",
+  "type": "theme",
+  "year": 2009,
+  "author": "Pete Docter & Bob Peterson",
+  "aliases": [],
+  "studio":"pixar",
+  "url": "https://www.youtube.com/watch?v=NarPV7pJmg4",
+  "start": 13
+ },
+ {
+  "id": "film-058",
+  "name": "Toy Story 3",
+  "category": "films",
+  "type": "extrait",
+  "year": 2010,
+  "author": "Lee Unkrich",
+  "aliases": [],
+  "studio":"pixar",
+  "url": "https://www.youtube.com/watch?v=x2xce9D3N_o",
+  "start": 0
+ },
+ {
+  "id": "film-059",
+  "name": "Toy Story 3",
+  "category": "films",
+  "type": "theme",
+  "year": 2010,
+  "author": "Randy Newman",
+  "aliases": [
+    "We Belong Together"
+  ],
+  "studio":"pixar",
+  "url": "https://www.youtube.com/watch?v=MS9X0rLakcM",
+  "start": 15
+ },
+ {
+  "id": "film-060",
+  "name": "Cars 2",
+  "category": "films",
+  "type": "ost",
+  "year": 2011,
+  "author": "Michael Giacchino",
+  "aliases": [
+    "It's Finn McMissile!"
+  ],
+  "studio":"pixar",
+  "url": "https://www.youtube.com/watch?v=QXpqUGRjt8U",
+  "start": 180
+ },
+ {
+  "id": "film-061",
+  "name": "Les Nouveaux Héros",
+  "category": "films",
+  "type": "ost",
+  "year": 2014,
+  "author": "Fall Out Boy",
+  "aliases": [
+    "Immortal",
+    "Big Hero 6"
+  ],
+  "studio":"pixar",
+  "url": "https://www.youtube.com/watch?v=QXpqUGRjt8U",
+  "start": 180
+ },
+ {
+  "id": "film-062",
+  "name": "Les Dents de la mer",
+  "category": "films",
+  "type": "theme",
+  "year": 1975,
+  "author": "Steven Spielberg",
+  "aliases": [
+    "Jaws",
+    "Stillness in the Water"
+  ],
+  "url": "https://www.youtube.com/watch?v=g18907r3w7A",
+  "start": 0
+ },
+ {
+  "id": "film-063",
+  "name": "Les Visiteurs",
+  "category": "films",
+  "type": "theme",
+  "year": 1993,
+  "author": "Eric Lévi",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=DyDTU5anR6I",
+  "start": 10
+ },
+ {
+  "id": "film-064",
+  "name": "Les Visiteurs",
+  "category": "films",
+  "type": "extrait",
+  "year": 1993,
+  "author": "Jean-Marie Poiré",
+  "aliases": [
+    "Jour Nuit Jour Nuit"
+  ],
+  "url": "https://www.youtube.com/watch?v=DyDTU5anR6I",
+  "start": 25
+ },
+ {
+  "id": "film-065",
+  "name": "Rasta Rockett",
+  "category": "films",
+  "type": "extrait",
+  "year": 1993,
+  "author": "Jon Turteltaub",
+  "aliases": [
+    "Jour Nuit Jour Nuit"
+  ],
+  "studio":"disney",
+  "url": "https://www.youtube.com/watch?v=DyDTU5anR6I",
+  "start": 25
+ },
+ {
+  "id": "film-066",
+  "name": "Rasta Rockett",
+  "category": "films",
+  "type": "ost",
+  "year": 1993,
+  "author": "Cool Runnings",
+  "aliases": [
+    "Rise above it"
+  ],
+  "studio":"disney",
+  "url": "https://www.youtube.com/watch?v=GW2sSshA624",
+  "start": 121
  },
  {
   "id": "serie-042",
@@ -3127,6 +3336,69 @@
   ],
   "url": "https://www.youtube.com/watch?v=H4VjDYF_BiM",
   "start": 38
+ },
+ {
+  "id": "serie-068",
+  "name": "Lucifer",
+  "category": "series",
+  "type": "extrait",
+  "year": 2016,
+  "author": "Tom Kapinos",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=H4VjDYF_BiM",
+  "studio":"netflix",
+  "start": 27
+ },
+ {
+  "id": "serie-069",
+  "name": "Titi et Grosminet",
+  "category": "series",
+  "type": "cartoon",
+  "year": 1995,
+  "author": "Tom Kapinos",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=V6MkKDx98wU",
+  "start": 24
+ },
+ {
+  "id": "serie-070",
+  "name": "Totally Spies!",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2001,
+  "aliases": [
+    "Here We Go"
+  ],
+  "url": "https://www.youtube.com/watch?v=V2csBR7THok",
+  "start": 0
+ },
+ {
+  "id": "serie-071",
+  "name": "Mon Ami Marsupilami",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2000,
+  "author": "André Franquin",
+  "aliases": [
+    "Marsupilami"
+  ],
+  "url": "https://www.youtube.com/watch?v=LnIyoJP_o0A",
+  "start": 0
+ },
+ {
+  "id": "serie-072",
+  "name": "True Blood",
+  "category": "series",
+  "type": "theme",
+  "year": 2008,
+  "author": "Jace Everett",
+  "aliases": [
+    "Bad Things",
+    "Jace Everett - Bad Things",
+    "Jace Everett Bad Things"
+  ],
+  "url": "https://www.youtube.com/watch?v=sMPNjPpdjKU",
+  "start": 0
  },
  {
   "id": "anime-014",
@@ -4935,6 +5207,203 @@
   "start": 9
  },
  {
+  "id": "vgm-085",
+  "name": "Super Mario 64",
+  "category": "jeux",
+  "type": "theme",
+  "year": 1996,
+  "author": "Koji Kondo",
+  "aliases": [
+   "SM64",
+   "SM64 theme",
+   "Super Marion 64 theme"
+  ],
+  "url": "https://www.youtube.com/watch?v=bz5WUxauyd0",
+  "start": 9
+ },
+ {
+  "id": "vgm-086",
+  "name": "Super Mario 64",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1996,
+  "author": "Koji Kondo",
+  "aliases": [
+   "SM64 file select",
+   "Super mario 64 Sélection des fichiers"
+  ],
+  "url": "https://www.youtube.com/watch?v=e-7HuR9DRcQ",
+  "start": 0
+ },
+ {
+  "id": "vgm-087",
+  "name": "Super Mario 64",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1996,
+  "author": "Koji Kondo",
+  "aliases": [
+   "Dire Dire Docks",
+   "SM64"
+  ],
+  "url": "https://www.youtube.com/watch?v=SJBkqIU5p-o",
+  "start": 0
+ },
+ {
+  "id": "vgm-088",
+  "name": "Super Mario 64",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1996,
+  "author": "Koji Kondo",
+  "aliases": [
+   "Powerful Mario",
+   "SM64"
+  ],
+  "url": "https://www.youtube.com/watch?v=mtmyD7ss8nQ",
+  "start": 0
+ },
+ {
+  "id": "vgm-089",
+  "name": "Super Mario 64",
+  "category": "jeux",
+  "type": "ost",
+  "year": 1996,
+  "author": "Koji Kondo",
+  "aliases": [
+   "Lethal Lava Land",
+   "SM64"
+  ],
+  "url": "https://www.youtube.com/watch?v=09r2htozVWc",
+  "start": 0
+ },
+ {
+  "id": "vgm-090",
+  "name": "Super Mario Sunshine",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2002,
+  "author": "Koji Kondo & Shinobu Tanaka",
+  "aliases": [
+   "Delfino Plaza",
+   "Place Delfino",
+   "SMS"
+  ],
+  "url": "https://www.youtube.com/watch?v=uVCAnYTkyIo",
+  "start": 0
+ },
+ {
+  "id": "vgm-091",
+  "name": "Super Mario Sunshine",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2002,
+  "author": "Koji Kondo & Shinobu Tanaka",
+  "aliases": [
+   "Bianco Hills",
+   "Collines Bianco",
+   "SMS"
+  ],
+  "url": "https://www.youtube.com/watch?v=mYh6MSdsKj8",
+  "start": 2
+ },
+ {
+  "id": "vgm-092",
+  "name": "Super Mario Sunshine",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2002,
+  "author": "Koji Kondo & Shinobu Tanaka",
+  "aliases": [
+   "SMS - Secret Course",
+   "SMS Secret Course",
+   "SMS - Course Secrète",
+   "SMS Course Secrète",
+   "SMS"
+  ],
+  "url": "https://www.youtube.com/watch?v=eQMri29IJEI",
+  "start": 6
+ },
+ {
+  "id": "vgm-093",
+  "name": "Super Mario Sunshine",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2002,
+  "author": "Koji Kondo & Shinobu Tanaka",
+  "aliases": [
+   "Gelato Beach",
+   "Plage Gelato",
+   "SMS"
+  ],
+  "url": "https://www.youtube.com/watch?v=NiQn5OLNUrM",
+  "start": 6
+ },
+ {
+  "id": "vgm-094",
+  "name": "Project Zomboid",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2013,
+  "author": "The Indie Stone",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=6l0OPgu0CFs",
+  "start": 8
+ },
+ {
+  "id": "vgm-094",
+  "name": "Stardew Valley",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2016,
+  "author": "ConcernedApe",
+  "aliases": [
+    "Stardew Valley Overture"
+  ],
+  "url": "https://www.youtube.com/watch?v=FQSHcl6TJb4",
+  "start": 0
+ },
+ {
+  "id": "vgm-095",
+  "name": "Stardew Valley",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2016,
+  "author": "ConcernedApe",
+  "aliases": [
+    "Grandpa's Theme",
+    "Theme du grand-père"
+  ],
+  "url": "https://www.youtube.com/watch?v=Zndgoac6R3o",
+  "start": 0
+ },
+ {
+  "id": "vgm-096",
+  "name": "Stardew Valley",
+  "category": "jeux",
+  "type": "ost",
+  "year": 2016,
+  "author": "ConcernedApe",
+  "aliases": [
+    "Pelican Town"
+  ],
+  "url": "https://www.youtube.com/watch?v=2_DaayzaOOA",
+  "start": 0
+ },
+ {
+  "id": "vgm-097",
+  "name": "Pokémon Dash!",
+  "category": "jeux",
+  "type": "theme",
+  "year": 2004,
+  "author": "Miki Obata",
+  "aliases": [],
+  "studio": "nintendo",
+  "no-yt": true,
+  "url": "audio/extracts/pokemon_dash.mp3",
+  "start": 0
+ },
+ {
   "id": "anime-035",
   "name": "Serial Experiments Lain",
   "category": "animes",
@@ -5440,6 +5909,31 @@
   "author": "Eiichirō Oda",
   "aliases": [],
   "url": "https://www.youtube.com/watch?v=dGGWk1VWic4",
+  "start": 0
+ },
+ {
+  "id": "anime-071",
+  "name": "Naruto Shippuden",
+  "category": "animes",
+  "type": "ost",
+  "year": 2007,
+  "author": "Yasuharu Takanashi",
+  "aliases": [],
+  "no-yt":true,
+  "url": "audio/extracts/naruto-shippuden-girei.mp3",
+  "start": 0
+ },
+ {
+  "id": "anime-071",
+  "name": "Naruto Shippuden",
+  "category": "animes",
+  "type": "ost",
+  "year": 2007,
+  "author": "Yasuharu Takanashi",
+  "aliases": [
+    "Akatsuki"
+  ],
+  "url": "https://www.youtube.com/watch?v=4NDfNmfdhTM",
   "start": 0
  },
  {
@@ -6444,5 +6938,61 @@
   ],
   "url": "https://www.youtube.com/watch?v=HYsz1hP0BFo",
   "start": 15
+ },
+ {
+  "id": "mus-181",
+  "name": "Déesse",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2018,
+  "author": "Cepheid",
+  "aliases": [
+    "Cepheid - Goddess",
+    "Cepheid Goddess",
+    "Cepheid Déesse"
+  ],
+  "url": "https://www.youtube.com/watch?v=HYsz1hP0BFo",
+  "start": 6
+ },
+ {
+  "id": "mus-182",
+  "name": "Gaia",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2019,
+  "author": "Cepheid, Nonon & Sithu Aye",
+  "aliases": [
+    "Cepheid - Gaia",
+    "Cepheid Gaia"
+  ],
+  "url": "https://www.youtube.com/watch?v=SZvrKO763Mc",
+  "start": 5
+ },
+ {
+  "id": "mus-183",
+  "name": "Messenger in Flames",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2021,
+  "author": "Cepheid & Un3h",
+  "aliases": [
+    "Cepheid - Messenger in Flames",
+    "Cepheid Messenger in Flames"
+  ],
+  "url": "https://www.youtube.com/watch?v=wm6vU23R2Qo",
+  "start": 2
+ },
+ {
+  "id": "mus-184",
+  "name": "Sakura Desire",
+  "category": "musiques",
+  "type": "metal",
+  "year": 2018,
+  "author": "Cepheid",
+  "aliases": [
+    "Cepheid Sakura Desire"
+  ],
+  "url": "https://www.youtube.com/watch?v=bEce_Dp6qJU",
+  "start": 0
  }
 ]

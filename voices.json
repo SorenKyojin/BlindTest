@@ -1,0 +1,155 @@
+[
+ {
+  "id": "voice-001",
+  "name": "Son Goku",
+  "actor": "Brigitte Lecordier",
+  "oeuvre": "Dragon Ball Z",
+  "type": "anime",
+  "lang": "VF",
+  "url": "https://www.youtube.com/watch?v=nPNx1zgAbt4",
+  "aliases": [
+   "Goku",
+   "Sangoku"
+  ],
+  "actorAliases": [],
+  "start": 0
+ },
+ {
+  "id": "voice-002",
+  "name": "Mario",
+  "actor": "Charles Martinet",
+  "oeuvre": "Super Mario 64",
+  "type": "jeux-video",
+  "lang": "VO",
+  "no-yt": false,
+  "url": "https://www.youtube.com/watch?v=76zQJFe4SBU",
+  "thumbnail": "mario.png",
+  "studio": "nintendo",
+  "aliases": [],
+  "todo": false
+ },
+ {
+  "id": "voice-003",
+  "name": "Paimon",
+  "actor": "Aoi Koga",
+  "oeuvre": "Genshin Impact",
+  "type": "jeux-video",
+  "lang": "VO",
+  "no-yt": false,
+  "url": "https://www.youtube.com/watch?v=DkYZ6fBAxHw",
+  "thumbnail": "paimon_genshin.png",
+  "aliases": [],
+  "todo": false
+ },
+ {
+  "id": "voice-004",
+  "name": "Elysia",
+  "actor": "Marina Inoue",
+  "oeuvre": "Honkai Impact 3rd",
+  "type": "jeux-video",
+  "lang": "VO",
+  "no-yt": false,
+  "url": "https://www.youtube.com/watch?v=-S0fAdvTO9E",
+  "thumbnail": "elysia.png",
+  "aliases": [],
+  "todo": false
+ },
+ {
+  "id": "voice-005",
+  "name": "Twitch",
+  "actor": "Martial Le Minoux",
+  "oeuvre": "League of Legends",
+  "type": "jeux-video",
+  "lang": "VF",
+  "no-yt": false,
+  "url": "https://www.youtube.com/watch?v=AixwnQy4Wm8",
+  "thumbnail": "twitch_lol.jpg",
+  "aliases": [],
+  "start": 28
+ },
+ {
+  "id": "voice-006",
+  "name": "Veigar",
+  "actor": "Emmanuel Rausenberger",
+  "oeuvre": "League of Legends",
+  "type": "jeux-video",
+  "lang": "VF",
+  "no-yt": false,
+  "url": "https://www.youtube.com/watch?v=AixwnQy4Wm8",
+  "thumbnail": "veigar_lol.jpg",
+  "aliases": [],
+  "start": 19
+ },
+ {
+  "id": "voice-007",
+  "name": "Sona",
+  "actor": "Laura Blanc",
+  "oeuvre": "League of Legends",
+  "type": "jeux-video",
+  "lang": "VF",
+  "no-yt": false,
+  "url": "https://www.youtube.com/watch?v=aKWTT2NuWAk",
+  "thumbnail": "sona_lol.png",
+  "aliases": [],
+  "start": 38
+ },
+ {
+  "id": "voice-008",
+  "name": "Morgana",
+  "actor": "Audrey Sourdive",
+  "oeuvre": "League of Legends",
+  "type": "jeux-video",
+  "lang": "VF",
+  "no-yt": false,
+  "url": "https://www.youtube.com/watch?v=DwUS0_349t4",
+  "thumbnail": "morgana_lol.jpg",
+  "aliases": [],
+  "start": 0
+ },
+ {
+  "id": "voice-009",
+  "name": "Irelia",
+  "actor": "Laëtitia Lefebvre",
+  "oeuvre": "League of Legends",
+  "type": "jeux-video",
+  "lang": "VF",
+  "no-yt": false,
+  "url": "https://www.youtube.com/watch?v=KtZr-y5PRaM",
+  "thumbnail": "irelia_lol.png",
+  "aliases": [],
+  "actorAliases":[
+    "Laetitia Lefebvre"
+  ],
+  "start": 7
+ },
+ {
+  "id": "voice-010",
+  "name": "Vex",
+  "actor": "Valérie Bescht",
+  "oeuvre": "League of Legends",
+  "type": "jeux-video",
+  "lang": "VF",
+  "no-yt": false,
+  "url": "https://www.youtube.com/watch?v=NypWQiHE4CY",
+  "thumbnail": "vex_lol.jpg",
+  "aliases": [],
+  "actorAliases":[
+    "Valerie Bescht"
+  ],
+  "start": 0
+ },
+ {
+  "id": "voice-010",
+  "name": "Gwen",
+  "actor": "Leslie Lipkins",
+  "oeuvre": "League of Legends",
+  "type": "jeux-video",
+  "lang": "VF",
+  "no-yt": false,
+  "url": "https://www.youtube.com/watch?v=L9mptliLIG8",
+  "thumbnail": "gwen_lol.jpg",
+  "aliases": [],
+  "actorAliases":[],
+  "start": 155
+ }
+]

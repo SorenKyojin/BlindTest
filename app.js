@@ -1,8 +1,20 @@
 'use strict';
 const EYES_FILE = 'eyes.json';   // base du gameplay « deviner un personnage avec son œil »
-const EYE_RATIO = 0.2;           // part des manches « œil » dans un blindtest (si le gameplay est activé)
+const VOICES_FILE = 'voices.json'; // base des gameplays « voix » (personnage / doubleur)
+const VOICE_DIR = 'audio/extracts/voices/';
+const SPECIAL_RATIO = 0.2;       // part des manches « gameplay spécial » (œil, voix) dans un blindtest, répartie entre les gameplays activés
 const TYPE_CAT = {anime:'animes',animes:'animes',film:'films',films:'films',serie:'series',series:'series','dessin anime':'series',cartoon:'series',jeu:'jeux',jeux:'jeux','jeu video':'jeux','jeux video':'jeux'};
 const toEyeItem = (e, i) => ({ id: e.id || 'eye-'+(i+1), _eye: true, gameplay: 'retine', name: e.name, oeuvre: e.oeuvre, type: e.type, aliases: e.aliases || [], year: e.year, studio: e.studio, image: 'img/eyes/'+e.eye, thumbnail: e.thumbnail ? 'img/tn/'+e.thumbnail : '', characterImg: e.character ? 'img/character/'+e.character : '' });
+const langOf = l => { const x = String(l||'').toLowerCase().trim(); return x === 'vf' ? 'vf' : (x === 'vo' || x === 'jp' || x === 'vostfr') ? 'vo' : ''; };
+const toVoiceItems = (v, i) => {
+  const id = v.id || 'voice-'+String(i+1).padStart(3, '0'), local = !!v['no-yt'];
+  const base = { _voice: true, oeuvre: v.oeuvre, type: v.type, lang: langOf(v.lang), year: v.year, studio: v.studio, views: v.views, start: v.start, end: v.end,
+    url: local ? (/^audio\//.test(v.url) ? v.url : VOICE_DIR+v.url) : v.url,
+    ...(local ? { 'no-yt': true, thumbnail: v.character ? 'img/character/'+v.character : v.thumbnail ? 'img/tn/'+v.thumbnail : '' } : {}) };
+  const out = [{ ...base, id: id+'-perso', gameplay: 'voix-perso', name: v.name, aliases: v.aliases || [], doubleurs: v.actor ? [v.actor] : [] }];
+  if (v.actor) out.push({ ...base, id: id+'-actor', gameplay: 'voix-doubleur', name: v.actor, aliases: v.actorAliases || [], charName: v.name });
+  return out;
+};
 const DATA_FILES = ['data.json']; // ajoute d'autres fichiers ici (ex. 'data/animes.json')
 const $ = s => document.querySelector(s);
 const YMIN = 1860, YMAX = new Date().getFullYear();
@@ -39,6 +51,7 @@ for (const k in DEF) { try { const v = localStorage.getItem('bt_'+k); S[k] = v =
 const set = (k,v) => { S[k] = v; try { localStorage.setItem('bt_'+k, JSON.stringify(v)); } catch {} };
 const tog = (a,v) => a.includes(v) ? a.filter(x => x!==v) : [...a,v];
 { const nk = ALL.filter(k => !S.catsSeen.includes(k)); if (nk.length) { set('categories', [...new Set([...S.categories, ...nk])]); set('catsSeen', ALL); } }
+if (S.vaLang === 'jp') set('vaLang', 'vo');
 const n = s => String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' et ').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuffle = a => { a = [...a]; for (let i=a.length-1;i>0;i--) { const j = Math.random()*(i+1)|0; [a[i],a[j]] = [a[j],a[i]]; } return a; };
@@ -61,6 +74,16 @@ async function loadData() {
         all = all.concat(ok.map((e, i) => toEyeItem(e, i)));
       }
     } catch (e) { console.warn('[Blindtest] Erreur de lecture de '+EYES_FILE+' (JSON invalide ?) :', e.message); }
+    try {
+      const r = await fetch(VOICES_FILE, { cache: 'no-store' });
+      if (!r.ok) console.info('[Blindtest] '+VOICES_FILE+' absent (HTTP '+r.status+') : gameplays « voix » indisponibles');
+      else {
+        const j = await r.json(), ok = j.filter(v => v.name && v.url && !v.todo);
+        j.filter(v => !(v.name && v.url) && !v.todo).forEach(v => console.warn('[Blindtest] '+VOICES_FILE+' : entrée ignorée (champ "name" ou "url" manquant)', v));
+        console.info('[Blindtest] '+VOICES_FILE+' : '+ok.length+' voix chargée(s)');
+        all = all.concat(ok.flatMap((v, i) => toVoiceItems(v, i)));
+      }
+    } catch (e) { console.warn('[Blindtest] Erreur de lecture de '+VOICES_FILE+' (JSON invalide ?) :', e.message); }
     DATA = all;
   } catch (e) { loadErr = 'Impossible de lire les fichiers JSON ('+e.message+'). Ouvre le site via un petit serveur local : lance « python -m http.server » dans ce dossier, puis va sur http://localhost:8000'; }
 }
@@ -71,8 +94,8 @@ function excluded(it, bl, cats) {
   if (it.year && (it.year < S.years[0] || it.year > S.years[1])) return 'année hors de la frise';
   if (it.gameplay) {
     if (!S.gameplays.includes(it.gameplay)) return 'gameplay désactivé';
-    if (it._eye) { const c = TYPE_CAT[n(it.type)]; if (c && !S.categories.some(k => k.startsWith(c+'.') && !k.includes('.@'))) return 'catégorie « '+c+' » désactivée'; }
-    if (it.gameplay === 'voix-doubleur' && S.vaLang !== 'both' && it.lang && it.lang !== S.vaLang) return 'langue';
+    if (it._eye || it._voice) { const c = TYPE_CAT[n(it.type)]; if (c && !S.categories.some(k => k.startsWith(c+'.') && !k.includes('.@'))) return 'catégorie « '+c+' » désactivée'; }
+    if ((it.gameplay === 'voix-doubleur' || it.gameplay === 'voix-perso') && S.vaLang !== 'both' && it.lang && langOf(it.lang) !== S.vaLang) return 'langue';
     if (it.gameplay === 'premieres' && !S.firstTypes.includes(it.media)) return 'type de première seconde désactivé';
   } else {
     if (!cats.has(it.category+'.'+it.type)) return 'sous-catégorie désactivée';
@@ -86,18 +109,22 @@ function pool() {
   const bl = S.blacklist.map(n).filter(Boolean), cats = new Set(S.categories);
   return DATA.filter(it => !excluded(it, bl, cats));
 }
-function eyeReport() {
-  const all = DATA.filter(i => i._eye);
-  if (!all.length) return console.warn('[Blindtest] Gameplay œil activé, mais aucun personnage n\u2019est chargé ('+EYES_FILE+' introuvable ou vide).');
+function specialReport(flag, file, label) {
+  const all = DATA.filter(i => i[flag]);
+  if (!all.length) return console.warn('[Blindtest] Gameplay '+label+' activé, mais aucune entrée n\u2019est chargée ('+file+' introuvable ou vide).');
   const bl = S.blacklist.map(n).filter(Boolean), cats = new Set(S.categories), why = {}; let ok = 0;
   all.forEach(i => { const r = excluded(i, bl, cats); if (r) (why[r] = why[r] || []).push(i.name); else ok++; });
-  console.info('[Blindtest] Gameplay œil : '+ok+'/'+all.length+' personnage(s) éligible(s). Exclus :', why);
+  console.info('[Blindtest] Gameplay '+label+' : '+ok+'/'+all.length+' entrée(s) éligible(s). Exclues :', why);
 }
-function eyeNote() {
-  const all = DATA.filter(i => i._eye), ok = pool().filter(i => i._eye);
-  const msg = !all.length ? 'Aucun personnage chargé : '+EYES_FILE+' est introuvable ou vide (voir la console).' : ok.length ? ok.length+' personnage(s) éligible(s) avec ces réglages.' : 'Aucun des '+all.length+' personnage(s) n’est éligible avec ces réglages (années, catégories ou liste noire).';
-  return `<p class="text-sm ${ok.length ? 'text-slate-400' : 'text-amber-300'} mt-3">👁️ ${msg}</p>`;
+const eyeReport = () => specialReport('_eye', EYES_FILE, 'œil');
+const voiceReport = () => specialReport('_voice', VOICES_FILE, 'voix');
+function specialNote(flag, file, icon) {
+  const all = DATA.filter(i => i[flag]), ok = pool().filter(i => i[flag]);
+  const msg = !all.length ? 'Aucune entrée chargée : '+file+' est introuvable ou vide (voir la console).' : ok.length ? ok.length+' entrée(s) éligible(s) avec ces réglages.' : 'Aucune des '+all.length+' entrée(s) n’est éligible avec ces réglages (années, catégories, langue ou liste noire).';
+  return `<p class="text-sm ${ok.length ? 'text-slate-400' : 'text-amber-300'} mt-3">${icon} ${msg}</p>`;
 }
+const eyeNote = () => specialNote('_eye', EYES_FILE, '👁️');
+const voiceNote = () => specialNote('_voice', VOICES_FILE, '🎙️');
 
 /* ---------- accueil ---------- */
 const chip = (on, act, v, label, cls='') => `<button class="chip ${on?'on':''} ${cls}" data-act="${act}" data-v="${esc(v)}">${label}</button>`;
@@ -116,9 +143,9 @@ function renderHome() {
   const players = `<div class="flex flex-wrap gap-2">${Array.from({length:9},(_,i)=>chip(S.players===i,'players',i,i===0?'Sans joueur':i)).join('')}</div>` +
     (S.players ? `<div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-4">${Array.from({length:S.players},(_,i)=>`<input class="inp" data-name="${i}" maxlength="16" value="${esc(S.names[i])}">`).join('')}</div>` : '<p class="text-sm text-slate-500 mt-3">Un seul joueur, il suffit de taper la réponse.</p>');
   const gps = GP.map(g => `<div>${chip(S.gameplays.includes(g[0]),'gp',g[0],g[2]+' '+g[1])}<p class="text-xs text-slate-500 mt-1 ml-2">${g[3]}</p></div>`).join('');
-  const gpx = (S.gameplays.includes('voix-doubleur') ? `<div class="flex gap-2 mt-4 items-center text-sm text-slate-400">Doubleurs :${[['both','Toutes'],['vf','VF'],['jp','Version japonaise']].map(l => chip(S.vaLang===l[0],'va',l[0],l[1])).join('')}</div>` : '') +
+  const gpx = ((S.gameplays.includes('voix-doubleur') || S.gameplays.includes('voix-perso')) ? `<div class="flex gap-2 mt-4 items-center text-sm text-slate-400">Langue des voix :${[['both','VF et VO'],['vf','VF'],['vo','VO']].map(l => chip(S.vaLang===l[0],'va',l[0],l[1])).join('')}</div>` : '') +
     (S.gameplays.includes('premieres') ? `<div class="mt-4 text-sm text-slate-400 flex flex-wrap gap-2 items-center">Premières secondes :${[['anime','Anime'],['serie','Série'],['film','Film']].map(l => chip(S.firstTypes.includes(l[0]),'ft',l[0],l[1])).join('')}</div><div class="mt-3 max-w-sm">${rng('firstDur','Durée de l’extrait',5,60,'s')}</div>` : '') +
-    (S.gameplays.includes('progressive') && !S.players ? '<p class="text-sm text-amber-300 mt-3">Choisis au moins 2 joueurs pour activer la révélation progressive.</p>' : '') + (S.gameplays.includes('retine') ? eyeNote() : '');
+    (S.gameplays.includes('progressive') && !S.players ? '<p class="text-sm text-amber-300 mt-3">Choisis au moins 2 joueurs pour activer la révélation progressive.</p>' : '') + (S.gameplays.includes('retine') ? eyeNote() : '') + (S.gameplays.includes('voix-perso') || S.gameplays.includes('voix-doubleur') ? voiceNote() : '');
   let ticks = ''; for (let t = 1880; t <= YMAX; t += 20) ticks += `<span class="tick" style="left:${(t-YMIN)/(YMAX-YMIN)*100}%">${t}</span>`;
   const dl = [...new Set(DATA.flatMap(i => [i.name, i.oeuvre, i.author, ...(i.actors||[]), ...(i.doubleurs||[])]).filter(Boolean))].map(v => `<option value="${esc(v)}">`).join('');
   $('#home').innerHTML = `
@@ -128,7 +155,7 @@ function renderHome() {
    <section><h2 class="text-xl font-semibold mb-3">Catégories</h2><div class="grid md:grid-cols-2 gap-4">${cats}</div></section>
    <section class="card"><h2>Joueurs</h2>${players}</section>
    <section class="card"><h2>Gameplays supplémentaires</h2><div class="grid md:grid-cols-2 gap-x-4 gap-y-3">${gps}</div>${gpx}</section>
-   <section class="card"><h2>Temps et manches</h2><div class="grid md:grid-cols-3 gap-6">${rng('guessTime','Temps pour deviner',10,90,'s')}${rng('revealTime','Temps de la réponse',3,20,'s')}${rng('rounds','Nombre de manches',3,50,'')}</div></section>
+   <section class="card"><h2>Temps et manches</h2><div class="grid md:grid-cols-3 gap-6">${rng('guessTime','Temps pour deviner',10,90,'s')}${rng('revealTime','Temps de la réponse',3,20,'s')}${rng('rounds','Nombre de manches',3,100,'')}</div></section>
    <section class="card"><h2>Années de sortie : <span id="yl" class="text-pink-400">${S.years[0]} – ${S.years[1]}</span></h2>
     <div class="tl"><div class="tl-rail"></div><div class="tl-fill" id="tlf"></div>
      <input type="range" id="y0" min="${YMIN}" max="${YMAX}" value="${S.years[0]}"><input type="range" id="y1" min="${YMIN}" max="${YMAX}" value="${S.years[1]}">${ticks}</div></section>
@@ -258,19 +285,23 @@ const workKey = it => it.work ? n(it.work) : it.oeuvre ? n(it.oeuvre) : it.categ
 function pickQueue(p) {
   const seen = new Set();
   const take = (arr, k) => { const out = []; for (const it of arr) { if (out.length >= k) break; const w = workKey(it); if (seen.has(w)) continue; seen.add(w); out.push(it); } return out; };
-  const eyes = shuffle(p.filter(i => i._eye)), normal = shuffle(p.filter(i => !i._eye));
-  const nE = !eyes.length ? 0 : !normal.length ? S.rounds : Math.min(eyes.length, Math.max(1, Math.round(S.rounds * EYE_RATIO)));
-  const E = take(eyes, nE), q = take(normal, S.rounds - E.length);
+  const spec = {}; p.filter(i => i._eye || i._voice).forEach(i => (spec[i.gameplay] = spec[i.gameplay] || []).push(i));
+  const groups = Object.values(spec).map(shuffle), normal = shuffle(p.filter(i => !i._eye && !i._voice));
+  const per = !groups.length ? 0 : normal.length ? Math.max(1, Math.round(S.rounds * SPECIAL_RATIO / groups.length)) : Math.ceil(S.rounds / groups.length);
+  let E = []; groups.forEach(g => E.push(...take(g, per)));
+  E = shuffle(E).slice(0, S.rounds);
+  const q = take(normal, S.rounds - E.length);
   E.forEach(e => q.splice(Math.random() * (q.length + 1) | 0, 0, e));
   return q;
 }
 async function startGame() {
   const p = pool();
   if (S.gameplays.includes('retine')) eyeReport();
+  if (S.gameplays.includes('voix-perso') || S.gameplays.includes('voix-doubleur')) voiceReport();
   if (!p.length) return toast('Aucun extrait ne correspond à ces réglages');
   show('game');
   const queue = pickQueue(p);
-  if (S.gameplays.includes('retine')) console.info('[Blindtest] Manches œil dans cette partie : '+queue.filter(i => i._eye).length+' / '+queue.length);
+  if (queue.some(i => i._eye || i._voice)) console.info('[Blindtest] Manches spéciales dans cette partie : '+queue.filter(i => i._eye).length+' œil, '+queue.filter(i => i._voice).length+' voix / '+queue.length);
   G = { queue, i: 0, scores: Array(Math.max(1,S.players)).fill(0), phase: 'idle', found: 0 };
   $('#play').innerHTML = '';
   if (p.some(i => ytId(i.url))) { toast('Chargement du lecteur…'); await Promise.race([initPlayer(), new Promise(r => setTimeout(r, 8000))]); if (!ytp || !ytp.loadVideoById) toast('Lecteur YouTube indisponible : vérifie ta connexion'); }
@@ -364,7 +395,7 @@ function reveal(w, pts = 0, bonus = 0) {
   $('#mask').className = 'mask full'; $('#mask').innerHTML = maskHTML(true);
   $('#bar').style.width = '0%';
   if (w !== null) sfx('correct.wav');
-  const info = [it.year, it.author, it.oeuvre, (it.actors||[]).join(', '), (it.doubleurs||[]).length ? 'Voix : '+it.doubleurs.join(', ') : ''].filter(Boolean).map(esc).join(' · ');
+  const info = [it.year, it.author, it.oeuvre, it.charName ? 'Personnage : '+it.charName : '', (it.actors||[]).join(', '), (it.doubleurs||[]).length ? 'Voix : '+it.doubleurs.join(', ') : ''].filter(Boolean).map(esc).join(' · ');
   const res = w === null ? '<p class="text-slate-400 mt-1">Personne n’a trouvé</p>' : `<p class="text-pink-400 font-semibold mt-1">${(S.players ? esc(S.names[w]) : 'Bien joué !')+' +'+pts+(bonus ? ' (bonus '+bonus+')' : '')}</p>`;
   $('#answer').innerHTML = `<div class="ans"><h3>${esc(it.name)}</h3><p class="text-slate-400 text-sm mt-1">${info}</p>${res}<div class="rb" style="animation-duration:${S.revealTime}s"></div><button class="btn mt-4" data-next>Suivant →</button></div>`;
   renderHdr();
