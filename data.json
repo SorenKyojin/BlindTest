@@ -2827,8 +2827,8 @@
   "year": 2006,
   "author": "John Lasseter & Joe Ranft",
   "aliases": [
-    "Cars",
-    "Les Bagnoles"
+   "Cars",
+   "Les Bagnoles"
   ],
   "studio": "pixar",
   "url": "https://www.youtube.com/watch?v=Ueq123iYgZQ",
@@ -2842,7 +2842,7 @@
   "year": 1994,
   "author": "Roger Allers & Rob Minkoff",
   "aliases": [
-    "The Lion King"
+   "The Lion King"
   ],
   "studio": "disney",
   "url": "https://www.youtube.com/watch?v=emHwn748XAg",
@@ -2867,7 +2867,7 @@
   "year": 2009,
   "author": "Pete Docter & Bob Peterson",
   "aliases": [],
-  "studio":"pixar",
+  "studio": "pixar",
   "url": "https://www.youtube.com/watch?v=NarPV7pJmg4",
   "start": 13
  },
@@ -2879,7 +2879,7 @@
   "year": 2010,
   "author": "Lee Unkrich",
   "aliases": [],
-  "studio":"pixar",
+  "studio": "pixar",
   "url": "https://www.youtube.com/watch?v=x2xce9D3N_o",
   "start": 0
  },
@@ -2891,9 +2891,9 @@
   "year": 2010,
   "author": "Randy Newman",
   "aliases": [
-    "We Belong Together"
+   "We Belong Together"
   ],
-  "studio":"pixar",
+  "studio": "pixar",
   "url": "https://www.youtube.com/watch?v=MS9X0rLakcM",
   "start": 15
  },
@@ -2905,9 +2905,9 @@
   "year": 2011,
   "author": "Michael Giacchino",
   "aliases": [
-    "It's Finn McMissile!"
+   "It's Finn McMissile!"
   ],
-  "studio":"pixar",
+  "studio": "pixar",
   "url": "https://www.youtube.com/watch?v=QXpqUGRjt8U",
   "start": 180
  },
@@ -2919,10 +2919,10 @@
   "year": 2014,
   "author": "Fall Out Boy",
   "aliases": [
-    "Immortal",
-    "Big Hero 6"
+   "Immortal",
+   "Big Hero 6"
   ],
-  "studio":"pixar",
+  "studio": "pixar",
   "url": "https://www.youtube.com/watch?v=QXpqUGRjt8U",
   "start": 180
  },
@@ -2934,8 +2934,8 @@
   "year": 1975,
   "author": "Steven Spielberg",
   "aliases": [
-    "Jaws",
-    "Stillness in the Water"
+   "Jaws",
+   "Stillness in the Water"
   ],
   "url": "https://www.youtube.com/watch?v=g18907r3w7A",
   "start": 0
@@ -2959,7 +2959,7 @@
   "year": 1993,
   "author": "Jean-Marie Poiré",
   "aliases": [
-    "Jour Nuit Jour Nuit"
+   "Jour Nuit Jour Nuit"
   ],
   "url": "https://www.youtube.com/watch?v=DyDTU5anR6I",
   "start": 25
@@ -2972,9 +2972,9 @@
   "year": 1993,
   "author": "Jon Turteltaub",
   "aliases": [
-    "Jour Nuit Jour Nuit"
+   "Jour Nuit Jour Nuit"
   ],
-  "studio":"disney",
+  "studio": "disney",
   "url": "https://www.youtube.com/watch?v=DyDTU5anR6I",
   "start": 25
  },
@@ -2986,9 +2986,9 @@
   "year": 1993,
   "author": "Cool Runnings",
   "aliases": [
-    "Rise above it"
+   "Rise above it"
   ],
-  "studio":"disney",
+  "studio": "disney",
   "url": "https://www.youtube.com/watch?v=GW2sSshA624",
   "start": 121
  },
@@ -3317,8 +3317,8 @@
   "year": 2019,
   "author": "Arnaud Léonard & Maxime Hoareau",
   "aliases": [
-    "Bad with Us",
-    "Regretter D'être Rentré"
+   "Bad with Us",
+   "Regretter D'être Rentré"
   ],
   "url": "https://www.youtube.com/watch?v=i7qrqCzG5do",
   "start": 16
@@ -3331,8 +3331,8 @@
   "year": 2019,
   "author": "Anaïs Delva & Fanny Delaigue",
   "aliases": [
-    "Happy Day in Hell",
-    "Jour de joie en Enfer"
+   "Happy Day in Hell",
+   "Jour de joie en Enfer"
   ],
   "url": "https://www.youtube.com/watch?v=H4VjDYF_BiM",
   "start": 38
@@ -3346,7 +3346,7 @@
   "author": "Tom Kapinos",
   "aliases": [],
   "url": "https://www.youtube.com/watch?v=H4VjDYF_BiM",
-  "studio":"netflix",
+  "studio": "netflix",
   "start": 27
  },
  {
@@ -3367,7 +3367,7 @@
   "type": "cartoon",
   "year": 2001,
   "aliases": [
-    "Here We Go"
+   "Here We Go"
   ],
   "url": "https://www.youtube.com/watch?v=V2csBR7THok",
   "start": 0
@@ -3380,7 +3380,7 @@
   "year": 2000,
   "author": "André Franquin",
   "aliases": [
-    "Marsupilami"
+   "Marsupilami"
   ],
   "url": "https://www.youtube.com/watch?v=LnIyoJP_o0A",
   "start": 0
@@ -3393,9 +3393,9 @@
   "year": 2008,
   "author": "Jace Everett",
   "aliases": [
-    "Bad Things",
-    "Jace Everett - Bad Things",
-    "Jace Everett Bad Things"
+   "Bad Things",
+   "Jace Everett - Bad Things",
+   "Jace Everett Bad Things"
   ],
   "url": "https://www.youtube.com/watch?v=sMPNjPpdjKU",
   "start": 0
@@ -5358,7 +5358,7 @@
   "year": 2016,
   "author": "ConcernedApe",
   "aliases": [
-    "Stardew Valley Overture"
+   "Stardew Valley Overture"
   ],
   "url": "https://www.youtube.com/watch?v=FQSHcl6TJb4",
   "start": 0
@@ -5371,8 +5371,8 @@
   "year": 2016,
   "author": "ConcernedApe",
   "aliases": [
-    "Grandpa's Theme",
-    "Theme du grand-père"
+   "Grandpa's Theme",
+   "Theme du grand-père"
   ],
   "url": "https://www.youtube.com/watch?v=Zndgoac6R3o",
   "start": 0
@@ -5385,7 +5385,7 @@
   "year": 2016,
   "author": "ConcernedApe",
   "aliases": [
-    "Pelican Town"
+   "Pelican Town"
   ],
   "url": "https://www.youtube.com/watch?v=2_DaayzaOOA",
   "start": 0
@@ -5877,7 +5877,7 @@
   "name": "L'Attaque des Titans",
   "category": "animes",
   "type": "extrait",
-  "lang":"vf",
+  "lang": "vf",
   "year": 2013,
   "author": "Hajime Isayama",
   "aliases": [
@@ -5892,7 +5892,7 @@
   "name": "Tokyo Revengers",
   "category": "animes",
   "type": "extrait",
-  "lang":"vf",
+  "lang": "vf",
   "year": 2021,
   "author": "Ken Wakui",
   "aliases": [],
@@ -5904,7 +5904,7 @@
   "name": "One Piece",
   "category": "animes",
   "type": "extrait",
-  "lang":"vostfr",
+  "lang": "vostfr",
   "year": 2021,
   "author": "Eiichirō Oda",
   "aliases": [],
@@ -5919,7 +5919,7 @@
   "year": 2007,
   "author": "Yasuharu Takanashi",
   "aliases": [],
-  "no-yt":true,
+  "no-yt": true,
   "url": "audio/extracts/naruto-shippuden-girei.mp3",
   "start": 0
  },
@@ -5931,7 +5931,7 @@
   "year": 2007,
   "author": "Yasuharu Takanashi",
   "aliases": [
-    "Akatsuki"
+   "Akatsuki"
   ],
   "url": "https://www.youtube.com/watch?v=4NDfNmfdhTM",
   "start": 0
@@ -6698,11 +6698,11 @@
   "year": 2014,
   "author": "System Of A Down",
   "aliases": [
-    "Chop Suey",
-    "SOAD - Chop Suey!",
-    "SOAD - Chop Suey",
-    "SOAD Chop Suey!",
-    "SOAD Chop Suey"
+   "Chop Suey",
+   "SOAD - Chop Suey!",
+   "SOAD - Chop Suey",
+   "SOAD Chop Suey!",
+   "SOAD Chop Suey"
   ],
   "url": "https://www.youtube.com/watch?v=CSvFpBOe8eY",
   "start": 44
@@ -6715,8 +6715,8 @@
   "year": 2014,
   "author": "System Of A Down",
   "aliases": [
-    "SOAD - Toxicity",
-    "SOAD Toxicity"
+   "SOAD - Toxicity",
+   "SOAD Toxicity"
   ],
   "url": "https://www.youtube.com/watch?v=iywaBOMvYLI",
   "start": 165
@@ -6729,8 +6729,8 @@
   "year": 2014,
   "author": "System Of A Down",
   "aliases": [
-    "SOAD - Lonely Day",
-    "SOAD Lonely Day"
+   "SOAD - Lonely Day",
+   "SOAD Lonely Day"
   ],
   "url": "https://www.youtube.com/watch?v=DnGdoEa1tPg",
   "start": 0
@@ -6743,8 +6743,8 @@
   "year": 2020,
   "author": "K/DA",
   "aliases": [
-    "KDA - Drum Go Dum",
-    "KDA Drum Go Dum"
+   "KDA - Drum Go Dum",
+   "KDA Drum Go Dum"
   ],
   "url": "https://www.youtube.com/watch?v=VLE6Y1q13qE",
   "start": 98
@@ -6757,8 +6757,8 @@
   "year": 2020,
   "author": "K/DA",
   "aliases": [
-    "KDA - MORE",
-    "KDA MORE"
+   "KDA - MORE",
+   "KDA MORE"
   ],
   "url": "https://www.youtube.com/watch?v=3VTkBuxU4yk",
   "start": 10
@@ -6771,8 +6771,8 @@
   "year": 2020,
   "author": "K/DA",
   "aliases": [
-    "KDA - MORE",
-    "KDA MORE"
+   "KDA - MORE",
+   "KDA MORE"
   ],
   "url": "https://www.youtube.com/watch?v=3VTkBuxU4yk",
   "start": 10
@@ -6785,8 +6785,8 @@
   "year": 2020,
   "author": "K/DA",
   "aliases": [
-    "KDA - THE BADDEST",
-    "KDA THE BADDEST"
+   "KDA - THE BADDEST",
+   "KDA THE BADDEST"
   ],
   "url": "https://www.youtube.com/watch?v=k_S3NpUYx6A",
   "start": 12
@@ -6799,8 +6799,8 @@
   "year": 2020,
   "author": "K/DA",
   "aliases": [
-    "KDA - VILLAIN",
-    "KDA VILLAIN"
+   "KDA - VILLAIN",
+   "KDA VILLAIN"
   ],
   "url": "https://www.youtube.com/watch?v=xoWxv2yZXLQ",
   "start": 0
@@ -6813,8 +6813,8 @@
   "year": 2020,
   "author": "K/DA",
   "aliases": [
-    "KDA - I'LL SHOW YOU",
-    "KDA I'LL SHOW YOU"
+   "KDA - I'LL SHOW YOU",
+   "KDA I'LL SHOW YOU"
   ],
   "url": "https://www.youtube.com/watch?v=WW1BpABbzHs",
   "start": 0
@@ -6827,8 +6827,8 @@
   "year": 2026,
   "author": "K/DA",
   "aliases": [
-    "KDA - FIRESTARTER",
-    "KDA FIRESTARTER"
+   "KDA - FIRESTARTER",
+   "KDA FIRESTARTER"
   ],
   "url": "https://www.youtube.com/watch?v=Mmw-PpWhKFg",
   "start": 101
@@ -6841,8 +6841,8 @@
   "year": 2026,
   "author": "K/DA",
   "aliases": [
-    "KDA - FIRESTARTER",
-    "KDA FIRESTARTER"
+   "KDA - FIRESTARTER",
+   "KDA FIRESTARTER"
   ],
   "url": "https://www.youtube.com/watch?v=Mmw-PpWhKFg",
   "start": 101
@@ -6855,8 +6855,8 @@
   "year": 2026,
   "author": "K/DA",
   "aliases": [
-    "KDA - WATCH ME",
-    "KDA WATCH ME"
+   "KDA - WATCH ME",
+   "KDA WATCH ME"
   ],
   "url": "https://www.youtube.com/watch?v=R-JywodifoE",
   "start": 0
@@ -6869,8 +6869,8 @@
   "year": 2026,
   "author": "K/DA",
   "aliases": [
-    "KDA - NEVER GOING BACK",
-    "KDA NEVER GOING BACK"
+   "KDA - NEVER GOING BACK",
+   "KDA NEVER GOING BACK"
   ],
   "url": "https://www.youtube.com/watch?v=WZpcuRYP26E",
   "start": 114
@@ -6883,8 +6883,8 @@
   "year": 2026,
   "author": "K/DA",
   "aliases": [
-    "KDA - NEVER GOING BACK",
-    "KDA NEVER GOING BACK"
+   "KDA - NEVER GOING BACK",
+   "KDA NEVER GOING BACK"
   ],
   "url": "https://www.youtube.com/watch?v=WZpcuRYP26E",
   "start": 114
@@ -6897,8 +6897,8 @@
   "year": 2026,
   "author": "K/DA",
   "aliases": [
-    "KDA - GIRLS",
-    "KDA GIRLS"
+   "KDA - GIRLS",
+   "KDA GIRLS"
   ],
   "url": "https://www.youtube.com/watch?v=xl307wZk41E",
   "start": 8
@@ -6933,8 +6933,8 @@
   "year": 2022,
   "author": "Lil Nas X",
   "aliases": [
-    "Lil Nas X - STAR WALKIN",
-    "Lil Nas X STAR WALKIN"
+   "Lil Nas X - STAR WALKIN",
+   "Lil Nas X STAR WALKIN"
   ],
   "url": "https://www.youtube.com/watch?v=HYsz1hP0BFo",
   "start": 15
@@ -6947,9 +6947,9 @@
   "year": 2018,
   "author": "Cepheid",
   "aliases": [
-    "Cepheid - Goddess",
-    "Cepheid Goddess",
-    "Cepheid Déesse"
+   "Cepheid - Goddess",
+   "Cepheid Goddess",
+   "Cepheid Déesse"
   ],
   "url": "https://www.youtube.com/watch?v=HYsz1hP0BFo",
   "start": 6
@@ -6962,8 +6962,8 @@
   "year": 2019,
   "author": "Cepheid, Nonon & Sithu Aye",
   "aliases": [
-    "Cepheid - Gaia",
-    "Cepheid Gaia"
+   "Cepheid - Gaia",
+   "Cepheid Gaia"
   ],
   "url": "https://www.youtube.com/watch?v=SZvrKO763Mc",
   "start": 5
@@ -6976,8 +6976,8 @@
   "year": 2021,
   "author": "Cepheid & Un3h",
   "aliases": [
-    "Cepheid - Messenger in Flames",
-    "Cepheid Messenger in Flames"
+   "Cepheid - Messenger in Flames",
+   "Cepheid Messenger in Flames"
   ],
   "url": "https://www.youtube.com/watch?v=wm6vU23R2Qo",
   "start": 2
@@ -6990,9 +6990,2131 @@
   "year": 2018,
   "author": "Cepheid",
   "aliases": [
-    "Cepheid Sakura Desire"
+   "Cepheid Sakura Desire"
   ],
   "url": "https://www.youtube.com/watch?v=bEce_Dp6qJU",
   "start": 0
+ },
+ {
+  "id": "mus-185",
+  "name": "Freezing Moon",
+  "category": "musiques",
+  "type": "blackmetal",
+  "year": 1994,
+  "author": "Mayhem",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-186",
+  "name": "Mother North",
+  "category": "musiques",
+  "type": "blackmetal",
+  "year": 1996,
+  "author": "Satyricon",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-187",
+  "name": "I Am the Black Wizards",
+  "category": "musiques",
+  "type": "blackmetal",
+  "year": 1994,
+  "author": "Emperor",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-188",
+  "name": "Sons of Northern Darkness",
+  "category": "musiques",
+  "type": "blackmetal",
+  "year": 2002,
+  "author": "Immortal",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-189",
+  "name": "Transilvanian Hunger",
+  "category": "musiques",
+  "type": "blackmetal",
+  "year": 1994,
+  "author": "Darkthrone",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-190",
+  "name": "Cruelty Brought Thee Orchids",
+  "category": "musiques",
+  "type": "blackmetal",
+  "year": 1998,
+  "author": "Cradle of Filth",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-191",
+  "name": "Blood Fire Death",
+  "category": "musiques",
+  "type": "blackmetal",
+  "year": 1988,
+  "author": "Bathory",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-192",
+  "name": "Sworn to the Dark",
+  "category": "musiques",
+  "type": "blackmetal",
+  "year": 2007,
+  "author": "Watain",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-193",
+  "name": "Progenies of the Great Apocalypse",
+  "category": "musiques",
+  "type": "blackmetal",
+  "year": 1997,
+  "author": "Dimmu Borgir",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-194",
+  "name": "Panzer Division Marduk",
+  "category": "musiques",
+  "type": "blackmetal",
+  "year": 1999,
+  "author": "Marduk",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-195",
+  "name": "Carving a Giant",
+  "category": "musiques",
+  "type": "blackmetal",
+  "year": 1996,
+  "author": "Gorgoroth",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-196",
+  "name": "The Secrets of the Black Arts",
+  "category": "musiques",
+  "type": "blackmetal",
+  "year": 1996,
+  "author": "Dark Funeral",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-197",
+  "name": "Creep",
+  "category": "musiques",
+  "type": "alternatif",
+  "year": 1992,
+  "author": "Radiohead",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-198",
+  "name": "Karma Police",
+  "category": "musiques",
+  "type": "alternatif",
+  "year": 1997,
+  "author": "Radiohead",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-199",
+  "name": "Losing My Religion",
+  "category": "musiques",
+  "type": "alternatif",
+  "year": 1991,
+  "author": "R.E.M.",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-200",
+  "name": "Wonderwall",
+  "category": "musiques",
+  "type": "alternatif",
+  "year": 1995,
+  "author": "Oasis",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-201",
+  "name": "Pumped Up Kicks",
+  "category": "musiques",
+  "type": "alternatif",
+  "year": 2010,
+  "author": "Foster the People",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-202",
+  "name": "Take Me Out",
+  "category": "musiques",
+  "type": "alternatif",
+  "year": 2004,
+  "author": "Franz Ferdinand",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-203",
+  "name": "Do I Wanna Know?",
+  "category": "musiques",
+  "type": "alternatif",
+  "year": 2013,
+  "author": "Arctic Monkeys",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-204",
+  "name": "Zombie",
+  "category": "musiques",
+  "type": "alternatif",
+  "year": 1994,
+  "author": "The Cranberries",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-205",
+  "name": "Everlong",
+  "category": "musiques",
+  "type": "alternatif",
+  "year": 1997,
+  "author": "Foo Fighters",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-206",
+  "name": "Bitter Sweet Symphony",
+  "category": "musiques",
+  "type": "alternatif",
+  "year": 1997,
+  "author": "The Verve",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-207",
+  "name": "Under the Bridge",
+  "category": "musiques",
+  "type": "alternatif",
+  "year": 1992,
+  "author": "Red Hot Chili Peppers",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-208",
+  "name": "Heart-Shaped Box",
+  "category": "musiques",
+  "type": "alternatif",
+  "year": 1993,
+  "author": "Nirvana",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-209",
+  "name": "Three Little Birds",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1977,
+  "author": "Bob Marley",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-210",
+  "name": "No Woman, No Cry",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1974,
+  "author": "Bob Marley",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-211",
+  "name": "Could You Be Loved",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1980,
+  "author": "Bob Marley",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-212",
+  "name": "Is This Love",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1978,
+  "author": "Bob Marley",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-213",
+  "name": "Buffalo Soldier",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1983,
+  "author": "Bob Marley",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-214",
+  "name": "Legalize It",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1976,
+  "author": "Peter Tosh",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-215",
+  "name": "Many Rivers to Cross",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1969,
+  "author": "Jimmy Cliff",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-216",
+  "name": "Red Red Wine",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1983,
+  "author": "UB40",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-217",
+  "name": "Boombastic",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1995,
+  "author": "Shaggy",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-218",
+  "name": "Pressure Drop",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1970,
+  "author": "Toots and the Maytals",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-219",
+  "name": "L'hymne de nos campagnes",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1998,
+  "author": "Tryo",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-220",
+  "name": "Jerusalem",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1986,
+  "author": "Alpha Blondy",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-221",
+  "name": "Bad Boys",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 1987,
+  "author": "Inner Circle",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-222",
+  "name": "Gimme the Light",
+  "category": "musiques",
+  "type": "reggae",
+  "year": 2002,
+  "author": "Sean Paul",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-223",
+  "name": "Crazy in Love",
+  "category": "musiques",
+  "type": "rnb",
+  "year": 2003,
+  "author": "Beyoncé",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-224",
+  "name": "Yeah!",
+  "category": "musiques",
+  "type": "rnb",
+  "year": 2004,
+  "author": "Usher",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-225",
+  "name": "Fallin'",
+  "category": "musiques",
+  "type": "rnb",
+  "year": 2001,
+  "author": "Alicia Keys",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-226",
+  "name": "Umbrella",
+  "category": "musiques",
+  "type": "rnb",
+  "year": 2007,
+  "author": "Rihanna",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-227",
+  "name": "Say My Name",
+  "category": "musiques",
+  "type": "rnb",
+  "year": 1999,
+  "author": "Destiny's Child",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-228",
+  "name": "Try Again",
+  "category": "musiques",
+  "type": "rnb",
+  "year": 2000,
+  "author": "Aaliyah",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-229",
+  "name": "Family Affair",
+  "category": "musiques",
+  "type": "rnb",
+  "year": 2001,
+  "author": "Mary J. Blige",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-230",
+  "name": "No Scrubs",
+  "category": "musiques",
+  "type": "rnb",
+  "year": 1999,
+  "author": "TLC",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-231",
+  "name": "The Boy Is Mine",
+  "category": "musiques",
+  "type": "rnb",
+  "year": 1998,
+  "author": "Brandy & Monica",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-232",
+  "name": "So Sick",
+  "category": "musiques",
+  "type": "rnb",
+  "year": 2006,
+  "author": "Ne-Yo",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-233",
+  "name": "Forever",
+  "category": "musiques",
+  "type": "rnb",
+  "year": 2008,
+  "author": "Chris Brown",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-234",
+  "name": "Parce qu'on vient de loin",
+  "category": "musiques",
+  "type": "rnb",
+  "year": 2002,
+  "author": "Corneille",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-235",
+  "name": "Blind Faith",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 2011,
+  "author": "Chase & Status",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-236",
+  "name": "Rock It",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 2009,
+  "author": "Sub Focus",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-237",
+  "name": "Tarantula",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 2008,
+  "author": "Pendulum",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-238",
+  "name": "Slam",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 2005,
+  "author": "Pendulum",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-239",
+  "name": "Propane Nightmares",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 2008,
+  "author": "Pendulum",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-240",
+  "name": "Hold Your Colour",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 2005,
+  "author": "Pendulum",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-241",
+  "name": "Afterglow",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 2013,
+  "author": "Wilkinson",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-242",
+  "name": "Shake Ur Body",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 2002,
+  "author": "Shy FX & T-Power",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-243",
+  "name": "Inner City Life",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 1994,
+  "author": "Goldie",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-244",
+  "name": "Horizons",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 1995,
+  "author": "LTJ Bukem",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-245",
+  "name": "Brown Paper Bag",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 1997,
+  "author": "Roni Size",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-246",
+  "name": "Feel the Love",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 2011,
+  "author": "Rudimental",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-247",
+  "name": "Heartbeat Loud",
+  "category": "musiques",
+  "type": "dnb",
+  "year": 2014,
+  "author": "Andy C",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-248",
+  "name": "Hajnal",
+  "category": "musiques",
+  "type": "breakcore",
+  "year": 2005,
+  "author": "Venetian Snares",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-249",
+  "name": "Szerencsétlen",
+  "category": "musiques",
+  "type": "breakcore",
+  "year": 2005,
+  "author": "Venetian Snares",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-250",
+  "name": "Szamár Madár",
+  "category": "musiques",
+  "type": "breakcore",
+  "year": 2005,
+  "author": "Venetian Snares",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-251",
+  "name": "Come to Daddy",
+  "category": "musiques",
+  "type": "breakcore",
+  "year": 1997,
+  "author": "Aphex Twin",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-252",
+  "name": "Funny Little Man",
+  "category": "musiques",
+  "type": "breakcore",
+  "year": 1997,
+  "author": "Aphex Twin",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-253",
+  "name": "Mr. Kill Myself",
+  "category": "musiques",
+  "type": "breakcore",
+  "author": "Sewerslvt",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-254",
+  "name": "Ghost",
+  "category": "musiques",
+  "type": "breakcore",
+  "author": "Machine Girl",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-255",
+  "name": "Blood Magic",
+  "category": "musiques",
+  "type": "breakcore",
+  "author": "Machine Girl",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-256",
+  "name": "Break Yourself (You Can't Defeat Me)",
+  "category": "musiques",
+  "type": "breakcore",
+  "year": 2022,
+  "author": "Machine Girl",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-257",
+  "name": "Very Noise",
+  "category": "musiques",
+  "type": "breakcore",
+  "year": 2017,
+  "author": "Igorrr",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-258",
+  "name": "I'm Going to Rave Your Ass Up Like an Accident",
+  "category": "musiques",
+  "type": "breakcore",
+  "author": "Cardopusher",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-259",
+  "name": "Gucci Gucci Louis Louis Fendi Fendi Prada",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2017,
+  "author": "DJ Yung Vamp",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-260",
+  "name": "Hopped Up",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2016,
+  "author": "DJ Yung Vamp",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-261",
+  "name": "I'm So High I'm Trappin in Spanish",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2016,
+  "author": "DJ Yung Vamp",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-262",
+  "name": "Blessing",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2017,
+  "author": "DJ Yung Vamp",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-263",
+  "name": "Bloody Smoothie",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2018,
+  "author": "DJ Yung Vamp",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-264",
+  "name": "Been Schemin",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2018,
+  "author": "Soudiere",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-265",
+  "name": "Pardon Me",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2017,
+  "author": "Soudiere",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-266",
+  "name": "Leanin Like a Fool",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2022,
+  "author": "DJ Smokey & Soudiere",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-267",
+  "name": "Land of da Phonk",
+  "category": "musiques",
+  "type": "phonk",
+  "author": "DJ Smokey & Soudiere",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-268",
+  "name": "Payroll",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2016,
+  "author": "Backwhen & Gravy Watts",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-269",
+  "name": "Eyez Closed",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2023,
+  "author": "Soudiere & Aseri",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-270",
+  "name": "Blackin Out",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2023,
+  "author": "Soudiere & DJ Smokey",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-271",
+  "name": "Sub Zero",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2021,
+  "author": "Purple Posse",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-272",
+  "name": "Nightmare on Posse Street",
+  "category": "musiques",
+  "type": "phonk",
+  "year": 2023,
+  "author": "Purple Posse",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-273",
+  "name": "Metamorphosis",
+  "category": "musiques",
+  "type": "neophonk",
+  "year": 2021,
+  "author": "INTERWORLD",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-274",
+  "name": "Memory",
+  "category": "musiques",
+  "type": "neophonk",
+  "author": "INTERWORLD",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-275",
+  "name": "Neo's Phonk",
+  "category": "musiques",
+  "type": "neophonk",
+  "author": "Neo",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-276",
+  "name": "Murder in My Mind",
+  "category": "musiques",
+  "type": "neophonk",
+  "year": 2022,
+  "author": "Kordhell",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-277",
+  "name": "Close Eyes",
+  "category": "musiques",
+  "type": "neophonk",
+  "year": 2021,
+  "author": "DVRST",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-278",
+  "name": "Dream Space",
+  "category": "musiques",
+  "type": "neophonk",
+  "author": "DVRST",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-279",
+  "name": "Sahara",
+  "category": "musiques",
+  "type": "neophonk",
+  "year": 2021,
+  "author": "Hensonn",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-280",
+  "name": "Resurrection",
+  "category": "musiques",
+  "type": "neophonk",
+  "author": "CRYSTXLMXNE",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-281",
+  "name": "I See You",
+  "category": "musiques",
+  "type": "neophonk",
+  "author": "SHADOW",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-282",
+  "name": "So Tired",
+  "category": "musiques",
+  "type": "neophonk",
+  "author": "JOXD",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-283",
+  "name": "Les Sardines",
+  "category": "musiques",
+  "type": "beauf",
+  "author": "Patrick Sébastien",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-284",
+  "name": "Le Petit Bonhomme en mousse",
+  "category": "musiques",
+  "type": "beauf",
+  "author": "Patrick Sébastien",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-285",
+  "name": "La Fiesta",
+  "category": "musiques",
+  "type": "beauf",
+  "author": "Patrick Sébastien",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-286",
+  "name": "Tourner les serviettes",
+  "category": "musiques",
+  "type": "beauf",
+  "author": "Patrick Sébastien",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-287",
+  "name": "Ça va bouger",
+  "category": "musiques",
+  "type": "beauf",
+  "author": "Patrick Sébastien",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-288",
+  "name": "On est des dingues",
+  "category": "musiques",
+  "type": "beauf",
+  "author": "Patrick Sébastien",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-289",
+  "name": "Pourvu que ça dure",
+  "category": "musiques",
+  "type": "beauf",
+  "author": "Patrick Sébastien",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-290",
+  "name": "Toc toc",
+  "category": "musiques",
+  "type": "beauf",
+  "year": 2015,
+  "author": "Patrick Sébastien",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-291",
+  "name": "Fruit de la passion",
+  "category": "musiques",
+  "type": "beauf",
+  "year": 1994,
+  "author": "Francky Vincent",
+  "aliases": [
+   "Franky Vincent Fruit de la passion"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-292",
+  "name": "Alice ça glisse",
+  "category": "musiques",
+  "type": "beauf",
+  "year": 1991,
+  "author": "Francky Vincent",
+  "aliases": [
+   "Franky Vincent Alice ça glisse"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-293",
+  "name": "Tu veux mon zizi",
+  "category": "musiques",
+  "type": "beauf",
+  "year": 2009,
+  "author": "Francky Vincent",
+  "aliases": [
+   "Franky Vincent Tu veux mon zizi"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-294",
+  "name": "Moi j'aime scier",
+  "category": "musiques",
+  "type": "beauf",
+  "year": 2010,
+  "author": "Francky Vincent",
+  "aliases": [
+   "Franky Vincent Moi j'aime scier"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-295",
+  "name": "Éteins la lumière",
+  "category": "musiques",
+  "type": "beauf",
+  "year": 2021,
+  "author": "Francky Vincent",
+  "aliases": [
+   "Franky Vincent Éteins la lumière"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-296",
+  "name": "Te fais pas de bile",
+  "category": "musiques",
+  "type": "beauf",
+  "author": "Francky Vincent",
+  "aliases": [
+   "Franky Vincent Te fais pas de bile"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-297",
+  "name": "Téléphonez-moi",
+  "category": "musiques",
+  "type": "beauf",
+  "author": "Francky Vincent",
+  "aliases": [
+   "Franky Vincent Téléphonez-moi"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-298",
+  "name": "Ça fait rire les oiseaux",
+  "category": "musiques",
+  "type": "beauf",
+  "author": "La Compagnie Créole",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-299",
+  "name": "Chante",
+  "category": "musiques",
+  "type": "beauf",
+  "author": "Les Forbans",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-300",
+  "name": "Martin Eden",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-301",
+  "name": "Mon âme",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-302",
+  "name": "Le Horla",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-303",
+  "name": "Nique les clones Pt. II",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-304",
+  "name": "Rêve d'avoir des rêves",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-305",
+  "name": "Tempête",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-306",
+  "name": "Égérie",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-307",
+  "name": "Reuf",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-308",
+  "name": "La Moue des morts",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-309",
+  "name": "Laisse aller",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-310",
+  "name": "On verra",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-311",
+  "name": "Ma dope",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-312",
+  "name": "Jeux d'ombres",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-313",
+  "name": "Elle en avait envie",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-314",
+  "name": "Princesse",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-315",
+  "name": "Risibles amours",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-316",
+  "name": "Point d'interrogation",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-317",
+  "name": "Être humain",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2015,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-318",
+  "name": "7:77 am",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-319",
+  "name": "Plume",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-320",
+  "name": "La Ballade du Frémont",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-321",
+  "name": "Question d'honneur",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-322",
+  "name": "Deux-Trois",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-323",
+  "name": "Les Bruits de ma ville",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-324",
+  "name": "Pars avec moi",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-325",
+  "name": "Mal aimé",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-326",
+  "name": "Humanoïde",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-327",
+  "name": "Mauvaise graine",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-328",
+  "name": "Squa",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-329",
+  "name": "Réalité augmentée",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-330",
+  "name": "Avant tu riais",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-331",
+  "name": "Esquimaux",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-332",
+  "name": "O.D",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-333",
+  "name": "Vinyle",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-334",
+  "name": "Saturne",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-335",
+  "name": "Galatée",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-336",
+  "name": "Le Regard des gens",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-337",
+  "name": "Programmé",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-338",
+  "name": "Besoin de sens",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-339",
+  "name": "Nekketsu",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2016,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-340",
+  "name": "Les Étoiles vagabondes",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-341",
+  "name": "Alunissons",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-342",
+  "name": "Cheum",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-343",
+  "name": "Takotsubo",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-344",
+  "name": "Menteur menteur",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-345",
+  "name": "Ciel noir",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-346",
+  "name": "De mon mieux",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-347",
+  "name": "Le Bruit qui court",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-348",
+  "name": "Elle pleut",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-349",
+  "name": "Dans l'univers",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-350",
+  "name": "Premier pas",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-351",
+  "name": "Tricheur",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-352",
+  "name": "Voyage léger",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-353",
+  "name": "Compte les hommes",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-354",
+  "name": "Koala mouillé",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-355",
+  "name": "Ολά Καλά",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [
+   "Ola Kala"
+  ],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-356",
+  "name": "Pixels",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-357",
+  "name": "1er rôle",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-358",
+  "name": "Natsukashii",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-359",
+  "name": "Écrire",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-360",
+  "name": "L'Air du temps",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-361",
+  "name": "Dernier soupir",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-362",
+  "name": "Oui et non",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-363",
+  "name": "Jeux vidéo et débats",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-364",
+  "name": "Ken Kaneki",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-365",
+  "name": "Cdglaxjfkhndath",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-366",
+  "name": "Rouge à lèvres",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-367",
+  "name": "Sous les nuages",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-368",
+  "name": "Énergie sombre",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-369",
+  "name": "De mes cendres",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-370",
+  "name": "Nouvel homme",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-371",
+  "name": "Chanson d'amour",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-372",
+  "name": "À la base",
+  "category": "musiques",
+  "type": "rapfr",
+  "year": 2019,
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-373",
+  "name": "Malevil",
+  "category": "musiques",
+  "type": "rapfr",
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-374",
+  "name": "Life",
+  "category": "musiques",
+  "type": "rapfr",
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-375",
+  "name": "À force de vivre mal",
+  "category": "musiques",
+  "type": "rapfr",
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-376",
+  "name": "Jusqu'au bout (Creed)",
+  "category": "musiques",
+  "type": "rapfr",
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-377",
+  "name": "Time B.O.M.B.",
+  "category": "musiques",
+  "type": "rapfr",
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
+ },
+ {
+  "id": "mus-378",
+  "name": "Dans ta ressoi",
+  "category": "musiques",
+  "type": "rapfr",
+  "author": "Nekfeu",
+  "aliases": [],
+  "url": "",
+  "todo": true
  }
 ]

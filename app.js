@@ -22,7 +22,7 @@ const STD = [['theme','Thème principal'],['ost','Bande son (OST)'],['extrait','
 const PROD_F = [['disney','Disney'],['pixar','Pixar'],['dreamworks','DreamWorks'],['illumination','Illumination'],['ghibli','Studio Ghibli']];
 const PROD_S = [['disney','Disney'],['pixar','Pixar'],['dreamworks','DreamWorks']];
 const CATS = [
-  {id:'musiques',label:'Musiques',icon:'🎵',subs:[['rapfr','Rap FR'],['rapus','Rap US'],['classique','Classique'],['rock','Rock'],['metal','Metal'],['punk','Punk'],['electro','Électronique'],['techno','Techno'],['house','House'],['pop','Pop'],['kpop','K-Pop'],['jpop','J-Pop'],['musique','Autres genres']]},
+  {id:'musiques',label:'Musiques',icon:'🎵',subs:[['rapfr','Rap FR'],['rapus','Rap US'],['classique','Classique'],['rock','Rock'],['metal','Metal'],['blackmetal','Black Metal'],['punk','Punk'],['alternatif','Alternatif'],['electro','Électronique'],['techno','Techno'],['house','House'],['dnb','Drum and Bass'],['breakcore','Breakcore'],['phonk','Phonk'],['neophonk','Neo-Phonk'],['pop','Pop'],['kpop','K-Pop'],['jpop','J-Pop'],['rnb','RnB'],['reggae','Reggae'],['beauf','Beauf'],['musique','Autres genres']]},
   {id:'films',label:'Films',icon:'🎬',subs:STD,studios:PROD_F},
   {id:'series',label:'Séries',icon:'📺',subs:[...STD,['cartoon','Dessins animés']],studios:PROD_S},
   {id:'animes',label:'Animes',icon:'🌸',subs:[['opening','Opening'],['ending','Ending'],['ost','Bande son (OST)'],['extrait','Extrait']]},
@@ -130,6 +130,13 @@ const voiceNote = () => specialNote('_voice', VOICES_FILE, '🎙️');
 const chip = (on, act, v, label, cls='') => `<button class="chip ${on?'on':''} ${cls}" data-act="${act}" data-v="${esc(v)}">${label}</button>`;
 const rng = (k,label,min,max,unit) => `<label class="block"><div class="flex justify-between text-sm mb-2"><span>${label}</span><b data-out="${k}">${S[k]} ${unit}</b></div><input type="range" class="rng" min="${min}" max="${max}" value="${S[k]}" data-k="${k}" data-u="${unit}"></label>`;
 
+let genresOpen = false;
+function subsHTML(c) {
+  const chips = c.subs.map(x => chip(S.categories.includes(c.id+'.'+x[0]),'sub',c.id+'.'+x[0],x[1])).join('');
+  if (c.id !== 'musiques') return `<div class="flex flex-wrap gap-2">${chips}</div>`;
+  const on = c.subs.filter(x => S.categories.includes(c.id+'.'+x[0])).length;
+  return `<div class="flex flex-wrap items-center gap-3 mb-2 text-sm text-slate-400"><span>${on} genre${on > 1 ? 's' : ''} sur ${c.subs.length}</span><button class="btn !py-1 !px-3" data-act="genres-toggle" aria-controls="genres">${genresOpen ? 'Réduire ▴' : 'Afficher tous les genres ▾'}</button></div><div id="genres" class="genre-fold ${genresOpen ? 'open' : ''}"><div><div class="flex flex-wrap gap-2 pb-1">${chips}</div></div></div>`;
+}
 function renderHome() {
   const y = scrollY;
   const cats = CATS.map(c => {
@@ -138,7 +145,7 @@ function renderHome() {
     const extra = c.id==='animes' && S.categories.includes('animes.extrait')
       ? `<div class="flex gap-2 mt-2 items-center text-sm text-slate-400">Extraits :${[['both','VF et VOSTFR'],['vf','VF'],['vostfr','VOSTFR']].map(l => chip(S.animeLang===l[0],'alang',l[0],l[1])).join('')}</div>` : '';
     return `<div class="card"><button class="chip ${cnt===keys.length?'on':cnt?'half':''} mb-3" data-act="cat" data-v="${c.id}">${c.icon} ${c.label}</button>
-      <div class="flex flex-wrap gap-2">${c.subs ? c.subs.map(s => chip(S.categories.includes(c.id+'.'+s[0]),'sub',c.id+'.'+s[0],s[1])).join('') : '<span class="text-sm text-slate-500">Titres musicaux</span>'}</div>${c.studios ? `<p class="text-xs text-slate-500 mt-3 mb-1">Productions</p><div class="flex flex-wrap gap-2">${c.studios.map(x => chip(S.categories.includes(c.id+'.@'+x[0]),'sub',c.id+'.@'+x[0],x[1])).join('')}</div>` : ''}${extra}</div>`;
+      ${subsHTML(c)}${c.studios ? `<p class="text-xs text-slate-500 mt-3 mb-1">Productions</p><div class="flex flex-wrap gap-2">${c.studios.map(x => chip(S.categories.includes(c.id+'.@'+x[0]),'sub',c.id+'.@'+x[0],x[1])).join('')}</div>` : ''}${extra}</div>`;
   }).join('');
   const players = `<div class="flex flex-wrap gap-2">${Array.from({length:9},(_,i)=>chip(S.players===i,'players',i,i===0?'Sans joueur':i)).join('')}</div>` +
     (S.players ? `<div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-4">${Array.from({length:S.players},(_,i)=>`<input class="inp" data-name="${i}" maxlength="16" value="${esc(S.names[i])}">`).join('')}</div>` : '<p class="text-sm text-slate-500 mt-3">Un seul joueur, il suffit de taper la réponse.</p>');
@@ -155,7 +162,7 @@ function renderHome() {
    <section><h2 class="text-xl font-semibold mb-3">Catégories</h2><div class="grid md:grid-cols-2 gap-4">${cats}</div></section>
    <section class="card"><h2>Joueurs</h2>${players}</section>
    <section class="card"><h2>Gameplays supplémentaires</h2><div class="grid md:grid-cols-2 gap-x-4 gap-y-3">${gps}</div>${gpx}</section>
-   <section class="card"><h2>Temps et manches</h2><div class="grid md:grid-cols-3 gap-6">${rng('guessTime','Temps pour deviner',10,90,'s')}${rng('revealTime','Temps de la réponse',3,20,'s')}${rng('rounds','Nombre de manches',3,100,'')}</div></section>
+   <section class="card"><h2>Temps et manches</h2><div class="grid md:grid-cols-3 gap-6">${rng('guessTime','Temps pour deviner',10,90,'s')}${rng('revealTime','Temps de la réponse',3,20,'s')}${rng('rounds','Nombre de manches',3,50,'')}</div></section>
    <section class="card"><h2>Années de sortie : <span id="yl" class="text-pink-400">${S.years[0]} – ${S.years[1]}</span></h2>
     <div class="tl"><div class="tl-rail"></div><div class="tl-fill" id="tlf"></div>
      <input type="range" id="y0" min="${YMIN}" max="${YMAX}" value="${S.years[0]}"><input type="range" id="y1" min="${YMIN}" max="${YMAX}" value="${S.years[1]}">${ticks}</div></section>
@@ -174,6 +181,7 @@ function updCount() { const c = $('#cnt'); if (!c) return; const p = pool(); c.i
 $('#home').addEventListener('click', e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
   const a = b.dataset.act, v = b.dataset.v;
+  if (a === 'genres-toggle') { genresOpen = !genresOpen; $('#genres').classList.toggle('open', genresOpen); b.textContent = genresOpen ? 'Réduire ▴' : 'Afficher tous les genres ▾'; return; }
   if (a === 'cat') { const c = CATS.find(c => c.id===v), keys = catKeys(c); set('categories', keys.every(k => S.categories.includes(k)) ? S.categories.filter(k => !keys.includes(k)) : [...new Set([...S.categories, ...keys])]); }
   else if (a === 'sub') set('categories', tog(S.categories, v));
   else if (a === 'players') set('players', +v);
