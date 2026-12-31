@@ -458,7 +458,9 @@
   "url": "https://www.youtube.com/watch?v=L_jWHffIx5E",
   "start": 20,
   "aliases": [
-   "Smash Mouth All Star"
+   "Smash Mouth All Star",
+   "Shrek 1",
+   "Shrek"
   ]
  },
  {
@@ -483,15 +485,28 @@
  },
  {
   "id": "meme-007",
-  "name": "Charlie Bit My Finger",
+  "name": "Red Sun in the Sky",
   "category": "memes",
   "type": "en",
-  "year": 2007,
-  "author": "Internet",
-  "url": "https://www.youtube.com/watch?v=_OBlgSz8sSM",
-  "start": 0,
+  "year": 1974,
+  "author": "Song Yang & Xu Wenjing",
+  "url": "https://www.youtube.com/watch?v=OjNpRbNdR7E",
+  "start": 232,
   "aliases": [
-   "Charlie bit me"
+   "China propaganda",
+   "Social Credits",
+   "Social Credits +15",
+   "+15 Social Credits",
+   "Mao Zedong music",
+   "Mao Zedong propaganda",
+   "Propagande chinoise",
+   "Crédits sociaux",
+   "Musique Mao Zedong",
+   "Musique révolutionnaire chinoise",
+   "Chant révolutionnaire chinoise",
+   "Chinese revolutionnary music",
+   "Chinese revolutionnary song",
+   "Mao Zedong theme"
   ]
  },
  {
@@ -505,7 +520,8 @@
   "start": 0,
   "aliases": [
    "Trololo Song",
-   "Mr. Trololo"
+   "Mr. Trololo",
+   "Troll face theme"
   ]
  },
  {
@@ -518,7 +534,8 @@
   "url": "https://www.youtube.com/watch?v=KmtzQCSh6xk",
   "start": 0,
   "aliases": [
-   "Dragostea din tei"
+   "Dragostea din tei",
+   "Numa Numa Wei"
   ]
  },
  {
@@ -594,7 +611,9 @@
   "url": "https://www.youtube.com/watch?v=omzY2RLc4K0",
   "start": 0,
   "aliases": [
-   "Raphaël Glucksmann"
+   "Raphaël Glucksmann",
+   "Glucksmann",
+   "Glucide"
   ]
  },
  {
@@ -917,6 +936,468 @@
   "author": "Boney M.",
   "url": "https://www.youtube.com/watch?v=fPO76Jlnz6c",
   "start": 20
+ },
+ {
+  "id": "meme-024",
+  "name": "Infinite Dragon Dream",
+  "category": "memes",
+  "type": "en",
+  "year": 2015,
+  "author": "Lacheque",
+  "url": "https://www.youtube.com/watch?v=eLYhnBaWOzc",
+  "start": 0,
+  "aliases": [
+   "Dragon Fruit Salad"
+  ]
+ },
+ {
+  "id": "meme-025",
+  "name": "My Deer Friend Nokotan",
+  "category": "memes",
+  "type": "en",
+  "year": 2024,
+  "author": "Megumi Han",
+  "url": "https://www.youtube.com/watch?v=dCEMSaho0io",
+  "start": 0,
+  "aliases": [
+   "Shikanoko Nokonoko Koshitantan"
+  ]
+ },
+ {
+  "id": "meme-026",
+  "name": "Fast and Furious mais avec des voitures électriques",
+  "category": "memes",
+  "type": "en",
+  "year": 2023,
+  "author": "unCANCELLEDtv",
+  "url": "https://www.youtube.com/watch?v=es9ZLnAcUDY",
+  "start": 0,
+  "aliases": [
+   "Fast & Furious But With Electric Cars"
+  ]
+ },
+ {
+  "id": "meme-027",
+  "name": "JESSICA! DID YOU SLEEP WITH YOUR GODDAMN TEACHER?",
+  "category": "memes",
+  "type": "en",
+  "year": 2019,
+  "author": "Ronnie Miller & Katrina",
+  "url": "https://www.youtube.com/watch?v=qwq0txICe04",
+  "start": 0,
+  "aliases": [
+   "Jessica",
+   "Jessica teacher meme",
+   "Jessica teacher"
+  ]
+ },
+ {
+  "id": "meme-028",
+  "name": "Livin' in the Sunlight, Lovin' in the Moon Light",
+  "category": "memes",
+  "type": "en",
+  "year": 1968,
+  "author": "Tiny Tim",
+  "url": "https://www.youtube.com/watch?v=xBTa7Xopu9Q",
+  "start": 33,
+  "aliases": [
+   "Livin' in the Sunlight",
+   "Lovin' in the Moon Light",
+   "SpongeBob SquarePants",
+   "SpongeBob",
+   "Bob l'éponge"
+  ]
+ },
+ {
+  "id": "meme-029",
+  "name": "Tu touches à ma sensibilité",
+  "category": "memes",
+  "type": "en",
+  "year": 1968,
+  "author": "Internet",
+  "url": "https://www.youtube.com/watch?v=vnjy-35Lxjg",
+  "start": 3,
+  "aliases": [
+   "Tu n'es pas du tout qualifié pour parler de mon front",
+   "Méfie toi ! Méfie toi !"
+  ]
+ },
+ {
+  "id": "meme-030",
+  "name": "The Slumbernana Song",
+  "category": "memes",
+  "type": "en",
+  "year": 2024,
+  "author": "Hanpu Cui & Dorah Fine",
+  "oeuvre": "Honkai: Star Rail",
+  "url": "https://www.youtube.com/watch?v=vnjy-35Lxjg",
+  "start": 0,
+  "aliases": [
+   "Slumbernana Song",
+   "Méfie toi ! Méfie toi !"
+  ]
+ },
+ {
+  "id": "meme-031",
+  "name": "Spider-Man 2: The Game Pizza Theme",
+  "category": "memes",
+  "type": "en",
+  "year": 2014,
+  "author": "Samuel Laflamme",
+  "url": "https://www.youtube.com/watch?v=czTksCF6X8Y",
+  "start": 3,
+  "aliases": [
+   "Pizza meme",
+   "Mème italie",
+   "Italia meme"
+  ]
+ },
+ {
+  "id": "meme-032",
+  "name": "Les Sims - Breakdancing Cat",
+  "category": "memes",
+  "type": "en",
+  "year": 2024,
+  "author": "Intense",
+  "url": "https://www.youtube.com/watch?v=d2JaGd32_Uw",
+  "start": 0,
+  "aliases": [
+   "Sims Cat Breakdancing",
+   "Break Dancing Cat",
+   "Intense - Only You"
+  ]
+ },
+ {
+  "id": "meme-033",
+  "name": "Les joueurs de Create sur Minecraft",
+  "category": "memes",
+  "type": "en",
+  "year": 2026,
+  "author": "TuxeBro",
+  "url": "https://www.youtube.com/watch?v=JEofrIzIVHY",
+  "start": 0,
+  "aliases": [
+   "Sims Cat Breakdancing",
+   "Break Dancing Cat",
+   "Intense - Only You"
+  ]
+ },
+ {
+  "id": "meme-034",
+  "name": "A Dança Do WhatsApp",
+  "category": "memes",
+  "type": "en",
+  "year": 2015,
+  "author": "Erre Som",
+  "url": "https://www.youtube.com/watch?v=17Ai_hB_bvM",
+  "start": 0,
+  "aliases": [
+   "Whatsapp Dance",
+   "Cat eating chips",
+   "chat qui mange des chips"
+  ]
+ },
+ {
+  "id": "meme-035",
+  "name": "Flash débat : la transidentité",
+  "category": "memes",
+  "type": "fr",
+  "year": 2017,
+  "author": "Groland",
+  "url": "https://www.youtube.com/watch?v=btaFN3RxXBo",
+  "start": 35,
+  "aliases": [
+   "Oh Ta gueule",
+   "Cat eating chips",
+   "chat qui mange des chips"
+  ]
+ },
+ {
+  "id": "meme-036",
+  "name": "Tu essayes de dormir mais Raphaël Glucksmann te parle de LFI",
+  "category": "memes",
+  "type": "politique",
+  "year": 2026,
+  "author": "Orteil Cosmique",
+  "url": "https://www.youtube.com/watch?v=g3SSEI7O6AI",
+  "start": 5,
+  "aliases": [
+   "Raphaël Glucksmann",
+   "Glucksmann",
+   "Glucide"
+  ]
+ },
+ {
+  "id": "meme-037",
+  "name": "I GOT A GUN!",
+  "category": "memes",
+  "type": "en",
+  "year": 2026,
+  "author": "CaseOh",
+  "url": "https://www.youtube.com/watch?v=P6nV41hOlgc",
+  "start": 0,
+  "aliases": [
+   "I GOT A GUN",
+   "RELOADIIIIIING",
+   "RELOADIIIIIING!"
+  ]
+ },
+ {
+  "id": "meme-038",
+  "name": "Le cri du lion",
+  "category": "memes",
+  "type": "fr",
+  "year": 2026,
+  "author": "Sylvain Pierre Durif",
+  "url": "https://www.youtube.com/watch?v=epAldeMbVkM",
+  "start": 34,
+  "aliases": [
+   "Le Christ cosmique",
+   "Le grand monarque",
+   "Sylvanus le grand monarque",
+   "Sylvanus"
+  ]
+ },
+ {
+  "id": "meme-039",
+  "name": "Sylvain Durif, Le Grand monarque, Le Christ cosmique",
+  "category": "memes",
+  "type": "fr",
+  "year": 2012,
+  "author": "Sylvain Pierre Durif",
+  "url": "https://www.youtube.com/watch?v=rFycMFHuZKQ",
+  "start": 49,
+  "aliases": [
+   "Le Christ cosmique",
+   "Le grand monarque",
+   "Sylvanus le grand monarque",
+   "Sylvanus"
+  ]
+ },
+ {
+  "id": "meme-040",
+  "name": "Mellstroy",
+  "category": "memes",
+  "type": "fr",
+  "year": 2024,
+  "author": "Internet",
+  "url": "https://www.youtube.com/watch?v=FPRHxDuXalg",
+  "start": 12,
+  "aliases": [
+   "business cyka",
+   "business souka"
+  ]
+ },
+ {
+  "id": "meme-041",
+  "name": "Comment faire un cheeseburger Mc Donald's",
+  "category": "memes",
+  "type": "en",
+  "year": 2022,
+  "author": "HowToBasic",
+  "url": "https://www.youtube.com/watch?v=SvOx7tA_Cv8",
+  "start": 106,
+  "aliases": [
+   "How To Make a McDonald's Cheeseburger",
+   "How To Make a Cheeseburger",
+   "Comment faire un Cheeseburger"
+  ]
+ },
+ {
+  "id": "meme-042",
+  "name": "Les blagues d'Oscar Clandot",
+  "category": "memes",
+  "type": "fr",
+  "year": 2016,
+  "author": "Oscar Clandot",
+  "url": "https://www.youtube.com/watch?v=S_b42hM2CG4",
+  "start": 12,
+  "aliases": [
+   "J'avoue, pendant la guerre"
+  ]
+ },
+ {
+  "id": "meme-043",
+  "name": "Comment manger des Oreo",
+  "category": "memes",
+  "type": "fr",
+  "year": 2013,
+  "author": "Dom Lapierre",
+  "url": "https://www.youtube.com/watch?v=3qaPUq1dMbM",
+  "start": 0,
+  "aliases": [
+   "Wassup avec les biscuits",
+   "oui t'aimes ça poulette"
+  ]
+ },
+ {
+  "id": "meme-044",
+  "name": "Minecraft lobotomy",
+  "category": "memes",
+  "type": "en",
+  "year": 2024,
+  "author": "Internet",
+  "url": "https://www.youtube.com/watch?v=UP0611rmMyQ",
+  "start": 0,
+  "aliases": [
+   "lobotomie Minecraft"
+  ]
+ },
+ {
+  "id": "meme-045",
+  "name": "Le Poisson Steve",
+  "category": "memes",
+  "type": "fr",
+  "year": 2025,
+  "author": "tomo",
+  "url": "https://www.youtube.com/watch?v=Zg6snq_oceg",
+  "start": 0,
+  "aliases": [
+   "poisson steve"
+  ]
+ },
+ {
+  "id": "meme-046",
+  "name": "I Play Pokemon Go Everyday",
+  "category": "memes",
+  "type": "en",
+  "year": 2020,
+  "author": "Mishovy silenosti (MISHA)",
+  "url": "https://www.youtube.com/watch?v=0Uvv41aB6UY",
+  "start": 0,
+  "aliases": [
+   "I Play Pokemon Go"
+  ]
+ },
+ {
+  "id": "meme-047",
+  "name": "To be Continued",
+  "category": "memes",
+  "type": "en",
+  "year": 2014,
+  "author": "Yes",
+  "url": "https://www.youtube.com/watch?v=cPCLFtxpadE",
+  "start": 28,
+  "aliases": [
+   "Yes - Roundabout",
+   "Jojo Partie 3 ending",
+   "JJBA 3 ending"
+  ]
+ },
+ {
+  "id": "meme-048",
+  "name": "Méfiez-vous",
+  "category": "memes",
+  "type": "fr",
+  "year": 2017,
+  "url": "https://www.youtube.com/watch?v=nByO1JYzkTg",
+  "start": 0,
+  "aliases": [
+   "Si un jour vous vous retrouvez face à un terroriste",
+   "Méfiez-vous c'est un conseil d'ami"
+  ]
+ },
+ {
+  "id": "meme-049",
+  "name": "Loituma - Ievan Polkka (Turkish Cover Remix)",
+  "category": "memes",
+  "type": "en",
+  "year": 2017,
+  "author": "Jhonny Boutros",
+  "url": "https://www.youtube.com/watch?v=TDLWYQuu8ss",
+  "start": 76,
+  "aliases": [
+   "Ievan Polkka turque",
+   "Ievan Polkka turkish",
+   "Loituma - Ievan Polkka turque",
+   "Loituma - Ievan Polkka turkish",
+   "Loituma Ievan Polkka turque",
+   "Loituma Ievan Polkka turkish"
+  ]
+ },
+ {
+  "id": "meme-050",
+  "name": "Da Coconut Nut",
+  "category": "memes",
+  "type": "en",
+  "year": 2004,
+  "author": "The San Miguel Master Chorale & Ryan Cayabyab",
+  "url": "https://www.youtube.com/watch?v=KXk-2z7heZ0",
+  "start": 76,
+  "aliases": [
+   "The Coconut Song",
+   "Coconut Song",
+   "Ko ko nut song",
+   "Ko ko nut ko ko nut"
+  ]
+ },
+ {
+  "id": "meme-051",
+  "name": "Bah oui connard t'es chez-moi",
+  "category": "memes",
+  "type": "fr",
+  "year": 2024,
+  "author": "Envoyé Spécial",
+  "url": "https://www.youtube.com/watch?v=KNIeg_moDu8",
+  "start": 48,
+  "aliases": [
+   "Le chevalier ambidextre"
+  ]
+ },
+ {
+  "id": "meme-052",
+  "name": "C'est moi qui les ait PLANTÉS ! PLANTÉS !!",
+  "category": "memes",
+  "type": "fr",
+  "year": 2012,
+  "author": "Christiane Roger",
+  "url": "https://www.youtube.com/watch?v=SAgUOZFmgIQ",
+  "start": 300,
+  "aliases": [
+   "planté planté",
+   "mamie vs ouvriers",
+   "mamie contre les ouvriers",
+   "mamie contre ouvriers",
+   "nardinamouk nardinebebek",
+   "Allez-y si vous avez quelque chose dans la culotte !"
+  ]
+ },
+ {
+  "id": "meme-053",
+  "name": "Allez-y si vous avez quelque chose dans la culotte !",
+  "category": "memes",
+  "type": "fr",
+  "year": 2012,
+  "author": "Christiane Roger",
+  "url": "https://www.youtube.com/watch?v=SAgUOZFmgIQ",
+  "start": 124,
+  "aliases": [
+   "C'est moi qui les ait PLANTÉS ! PLANTÉS !!",
+   "planté planté",
+   "mamie vs ouvriers",
+   "mamie contre les ouvriers",
+   "mamie contre ouvriers",
+   "nardinamouk nardinebebek"
+  ]
+ },
+ {
+  "id": "meme-054",
+  "name": "Je vais t'la recommander nardinamouk nardine bebek !",
+  "category": "memes",
+  "type": "fr",
+  "year": 2012,
+  "author": "Christiane Roger",
+  "url": "https://www.youtube.com/watch?v=SAgUOZFmgIQ",
+  "start": 148,
+  "aliases": [
+   "C'est moi qui les ait PLANTÉS ! PLANTÉS !!",
+   "planté planté",
+   "mamie vs ouvriers",
+   "mamie contre les ouvriers",
+   "mamie contre ouvriers",
+   "Allez-y si vous avez quelque chose dans la culotte !",
+   "nardinamouk nardinebebek"
+  ]
  },
  {
   "id": "serie-001",
@@ -2135,7 +2616,7 @@
   ],
   "oeuvre": "Sonic the Hedgehog",
   "url": "https://www.youtube.com/watch?v=NaAb1s0MCQQ",
-  "todo": true
+  "start": 0
  },
  {
   "id": "vgm-014",
@@ -2654,7 +3135,7 @@
   ],
   "studio": "pixar",
   "url": "https://www.youtube.com/watch?v=7G93QfoOAkk",
-  "todo": true
+  "start": 5
  },
  {
   "id": "film-041",
@@ -3401,6 +3882,124 @@
   "start": 0
  },
  {
+  "id": "serie-073",
+  "name": "Monster Buster Club",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2008,
+  "author": "Vincent Chalvon-Demersay & David Michel",
+  "aliases": [
+   "MBC"
+  ],
+  "url": "https://www.youtube.com/watch?v=oKw-0E7dGa8",
+  "start": 5
+ },
+ {
+  "id": "serie-074",
+  "name": "Tchoupi à l'école",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2013,
+  "author": "Lionel Kerjean",
+  "aliases": [
+   "Tchoupi"
+  ],
+  "url": "https://www.youtube.com/watch?v=BtZ6tX41eUA",
+  "start": 5
+ },
+ {
+  "id": "serie-075",
+  "name": "The X-Files",
+  "category": "series",
+  "type": "theme",
+  "year": 1993,
+  "author": "Mark Snow",
+  "aliases": [
+   "X-Files",
+   "X Files",
+   "Les X-Files",
+   "Les X Files"
+  ],
+  "url": "https://www.youtube.com/watch?v=j2d6T5G2rrY",
+  "start": 0
+ },
+ {
+  "id": "serie-076",
+  "name": "Les Minijusticiers",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2008,
+  "author": "Hervé Lavandier",
+  "aliases": [
+   "Minijusticiers"
+  ],
+  "url": "https://www.youtube.com/watch?v=7PYUhpqM0cY",
+  "start": 0
+ },
+ {
+  "id": "serie-077",
+  "name": "Les Petit Diables",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2011,
+  "author": "Olivier Dutto",
+  "aliases": [
+   "Petit Diables"
+  ],
+  "url": "https://www.youtube.com/watch?v=2rHixndJZWk",
+  "start": 0
+ },
+ {
+  "id": "serie-078",
+  "name": "Ariol",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2009,
+  "author": "Emmanuel Guibert & Marc Boutavant",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=YVdfIa9ktJY",
+  "start": 0
+ },
+ {
+  "id": "serie-079",
+  "name": "La Ferme en folie",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2006,
+  "author": "Steve Oedekerk",
+  "aliases": [
+    "Ferme en folie"
+  ],
+  "url": "https://www.youtube.com/watch?v=0b_0ONswf8s",
+  "start": 8
+ },
+ {
+  "id": "serie-080",
+  "name": "Kid Paddle",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2003,
+  "author": "Midam",
+  "aliases": [
+    "Kidpaddle"
+  ],
+  "url": "https://www.youtube.com/watch?v=gUzx4rMiJf4",
+  "start": 0
+ },
+ {
+  "id": "serie-081",
+  "name": "Le Dino Train",
+  "category": "series",
+  "type": "cartoon",
+  "year": 2009,
+  "author": "Craig Bartlett",
+  "aliases": [
+    "Dino Train"
+  ],
+  "url": "https://www.youtube.com/watch?v=6H144ZVQ8ic",
+  "start": 4
+ },
+ {
   "id": "anime-014",
   "name": "Bleach",
   "category": "animes",
@@ -3817,7 +4416,7 @@
    "The Notorious B.I.G. ft 112 - Sky's The Limit"
   ],
   "url": "https://www.youtube.com/watch?v=nOUZI94P7Pc",
-  "todo": true
+  "start": 51
  },
  {
   "id": "mus-044",
@@ -6050,6 +6649,42 @@
   "start": 146
  },
  {
+  "id": "parodie-009",
+  "name": "L'hymne de nos supports",
+  "category": "parodies",
+  "type": "web",
+  "year": 2014,
+  "author": "Hexakil",
+  "oeuvre": "Tryo - L'hymne de nos campagnes",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=WNFS8MjagRQ",
+  "start": 0
+ },
+ {
+  "id": "parodie-010",
+  "name": "Guerre",
+  "category": "parodies",
+  "type": "web",
+  "year": 2016,
+  "author": "Hexakil",
+  "oeuvre": "Notre Dame de Paris - Belle",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=xDS7nMkj-BQ",
+  "start": 0
+ },
+ {
+  "id": "parodie-011",
+  "name": "Pue la merde",
+  "category": "parodies",
+  "type": "web",
+  "year": 2017,
+  "author": "Corobizar",
+  "oeuvre": "Naruto - Sadness and Sorrow",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=Lfm9CkZcHK0",
+  "start": 0
+ },
+ {
   "id": "mus-109",
   "name": "Sicko Mode",
   "category": "musiques",
@@ -6180,7 +6815,7 @@
   "oeuvre": "Oshi no Ko",
   "aliases": [],
   "url": "https://www.youtube.com/watch?v=ZRtdQ81jPUQ",
-  "todo": 54
+  "start": 54
  },
  {
   "id": "mus-121",
@@ -6213,7 +6848,7 @@
   "author": "Martin Garrix",
   "aliases": [],
   "url": "https://www.youtube.com/watch?v=gCYcHz2k5x0",
-  "todo": 88
+  "start": 88
  },
  {
   "id": "mus-124",
@@ -7003,8 +7638,8 @@
   "year": 1994,
   "author": "Mayhem",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=9emO9qo4FwE",
+  "start": 0
  },
  {
   "id": "mus-186",
@@ -7014,8 +7649,8 @@
   "year": 1996,
   "author": "Satyricon",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=DNu8RSDPiwE",
+  "start": 0
  },
  {
   "id": "mus-187",
@@ -7025,8 +7660,8 @@
   "year": 1994,
   "author": "Emperor",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=jeMRYH4AvzU",
+  "start": 0
  },
  {
   "id": "mus-188",
@@ -7036,8 +7671,8 @@
   "year": 2002,
   "author": "Immortal",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=QH6i7AkdtFQ",
+  "start": 0
  },
  {
   "id": "mus-189",
@@ -7047,8 +7682,8 @@
   "year": 1994,
   "author": "Darkthrone",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=KphlVeJX6fE",
+  "start": 0
  },
  {
   "id": "mus-190",
@@ -7058,8 +7693,8 @@
   "year": 1998,
   "author": "Cradle of Filth",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=gUEg58_OEto",
+  "start": 146
  },
  {
   "id": "mus-191",
@@ -7069,8 +7704,8 @@
   "year": 1988,
   "author": "Bathory",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=Ad1vITzPLJc",
+  "start": 90
  },
  {
   "id": "mus-192",
@@ -7080,8 +7715,8 @@
   "year": 2007,
   "author": "Watain",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=2HTzBxZyhq0",
+  "start": 16
  },
  {
   "id": "mus-193",
@@ -7091,8 +7726,8 @@
   "year": 1997,
   "author": "Dimmu Borgir",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=NiNTrKsQ8TU",
+  "start": 70
  },
  {
   "id": "mus-194",
@@ -7102,8 +7737,8 @@
   "year": 1999,
   "author": "Marduk",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=sDNdtU_wc74",
+  "start": 12
  },
  {
   "id": "mus-195",
@@ -7113,8 +7748,8 @@
   "year": 1996,
   "author": "Gorgoroth",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=W3gnpawyAuY",
+  "start": 0
  },
  {
   "id": "mus-196",
@@ -7124,8 +7759,8 @@
   "year": 1996,
   "author": "Dark Funeral",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=8AxtKCO_iE4",
+  "start": 17
  },
  {
   "id": "mus-197",
@@ -7135,8 +7770,8 @@
   "year": 1992,
   "author": "Radiohead",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=XFkzRNyygfk",
+  "start": 53
  },
  {
   "id": "mus-198",
@@ -7146,8 +7781,8 @@
   "year": 1997,
   "author": "Radiohead",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=1uYWYWPc9HU",
+  "start": 0
  },
  {
   "id": "mus-199",
@@ -7157,8 +7792,8 @@
   "year": 1991,
   "author": "R.E.M.",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=xwtdhWltSIg",
+  "start": 17
  },
  {
   "id": "mus-200",
@@ -7168,19 +7803,19 @@
   "year": 1995,
   "author": "Oasis",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=bx1Bh8ZvH84",
+  "start": 15
  },
  {
   "id": "mus-201",
   "name": "Pumped Up Kicks",
   "category": "musiques",
-  "type": "alternatif",
+  "type": "pop",
   "year": 2010,
   "author": "Foster the People",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=SDTZ7iX4vTQ",
+  "start": 67
  },
  {
   "id": "mus-202",
@@ -7190,8 +7825,8 @@
   "year": 2004,
   "author": "Franz Ferdinand",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=h66dI0q_9As",
+  "start": 5
  },
  {
   "id": "mus-203",
@@ -7201,8 +7836,8 @@
   "year": 2013,
   "author": "Arctic Monkeys",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=bpOSxM0rNPM",
+  "start": 95
  },
  {
   "id": "mus-204",
@@ -7212,8 +7847,8 @@
   "year": 1994,
   "author": "The Cranberries",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=6Ejga4kJUts",
+  "start": 49
  },
  {
   "id": "mus-205",
@@ -7223,8 +7858,8 @@
   "year": 1997,
   "author": "Foo Fighters",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=eBG7P-K-r1Y",
+  "start": 12
  },
  {
   "id": "mus-206",
@@ -7234,8 +7869,8 @@
   "year": 1997,
   "author": "The Verve",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=1lyu1KKwC74",
+  "start": 24
  },
  {
   "id": "mus-207",
@@ -7245,8 +7880,8 @@
   "year": 1992,
   "author": "Red Hot Chili Peppers",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=GLvohMXgcBo",
+  "start": 28
  },
  {
   "id": "mus-208",
@@ -7256,8 +7891,8 @@
   "year": 1993,
   "author": "Nirvana",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=n6P0SitRwy8",
+  "start": 49
  },
  {
   "id": "mus-209",
@@ -7267,8 +7902,8 @@
   "year": 1977,
   "author": "Bob Marley",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=HNBCVM4KbUM",
+  "start": 0
  },
  {
   "id": "mus-210",
@@ -7278,8 +7913,8 @@
   "year": 1974,
   "author": "Bob Marley",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=IT8XvzIfi4U",
+  "start": 92
  },
  {
   "id": "mus-211",
@@ -7289,8 +7924,8 @@
   "year": 1980,
   "author": "Bob Marley",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=1ti2YCFgCoI",
+  "start": 12
  },
  {
   "id": "mus-212",
@@ -7300,8 +7935,8 @@
   "year": 1978,
   "author": "Bob Marley",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=69RdQFDuYPI",
+  "start": 43
  },
  {
   "id": "mus-213",
@@ -7311,8 +7946,8 @@
   "year": 1983,
   "author": "Bob Marley",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=uMUQMSXLlHM",
+  "start": 0
  },
  {
   "id": "mus-214",
@@ -7322,8 +7957,8 @@
   "year": 1976,
   "author": "Peter Tosh",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=6cIePqdz03A",
+  "start": 0
  },
  {
   "id": "mus-215",
@@ -7333,8 +7968,8 @@
   "year": 1969,
   "author": "Jimmy Cliff",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=-y9Q7ud7Or0",
+  "start": 33
  },
  {
   "id": "mus-216",
@@ -7344,8 +7979,8 @@
   "year": 1983,
   "author": "UB40",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=zXt56MB-3vc",
+  "start": 0
  },
  {
   "id": "mus-217",
@@ -7355,8 +7990,8 @@
   "year": 1995,
   "author": "Shaggy",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=6W5pq4bIzIw",
+  "start": 64
  },
  {
   "id": "mus-218",
@@ -7366,8 +8001,8 @@
   "year": 1970,
   "author": "Toots and the Maytals",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=uw66FA6OTqA",
+  "start": 0
  },
  {
   "id": "mus-219",
@@ -7377,8 +8012,8 @@
   "year": 1998,
   "author": "Tryo",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=srb0lAK5wbA",
+  "start": 18
  },
  {
   "id": "mus-220",
@@ -7388,8 +8023,8 @@
   "year": 1986,
   "author": "Alpha Blondy",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=WcqK9Ls7Eos",
+  "start": 109
  },
  {
   "id": "mus-221",
@@ -7399,8 +8034,8 @@
   "year": 1987,
   "author": "Inner Circle",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=Zd68AthoNIw",
+  "start": 0
  },
  {
   "id": "mus-222",
@@ -7410,8 +8045,8 @@
   "year": 2002,
   "author": "Sean Paul",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=om4cKOIrP3g",
+  "start": 11
  },
  {
   "id": "mus-223",
@@ -7421,8 +8056,8 @@
   "year": 2003,
   "author": "Beyoncé",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=ViwtNLUqkMY",
+  "start": 0
  },
  {
   "id": "mus-224",
@@ -7432,8 +8067,8 @@
   "year": 2004,
   "author": "Usher",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=GxBSyx85Kp8",
+  "start": 19
  },
  {
   "id": "mus-225",
@@ -7443,8 +8078,8 @@
   "year": 2001,
   "author": "Alicia Keys",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=Urdlvw0SSEc",
+  "todo": 21
  },
  {
   "id": "mus-226",
@@ -7454,8 +8089,8 @@
   "year": 2007,
   "author": "Rihanna",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=CvBfHwUxHIk",
+  "start": 33
  },
  {
   "id": "mus-227",
@@ -7465,8 +8100,8 @@
   "year": 1999,
   "author": "Destiny's Child",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=sQgd6MccwZc",
+  "start": 0
  },
  {
   "id": "mus-228",
@@ -7498,8 +8133,8 @@
   "year": 1999,
   "author": "TLC",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=FrLequ6dUdM",
+  "start": 39
  },
  {
   "id": "mus-231",
@@ -7509,8 +8144,8 @@
   "year": 1998,
   "author": "Brandy & Monica",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=qSIOp_K5GMw",
+  "start": 0
  },
  {
   "id": "mus-232",
@@ -7531,8 +8166,8 @@
   "year": 2008,
   "author": "Chris Brown",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=5sMKX22BHeE",
+  "start": 0
  },
  {
   "id": "mus-234",
@@ -7542,8 +8177,8 @@
   "year": 2002,
   "author": "Corneille",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=Yg4yWdeW8C4",
+  "start": 0
  },
  {
   "id": "mus-235",
@@ -7553,8 +8188,8 @@
   "year": 2011,
   "author": "Chase & Status",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=zYpDJw7fThU",
+  "start": 140
  },
  {
   "id": "mus-236",
@@ -7575,8 +8210,8 @@
   "year": 2008,
   "author": "Pendulum",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=zVch_PK7SOY",
+  "start": 55
  },
  {
   "id": "mus-238",
@@ -7729,19 +8364,19 @@
   "year": 1997,
   "author": "Aphex Twin",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=TZ827lkktYs",
+  "start": 125
  },
  {
   "id": "mus-252",
-  "name": "Funny Little Man",
+  "name": "Xtal",
   "category": "musiques",
-  "type": "breakcore",
-  "year": 1997,
+  "type": "electro",
+  "year": 1992,
   "author": "Aphex Twin",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=uXpKC8TIAxE",
+  "start": 180
  },
  {
   "id": "mus-253",
@@ -7750,8 +8385,8 @@
   "type": "breakcore",
   "author": "Sewerslvt",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=RgFaK6ZQifE",
+  "start": 200
  },
  {
   "id": "mus-254",
@@ -7760,8 +8395,8 @@
   "type": "breakcore",
   "author": "Machine Girl",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=bHH5fNdr2rQ",
+  "start": 25
  },
  {
   "id": "mus-255",
@@ -7824,8 +8459,8 @@
   "year": 2016,
   "author": "DJ Yung Vamp",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=v-qPvuucpjc",
+  "start": 15
  },
  {
   "id": "mus-261",
@@ -7868,8 +8503,8 @@
   "year": 2018,
   "author": "Soudiere",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=zBBQ-pNef5o",
+  "start": 16
  },
  {
   "id": "mus-265",
@@ -7879,8 +8514,8 @@
   "year": 2017,
   "author": "Soudiere",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=8jaUeOihSYI",
+  "start": 14
  },
  {
   "id": "mus-266",
@@ -7938,14 +8573,14 @@
  },
  {
   "id": "mus-271",
-  "name": "Sub Zero",
+  "name": "Purple Vision",
   "category": "musiques",
   "type": "phonk",
-  "year": 2021,
+  "year": 2022,
   "author": "Purple Posse",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=p4OkfTYqOdA",
+  "start": 7
  },
  {
   "id": "mus-272",
@@ -7966,8 +8601,8 @@
   "year": 2021,
   "author": "INTERWORLD",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=-dhx7Hnu-wo",
+  "start": 0
  },
  {
   "id": "mus-274",
@@ -7976,8 +8611,8 @@
   "type": "neophonk",
   "author": "INTERWORLD",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=5zMfAE5O6nc",
+  "start": 11
  },
  {
   "id": "mus-275",
@@ -7986,8 +8621,8 @@
   "type": "neophonk",
   "author": "Neo",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=qv9eP9Yr-6k",
+  "start": 0
  },
  {
   "id": "mus-276",
@@ -8069,8 +8704,8 @@
   "type": "beauf",
   "author": "Patrick Sébastien",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=PA3P1-aSvKQ",
+  "start": 6
  },
  {
   "id": "mus-284",
@@ -8140,8 +8775,8 @@
   "year": 2015,
   "author": "Patrick Sébastien",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=s59bw7DElrU",
+  "start": 12
  },
  {
   "id": "mus-291",
@@ -8315,8 +8950,8 @@
   "year": 2015,
   "author": "Nekfeu",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=JndFEKht7co",
+  "start": 0
  },
  {
   "id": "mus-306",
@@ -8326,8 +8961,8 @@
   "year": 2015,
   "author": "Nekfeu",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=yEyTe-QzyfQ",
+  "start": 26
  },
  {
   "id": "mus-307",
@@ -8337,8 +8972,8 @@
   "year": 2015,
   "author": "Nekfeu",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=fWvmh2SpeyY",
+  "start": 15
  },
  {
   "id": "mus-308",
@@ -8414,8 +9049,8 @@
   "year": 2015,
   "author": "Nekfeu",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=fUElA8dYbto",
+  "start": 50
  },
  {
   "id": "mus-315",
@@ -8524,8 +9159,8 @@
   "year": 2016,
   "author": "Nekfeu",
   "aliases": [],
-  "url": "",
-  "todo": true
+  "url": "https://www.youtube.com/watch?v=D8SCikkyXoM",
+  "start": 95
  },
  {
   "id": "mus-325",
@@ -9116,5 +9751,15 @@
   "aliases": [],
   "url": "",
   "todo": true
+ },
+ {
+  "id": "mus-379",
+  "name": "Hope",
+  "category": "musiques",
+  "type": "rapus",
+  "author": "XXXTENTACION",
+  "aliases": [],
+  "url": "https://www.youtube.com/watch?v=KyAcMpQUY5s",
+  "start": 50
  }
 ]
